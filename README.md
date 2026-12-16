@@ -1,2 +1,68 @@
-# rosetta-math
-Controlled mathematical English with Lean-checked syntax and semantics for theorem statements.
+# Rosetta Math 0.1
+
+Rosetta Math gives a theorem statement a precise reading in Lean. A reader can review the mathematical claim before a proof search starts. Here is a compact statement.
+
+> For every function f (For every set S (For every real x ((x minimizes f on S) implies (x is in S))))
+
+This means `∀ (f : ℝ → ℝ) (S : ℝ → Prop) (x : ℝ), minimumOn x f S → S x`. The definition of minimum requires feasibility. No minimum is asserted to exist. Changing the last universal to an existential changes the claim.
+
+## Run
+
+Use the pinned Lean 4.36.0 toolchain and Python 3.10+. The arithmetic profile and structural proof need only Lean core. Bash example
+
+```bash
+lean RosettaMath/Syntax.lean
+python arithmetic.py $'For every natural number n.\nAssume (n is less than 4).\nThen (n is at most 4).'
+```
+
+The real profile adds pinned Mathlib. From a fresh checkout with Lake and the toolchain installed
+
+```bash
+lake exe cache get Mathlib.Basic.Real.Basic
+lake build
+python verify.py --compact 'For every function f (For every set S (For every real x ((x minimizes f on S) implies (x is in S))))' --save Reading.lean
+lake env lean Reading.lean
+lake env lean Examples.lean
+python tests.py
+python test_study.py
+```
+
+Use a new output file on each run. The verifier accepts data only. It emits a Lean target definition by evaluating the checked statement and proves a reading. To check an independently drafted target, follow [Examples.lean](Examples.lean) and supply that exact proposition to `denotes`. Require kernel reduction by reflexivity. Proving truth is a separate obligation. See the [manuscript translation skill](skills/paper-to-rosetta/SKILL.md).
+
+## What Lean proves
+
+* [Syntax](RosettaMath/Syntax.lean) defines arbitrary finite phrases made of words and nested groups. A clean word is nonempty and excludes whitespace and parentheses. The scanner consumes one phrase with arbitrary trailing input given enough fuel. Induction proves `parse (render p) = some p` for every clean phrase. Consequently two clean trees rendering to the same string are identical, before any type checking.
+* [Meaning](RosettaMath/Meaning.lean) performs deterministic type checking and interpretation in a closed context. `check_iff` proves that success is equivalent to the existence of a clean tree rendering to that exact string with the given meaning. `uniqueMeaning` shows that any two certified meanings of one string agree. [Layout](RosettaMath/Layout.lean) extends uniqueness to compact text via deterministic normalization. Tests check the actual normalization of every study item.
+* [Arithmetic](RosettaMath/Arithmetic.lean) preserves the distinct [Proof Rosetta](https://github.com/ANRGUSC/proof-rosetta) format. A valid witness must pass structural checks and be recovered by the Lean decoder from its own rendering. `text_injective` and `Controlled.unambiguous` prove uniqueness of valid documents and of their structured specifications. This is a checked acceptance criterion. We have no general decoder completeness theorem for every preliminary well-formed arithmetic tree. The decoder alone tolerates extra words and must always be paired with exact regeneration.
+
+The structural proof uses Lean's standard axioms as reported by `#print axioms` (propositional extensionality, classical choice and quotient soundness). No generated proof uses native decision or a postulated parser law. Each profile is versioned separately by its source revision. Keep the profile, source, imports, toolchain and definitions fixed. Many distinct sentences can express the same proposition. Lean equality of propositions alone admits propositional extensionality. Use the unique syntax tree, clause review and definitional checks when statement identity matters. Neither profile proves what an author meant in free prose, that all readers agree, or that the theorem is true. Neither is a language for writing proofs.
+
+## Real profile specification
+
+Canonical syntax is one parenthesized phrase with exactly one ASCII space between every token, including parentheses. For example `( For every real x ( x equals x ) )`. Compact syntax drops the outermost pair, allows adjacent parentheses and treats them as separate tokens. The CLI restricts input to ASCII letters, digits, spaces and parentheses. No final period. Case matters. Each argument is one bound name, an unsigned decimal numeral interpreted in ℝ, or a parenthesized compound. Every nested compound has explicit grouping. There is no precedence convention or implicit coercion between sorts. The following schemas exhaust the forms. Uppercase metavariables stand for arguments, not literal names.
+
+| Forms | Reading |
+| --- | --- |
+| `For every K x (P)`, `There exists K x (P)` | Bind one ASCII letter in the whole body. No repeated active name. K is real, function, sequence, set or law. |
+| `X plus Y`, `X minus Y`, `X times Y` | Real arithmetic |
+| `X equals Y`, `X is below Y`, `X is at most Y` | Equality, strict and non-strict real order |
+| `not P`, `P and Q`, `P or Q`, `P implies Q`, `P iff Q` | Classical propositions, inclusive disjunction |
+| `X is in S`, `S contains T`, `S equals T` | Real predicates, superset including equality, equality of predicates |
+| `S union T`, `S intersection T`, `complement of S` | Union, intersection and complement in ℝ |
+| `F at X`, `F after G` | Total real functions, evaluation and composition F ∘ G |
+| `F is continuous at X`, `F tends to L at X` | Two-sided epsilon-delta continuity and punctured limit |
+| `U converges to L` | Eventually within every positive radius for U from ℕ to ℝ |
+| `X minimizes F on S`, `X maximizes F on S` | Membership and weak global order against every feasible competitor. Ties allowed. |
+| `probability of S under D`, `expectation of F under D` | D is a finite list of real outcomes and nonnegative real masses summing to one. Duplicate outcomes add. Every real predicate is an event. |
+
+Definitions are given directly in Lean. No bridge to every equivalent Mathlib API is assumed. General measures, higher-dimensional optimization, derivatives and arbitrary named theories are outside this version.
+
+## Arithmetic profile specification
+
+One declaration per line, then zero or more `Assume P.` lines, then `Then P.` with no trailing newline. Use `For every natural number n.`, `There exists a natural number n.`, `For every integer n.` or `There exists an integer n.`. Declarations share one domain. No declarations means naturals. Distinct names use one ASCII letter followed by digits if desired. Quantifiers nest in written order outside the chain of implications. An existential before an assumption may permit a vacuous witness.
+
+Atoms are declared variables, natural literals and the propositions True and False. Fully parenthesize each operation. Arithmetic operators are plus, minus, times, divided by, modulo and to the power (literal exponent through 128). Integer negation uses `(negative X)`. Comparisons use equals, differs from, is at most, is less than, is at least and is greater than. Logic uses not, and, or, implies and if and only if. Lean's natural subtraction truncates. Division and remainder are totalized. Check restrictions explicitly. [language.py](language.py) proposes trees from a wider input dialect. The exact verifier requires canonical spelling.
+
+## Evaluation
+
+See [the paired pilot](STUDY.md) for fixtures, measurements and human evaluation protocol. The executable test set checks 12 independent target expressions and their layouts plus 11 rejected inputs. These fixtures were hand authored together and are regression tests, not an independent sample of papers.
