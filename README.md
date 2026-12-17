@@ -1,12 +1,24 @@
-# Rosetta Math 0.1
+# Constrained Math English
 
-Rosetta Math gives a theorem statement a precise reading in Lean. A reader can review the mathematical claim before a proof search starts. Here is a compact statement.
+**Constrained Math English is a new constructed language (conlang) designed to make mathematical statements understandable to people and translatable one-to-one into Lean.** Its vocabulary follows mathematical English. Explicit grouping and typed variables show readers which assumptions apply and how the quantifiers depend on one another.
+
+Here, **one-to-one** means that each accepted statement has exactly one formal reading under a fixed language version and its definitions. Lean checks that reading. Different phrasings can still express the same proposition. A mathematician reviewing a translation from a paper must still decide whether it captures the author's intent.
+
+## An example
 
 > For every function f (For every set S (For every real x ((x minimizes f on S) implies (x is in S))))
 
-This means `∀ (f : ℝ → ℝ) (S : ℝ → Prop) (x : ℝ), minimumOn x f S → S x`. The definition of minimum requires feasibility. No minimum is asserted to exist. Changing the last universal to an existential changes the claim.
+The corresponding Lean statement is
+
+```lean
+∀ (f : ℝ → ℝ) (S : ℝ → Prop) (x : ℝ), minimumOn x f S → S x
+```
+
+The definition of minimum requires feasibility. No minimum is asserted to exist. Changing the last universal to an existential changes the claim.
 
 ## Run
+
+Version 0.1 retains the Lean module name `RosettaMath` for compatibility with existing proofs.
 
 Use the pinned Lean 4.36.0 toolchain and Python 3.10+. The arithmetic profile and structural proof need only Lean core. Bash example
 
