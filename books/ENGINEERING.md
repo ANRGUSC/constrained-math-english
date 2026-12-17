@@ -42,7 +42,7 @@ Prediction loss is the sum of squared errors at times 1 through N divided by N, 
 
 [Read 2 statements](engineering.cme#L317) · [Paper](https://arxiv.org/abs/2611.18455) · [Pinned proof source](https://github.com/inody/wmfki_lean/tree/e8efa5d0eb80854071adc5dd273af3d3e50cfa21)
 
-The index set indices(T) contains 0 through T−1. Each X(i) is a real random variable on W with finite second moment and almost everywhere strong measurability under M. Independence is pairwise for distinct indices. M is a measure with no explicit probability normalization hypothesis. Variance converts the nonnegative extended integral of the squared deviation from the integral mean to a real number, sending infinity to zero. RefreshedVariance uses weights w(t)/P over pairs of time and sample indices. It permits T = 0 and requires P > 0.
+The index set indices(T) contains 0 through T−1. Each X(i) is a real random variable on W with finite second moment and almost everywhere strong measurability under M. Independence is pairwise for distinct indices: for each i≠j and measurable Borel sets A,B the measure of X(i)⁻¹(A) ∩ X(j)⁻¹(B) equals the product of their measures (extended nonnegative masses). Square integrability is Mathlib MemLp at exponent 2. M is a measure with no explicit probability normalization hypothesis. Variance converts the nonnegative extended integral of the squared deviation from the ordinary Bochner integral mean to a real number, sending infinity to zero. There is no implicit division by the total measure. RefreshedVariance uses weights w(t)/P over pairs of time and sample indices. It permits T = 0 and requires P > 0.
 
 ### EV charging
 

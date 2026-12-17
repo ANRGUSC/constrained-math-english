@@ -1,0 +1,1697 @@
+{
+  "papers": {
+    "2505.09061": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "geometry",
+      "imports": [
+        "Analysis.InnerProductSpace.PiL2",
+        "Analysis.InnerProductSpace.Basic"
+      ],
+      "namespace": "Papers.arxiv_2505_09061.FedKaczmarz",
+      "preamble": "noncomputable section\nopen scoped InnerProductSpace",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2505.09061/Papers/arxiv_2505_09061/Defs.lean",
+          "first": 420,
+          "last": 471
+        }
+      ],
+      "title": "A federated Kaczmarz algorithm",
+      "categories": [
+        "math.NA",
+        "cs.NA"
+      ],
+      "paper_version": "v1"
+    },
+    "2508.18994": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "scalar",
+      "imports": [
+        "Analysis.SpecialFunctions.Trigonometric.Basic"
+      ],
+      "namespace": "Papers.arxiv_2508_18994",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2508.18994/Papers/arxiv_2508_18994/BellSolitons.lean",
+          "first": 433,
+          "last": 457
+        }
+      ],
+      "title": "Travelling-wave solutions and solitons of KdV, mKdV and NLS equations",
+      "categories": [
+        "math-ph",
+        "math.MP"
+      ],
+      "paper_version": "v1"
+    },
+    "2505.00791": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "matrix",
+      "imports": [
+        "LinearAlgebra.Matrix.PosDef",
+        "LinearAlgebra.Matrix.NonsingularInverse",
+        "Analysis.Matrix.PosDef",
+        "Analysis.Complex.Basic"
+      ],
+      "namespace": "Papers.arxiv_2505_00791",
+      "preamble": "open Matrix\nopen scoped ComplexOrder\nvariable {n : Type*} [DecidableEq n]",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2505.00791/Papers/arxiv_2505_00791/Compatibility.lean",
+          "first": 213,
+          "last": 265
+        }
+      ],
+      "title": "Mutual compatibility/incompatibility of quasi-Hermitian quantum observables",
+      "categories": [
+        "math-ph",
+        "math.FA",
+        "math.MP",
+        "quant-ph"
+      ],
+      "paper_version": "v1"
+    },
+    "2508.03987": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "finite",
+      "imports": [
+        "Algebra.BigOperators.Fin",
+        "Data.Finset.Powerset"
+      ],
+      "namespace": "Papers.arxiv_2508_03987",
+      "preamble": "open Finset\nopen scoped BigOperators",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2508.03987/Papers/arxiv_2508_03987/Defs.lean",
+          "first": 69,
+          "last": 147
+        }
+      ],
+      "title": "A simpler Gaussian state-preparation",
+      "categories": [
+        "quant-ph"
+      ],
+      "paper_version": "v1"
+    },
+    "2507.15537": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "geometry",
+      "imports": [
+        "Topology.Algebra.Order.Group",
+        "Topology.Order.Compact"
+      ],
+      "namespace": "Papers.arxiv_2507_15537",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2507.15537/Papers/arxiv_2507_15537/Defs.lean",
+          "first": 52,
+          "last": 108
+        }
+      ],
+      "title": "Matrix inversion polynomials for the quantum singular value transformation",
+      "categories": [
+        "quant-ph"
+      ],
+      "paper_version": "v1"
+    },
+    "2510.11786": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "scalar",
+      "imports": [
+        "Analysis.SpecialFunctions.Sqrt"
+      ],
+      "namespace": "Papers.arxiv_2510_11786",
+      "preamble": "noncomputable section",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2510.11786/Papers/arxiv_2510_11786/StateAwareHHL.lean",
+          "first": 53,
+          "last": 67
+        }
+      ],
+      "title": "Krylov Polynomials and Quantum Query Complexity",
+      "categories": [
+        "quant-ph"
+      ],
+      "paper_version": "v2"
+    },
+    "2503.14047": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "scalar",
+      "imports": [
+        "Analysis.SpecialFunctions.Log.NegMulLog"
+      ],
+      "namespace": "Papers.arxiv_2503_14047",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2503.14047/Papers/arxiv_2503_14047/PolyfitLog.lean",
+          "first": 51,
+          "last": 63
+        }
+      ],
+      "title": "Numerical evaluation of Gaussian mixture entropy",
+      "categories": [
+        "cs.IT",
+        "math.IT"
+      ],
+      "paper_version": "v2"
+    },
+    "2509.10146": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "logic",
+      "imports": [
+        "Algebra.Order.Field.Rat",
+        "Order.Interval.Basic"
+      ],
+      "namespace": "Papers.arxiv_2509_10146",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2509.10146/Papers/arxiv_2509_10146/Defs.lean",
+          "first": 58,
+          "last": 665
+        }
+      ],
+      "title": "On Syntactical Simplification of Temporal Operators in Negation-free MTL",
+      "categories": [
+        "cs.LO"
+      ],
+      "paper_version": "v1"
+    },
+    "2504.21429": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "logic",
+      "imports": [
+        "Data.List.Forall2",
+        "Order.Defs.PartialOrder"
+      ],
+      "namespace": "Papers.arxiv_2504_21429.Subword",
+      "preamble": "variable {α : Type*} [Preorder α]",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2504.21429/Papers/arxiv_2504_21429/SubwordOrder.lean",
+          "first": 134,
+          "last": 165
+        }
+      ],
+      "title": "Active Learning of Upward-Closed Sets of Words",
+      "categories": [
+        "cs.FL"
+      ],
+      "paper_version": "v1"
+    },
+    "2507.23659": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "logic",
+      "imports": [
+        "Data.List.Basic"
+      ],
+      "namespace": "Papers.arxiv_2507_23659",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2507.23659/Papers/arxiv_2507_23659/ThueMorseDefs.lean",
+          "first": 45,
+          "last": 127
+        },
+        {
+          "path": "arxiv/2507.23659/Papers/arxiv_2507_23659/ThueMorseDefs.lean",
+          "first": 135,
+          "last": 169
+        }
+      ],
+      "title": "Nyldon Factorization of Thue-Morse Words and Fibonacci Words",
+      "categories": [
+        "cs.DS"
+      ],
+      "paper_version": "v2"
+    },
+    "2510.09417": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "geometry",
+      "imports": [
+        "Analysis.InnerProductSpace.PiL2"
+      ],
+      "namespace": "Papers.arxiv_2510_09417",
+      "preamble": "open scoped InnerProductSpace",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2510.09417/Papers/arxiv_2510_09417/PlanarGeom.lean",
+          "first": 68,
+          "last": 68
+        },
+        {
+          "path": "arxiv/2510.09417/Papers/arxiv_2510_09417/PlanarGeom.lean",
+          "first": 83,
+          "last": 90
+        },
+        {
+          "path": "arxiv/2510.09417/Papers/arxiv_2510_09417/PlanarGeom.lean",
+          "first": 124,
+          "last": 191
+        }
+      ],
+      "title": "VQhull: a Fast Planar Quickhull",
+      "categories": [
+        "cs.CG"
+      ],
+      "paper_version": "v1"
+    },
+    "2512.00506": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "finite",
+      "imports": [
+        "Data.Nat.Dist",
+        "Data.Fin.Basic"
+      ],
+      "namespace": "Papers.arxiv_2512_00506",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2512.00506/Papers/arxiv_2512_00506/Model.lean",
+          "first": 107,
+          "last": 148
+        }
+      ],
+      "title": "Expected Cost of Greedy Online Facility Assignment on Regular Polygons (v3)",
+      "categories": [
+        "cs.DS"
+      ],
+      "paper_version": "v3"
+    },
+    "2502.01163": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "geometry",
+      "imports": [
+        "Analysis.SpecialFunctions.Pow.Real",
+        "Topology.MetricSpace.Pseudo.Defs",
+        "Algebra.Order.BigOperators.Group.Finset"
+      ],
+      "namespace": "Papers.arxiv_2502_01163",
+      "preamble": "variable {X : Type*} [PseudoMetricSpace X] {n : ℕ}\nopen scoped BigOperators",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2502.01163/Papers/arxiv_2502_01163/Defs.lean",
+          "first": 68,
+          "last": 69
+        },
+        {
+          "path": "arxiv/2502.01163/Papers/arxiv_2502_01163/Defs.lean",
+          "first": 165,
+          "last": 167
+        },
+        {
+          "path": "arxiv/2502.01163/Papers/arxiv_2502_01163/Defs.lean",
+          "first": 183,
+          "last": 191
+        }
+      ],
+      "title": "Minimum Riesz s-Energy Subset Selection in Ordered Point Sets via Dynamic Programming",
+      "categories": [
+        "cs.DS"
+      ],
+      "paper_version": "v3"
+    },
+    "2511.19375": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "scalar",
+      "imports": [
+        "Topology.Order.Real"
+      ],
+      "namespace": "Papers.arxiv_2511_19375",
+      "preamble": "noncomputable section",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2511.19375/Papers/arxiv_2511_19375/Defs.lean",
+          "first": 467,
+          "last": 506
+        }
+      ],
+      "title": "Product Depth for Temporal Point Processes Observed Only Up to the First k Events",
+      "categories": [
+        "stat.ME",
+        "math.ST",
+        "stat.TH"
+      ],
+      "paper_version": "v1"
+    },
+    "2508.01418": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "matrix",
+      "imports": [
+        "LinearAlgebra.Matrix.Defs",
+        "Data.Finset.Basic"
+      ],
+      "namespace": "Papers.arxiv_2508_01418",
+      "preamble": "noncomputable section\nvariable {I J : Type*}\nopen Matrix",
+      "postamble": "\nend",
+      "parts": [
+        {
+          "path": "arxiv/2508.01418/Papers/arxiv_2508_01418/DropoutBootstrap.lean",
+          "first": 86,
+          "last": 94
+        }
+      ],
+      "title": "Bayesian Conformal Prediction via the Bayesian Bootstrap",
+      "categories": [
+        "stat.ME",
+        "math.ST",
+        "stat.TH"
+      ],
+      "paper_version": "v1"
+    },
+    "2505.10715": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "scalar",
+      "imports": [
+        "Analysis.SpecialFunctions.Pow.Real"
+      ],
+      "namespace": "Papers.arxiv_2505_10715",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2505.10715/Papers/arxiv_2505_10715/DivergenceAndShrinkage.lean",
+          "first": 202,
+          "last": 224
+        }
+      ],
+      "title": "Dependency-Aware Shrinkage Priors for High Dimensional Regression",
+      "categories": [
+        "stat.ME",
+        "math.ST",
+        "stat.AP",
+        "stat.TH"
+      ],
+      "paper_version": "v1"
+    },
+    "2506.14722": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "scalar",
+      "imports": [
+        "Analysis.SpecialFunctions.Pow.Real"
+      ],
+      "namespace": "Papers.arxiv_2506_14722",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2506.14722/Papers/arxiv_2506_14722/Defs.lean",
+          "first": 325,
+          "last": 330
+        },
+        {
+          "path": "arxiv/2506.14722/Papers/arxiv_2506_14722/CascadeEquivalence.lean",
+          "first": 137,
+          "last": 153
+        }
+      ],
+      "title": "A stochastic noise model based excess noise factor expressions for staircase avalanche photodiodes",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT",
+        "math.PR",
+        "physics.app-ph",
+        "physics.comp-ph"
+      ],
+      "paper_version": "v1"
+    },
+    "2501.10166": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "geometry",
+      "imports": [
+        "Analysis.Complex.Basic",
+        "Analysis.SpecialFunctions.Sqrt",
+        "Algebra.Order.BigOperators.Group.Finset"
+      ],
+      "namespace": "Papers.arxiv_2501_10166",
+      "preamble": "open scoped BigOperators",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2501.10166/Papers/arxiv_2501_10166/SingleFilter.lean",
+          "first": 95,
+          "last": 122
+        }
+      ],
+      "title": "Implementing Finite Impulse Response Filters on Quantum Computers",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT",
+        "quant-ph"
+      ],
+      "paper_version": "v1"
+    },
+    "2509.04220": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "matrix",
+      "imports": [
+        "LinearAlgebra.Matrix.PosDef"
+      ],
+      "namespace": "Papers.arxiv_2509_04220",
+      "preamble": "open Matrix",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2509.04220/Papers/arxiv_2509_04220/MultiECBF.lean",
+          "first": 655,
+          "last": 657
+        }
+      ],
+      "title": "Compatibility of Multiple Control Barrier Functions for Constrained Nonlinear Systems",
+      "categories": [
+        "eess.SY",
+        "cs.RO",
+        "cs.SY",
+        "math.OC"
+      ],
+      "paper_version": "v1"
+    },
+    "2507.12313": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "scalar",
+      "imports": [
+        "Analysis.SpecialFunctions.Exp"
+      ],
+      "namespace": "Papers.arxiv_2507_12313",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2507.12313/Papers/arxiv_2507_12313/Model.lean",
+          "first": 88,
+          "last": 110
+        }
+      ],
+      "title": "Velocity Distribution and Diffusion of an Athermal Inertial Run-and-Tumble Particle in a Shear-Thickening Medium",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.soft",
+        "math-ph",
+        "math.MP",
+        "physics.chem-ph"
+      ],
+      "paper_version": "v1"
+    },
+    "2508.18305": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "Algebra.Ring.GeomSum",
+        "Algebra.BigOperators.Ring.Finset"
+      ],
+      "namespace": "Papers.arxiv_2508_18305.Nat",
+      "preamble": "@[expose] section\n",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2508.18305/Papers/arxiv_2508_18305/Defs.lean",
+          "first": 166,
+          "last": 190
+        }
+      ],
+      "title": "Small Composite Numbers in Orbits of Linear Maps",
+      "categories": [
+        "math.NT"
+      ],
+      "paper_version": "v1"
+    },
+    "2510.22805": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "RingTheory.Multiplicity",
+        "Data.Nat.Multiplicity"
+      ],
+      "namespace": "Papers.arxiv_2510_22805",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2510.22805/Papers/arxiv_2510_22805/PairTree.lean",
+          "first": 206,
+          "last": 210
+        }
+      ],
+      "title": "A $2$-Regular Sequence That Counts The Divisors of $n^2 + 1$",
+      "categories": [
+        "math.NT"
+      ],
+      "paper_version": "v1"
+    },
+    "2511.22750": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "Algebra.Group.Action.Pointwise.Set.Basic",
+        "Combinatorics.SimpleGraph.Basic",
+        "GroupTheory.Coset.Basic",
+        "GroupTheory.GroupAction.Quotient"
+      ],
+      "namespace": "Papers.arxiv_2511_22750",
+      "preamble": "open Subgroup\nopen scoped Pointwise",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2511.22750/Papers/arxiv_2511_22750/CosetGraph.lean",
+          "first": 74,
+          "last": 144
+        }
+      ],
+      "title": "The Index Problem for Subgroup Intersections",
+      "categories": [
+        "math.GR"
+      ],
+      "paper_version": "v1"
+    },
+    "2503.14511": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "GroupTheory.GroupAction.Basic",
+        "GroupTheory.GroupAction.Hom",
+        "Algebra.Group.Subgroup.Basic"
+      ],
+      "namespace": "Papers.arxiv_2503_14511",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2503.14511/Papers/arxiv_2503_14511/EquivariantEnd.lean",
+          "first": 245,
+          "last": 274
+        }
+      ],
+      "title": "Green relations over finite monoids of $G$-equivariant functions",
+      "categories": [
+        "math.GR"
+      ],
+      "paper_version": "v2"
+    },
+    "2502.19372": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "Combinatorics.SimpleGraph.Cayley",
+        "Combinatorics.SimpleGraph.Connectivity.Connected",
+        "Combinatorics.SimpleGraph.Maps"
+      ],
+      "namespace": "Papers.arxiv_2502_19372",
+      "preamble": "open scoped Pointwise",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2502.19372/Papers/arxiv_2502_19372/Preliminaries.lean",
+          "first": 150,
+          "last": 211
+        }
+      ],
+      "title": "On Cellular Automata",
+      "categories": [
+        "math.GR",
+        "math.DS"
+      ],
+      "paper_version": "v1"
+    },
+    "2510.25455": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "Algebra.FreeAlgebra",
+        "FieldTheory.PrimeField",
+        "Data.Rat.Encodable",
+        "Data.Finsupp.Encodable",
+        "Algebra.Algebra.ZMod",
+        "Algebra.Polynomial.AlgebraMap",
+        "RingTheory.TensorProduct.Basic"
+      ],
+      "namespace": "Papers.arxiv_2510_25455",
+      "preamble": "universe u v\nopen scoped Cardinal Polynomial TensorProduct",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2510.25455/Papers/arxiv_2510_25455/FreeAlgebraCSP.lean",
+          "first": 72,
+          "last": 95
+        }
+      ],
+      "title": "Countable separation property for associative algebras",
+      "categories": [
+        "math.RA"
+      ],
+      "paper_version": "v1"
+    },
+    "2510.00987": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "Topology.Sets.Opens"
+      ],
+      "namespace": "Papers.arxiv_2510_00987",
+      "preamble": "open TopologicalSpace",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2510.00987/Papers/arxiv_2510_00987/RealRegularOpenCounterexample.lean",
+          "first": 89,
+          "last": 96
+        }
+      ],
+      "title": "Joins of closed sublocales are not always a coframe",
+      "categories": [
+        "math.GN",
+        "math.CT"
+      ],
+      "paper_version": "v2"
+    },
+    "2508.05566": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-1",
+      "imports": [
+        "Topology.ContinuousMap.Compact",
+        "Topology.Instances.Real.Lemmas"
+      ],
+      "namespace": "Papers.arxiv_2508_05566",
+      "preamble": "open Set",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2508.05566/Papers/arxiv_2508_05566/FractionalApplication.lean",
+          "first": 141,
+          "last": 149
+        }
+      ],
+      "title": "On Fixed Point Theorems in Bipolar Metric Spaces Involving Polynomial-Type Contractions",
+      "categories": [
+        "math.GN"
+      ],
+      "paper_version": "v1"
+    },
+    "2512.15975": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-2",
+      "imports": [
+        "Combinatorics.SimpleGraph.Basic",
+        "Data.Fin.Tuple.Basic"
+      ],
+      "namespace": "Papers.arxiv_2512_15975",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2512.15975/Papers/arxiv_2512_15975/Preliminaries.lean",
+          "first": 174,
+          "last": 175
+        },
+        {
+          "path": "arxiv/2512.15975/Papers/arxiv_2512_15975/Preliminaries.lean",
+          "first": 193,
+          "last": 203
+        }
+      ],
+      "title": "Remarks on Fixed Point Assertions in Digital Topology, 11",
+      "categories": [
+        "math.GT"
+      ],
+      "paper_version": "v1"
+    },
+    "2512.07839": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-2",
+      "imports": [
+        "Analysis.InnerProductSpace.PiL2",
+        "LinearAlgebra.Span.Basic"
+      ],
+      "namespace": "Papers.arxiv_2512_07839",
+      "preamble": "@[expose] section\nopen Module Set\nopen scoped RealInnerProductSpace Pointwise",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2512.07839/Papers/arxiv_2512_07839/Background.lean",
+          "first": 82,
+          "last": 132
+        }
+      ],
+      "title": "Equilateral n-gons in planar integer lattices",
+      "categories": [
+        "math.MG",
+        "math.CO"
+      ],
+      "paper_version": "v1"
+    },
+    "2511.22393": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-2",
+      "imports": [
+        "MeasureTheory.Measure.Lebesgue.Basic",
+        "MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Analysis.InnerProductSpace.PiL2",
+        "MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Analysis.Normed.Lp.MeasurableSpace",
+        "MeasureTheory.Measure.Haar.Unique"
+      ],
+      "namespace": "Papers.arxiv_2511_22393",
+      "preamble": "@[expose] section\nopen MeasureTheory Metric Set Filter\nopen scoped ENNReal Pointwise RealInnerProductSpace Topology\nvariable {n : ℕ}",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2511.22393/Papers/arxiv_2511_22393/SectionVolume.lean",
+          "first": 100,
+          "last": 107
+        },
+        {
+          "path": "arxiv/2511.22393/Papers/arxiv_2511_22393/SectionVolume.lean",
+          "first": 115,
+          "last": 131
+        }
+      ],
+      "title": "Centroids of sections of convex bodies and Lusternik-Schnirelmann category",
+      "categories": [
+        "math.MG",
+        "math.FA",
+        "math.GT"
+      ],
+      "paper_version": "v1"
+    },
+    "2502.18908": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-2",
+      "imports": [
+        "Analysis.InnerProductSpace.GramMatrix",
+        "Analysis.InnerProductSpace.Projection.Basic",
+        "Analysis.InnerProductSpace.Projection.FiniteDimensional",
+        "Analysis.Matrix.PosDef",
+        "LinearAlgebra.Matrix.Block"
+      ],
+      "namespace": "Papers.arxiv_2502_18908",
+      "preamble": "open Matrix\nopen scoped InnerProductSpace\nvariable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℝ H]",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2502.18908/Papers/arxiv_2502_18908/GramDeterminant.lean",
+          "first": 143,
+          "last": 229
+        }
+      ],
+      "title": "Almost sure linear independence of absolutely continuous Hilbert space-valued random vectors with respect to a special class of Hilbert space probability measures",
+      "categories": [
+        "math.FA",
+        "math.PR"
+      ],
+      "paper_version": "v2"
+    },
+    "2508.17410": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-2",
+      "imports": [
+        "Analysis.InnerProductSpace.PiL2"
+      ],
+      "namespace": "Papers.arxiv_2508_17410",
+      "preamble": "noncomputable section\n@[expose] section\nopen scoped InnerProductSpace Topology",
+      "postamble": "end\nend",
+      "parts": [
+        {
+          "path": "arxiv/2508.17410/Papers/arxiv_2508_17410/RidgeKernels.lean",
+          "first": 119,
+          "last": 152
+        }
+      ],
+      "title": "Ridge Kernel Averaging and Uniform Approximation",
+      "categories": [
+        "math.FA"
+      ],
+      "paper_version": "v1"
+    },
+    "2505.01189": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-2",
+      "imports": [
+        "Algebra.Polynomial.Derivative",
+        "Algebra.Polynomial.Roots",
+        "Algebra.CharP.Defs"
+      ],
+      "namespace": "Papers.arxiv_2505_01189",
+      "preamble": "open Polynomial",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2505.01189/Papers/arxiv_2505_01189/PolynomialMultiplicity.lean",
+          "first": 54,
+          "last": 204
+        }
+      ],
+      "title": "Principal Non-singularity of Fourier Matrices on $\\mathbb Z_p \\times \\mathbb Z_q$ and $\\mathbb Z_2^k \\times \\mathbb Z_q$",
+      "categories": [
+        "math.CA"
+      ],
+      "paper_version": "v3"
+    },
+    "2506.12112": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "algebra-2",
+      "imports": [
+        "Analysis.SpecialFunctions.Pow.Complex"
+      ],
+      "namespace": "Papers.arxiv_2506_12112",
+      "preamble": "open Complex\nopen scoped Real Topology",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2506.12112/Papers/arxiv_2506_12112/Basic.lean",
+          "first": 135,
+          "last": 167
+        }
+      ],
+      "title": "A Unifying Integral Representation of the Gamma Function and Its Reciprocal",
+      "categories": [
+        "math.CV",
+        "math.ST",
+        "stat.TH"
+      ],
+      "paper_version": "v2"
+    },
+    "2508.07158": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "Analysis.SpecialFunctions.Pow.Real"
+      ],
+      "namespace": "Papers.arxiv_2508_07158",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2508.07158/Papers/arxiv_2508_07158/PowerMeanInequalities.lean",
+          "first": 75,
+          "last": 119
+        }
+      ],
+      "title": "Designing optimal dual frames for $\\ell^p-$average error optimization",
+      "categories": [
+        "math.FA"
+      ],
+      "paper_version": "v1"
+    },
+    "2501.15680": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "Data.Nat.Choose.Basic",
+        "Algebra.Module.Basic",
+        "Algebra.BigOperators.Ring.Finset",
+        "Tactic.Abel"
+      ],
+      "namespace": "Papers.arxiv_2501_15680",
+      "preamble": "noncomputable section",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2501.15680/Papers/arxiv_2501_15680/AllowableMeasures.lean",
+          "first": 112,
+          "last": 140
+        }
+      ],
+      "title": "Random Processes with Stationary Increments and Intrinsic Random Functions on the Real Line",
+      "categories": [
+        "math.PR",
+        "math.ST",
+        "stat.TH"
+      ],
+      "paper_version": "v2"
+    },
+    "2503.12775": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "Algebra.BigOperators.Intervals",
+        "Algebra.Order.BigOperators.Ring.Finset"
+      ],
+      "namespace": "Papers.arxiv_2503_12775.ProbabilityTheory",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2503.12775/Papers/arxiv_2503_12775/Defs.lean",
+          "first": 134,
+          "last": 203
+        }
+      ],
+      "title": "A study of the Antlion Random Walk",
+      "categories": [
+        "math.PR",
+        "cs.LO"
+      ],
+      "paper_version": "v3"
+    },
+    "2510.15321": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "Data.Set.Countable",
+        "Data.List.OfFn"
+      ],
+      "namespace": "Papers.arxiv_2510_15321",
+      "preamble": "open Function",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2510.15321/Papers/arxiv_2510_15321/BinarySequences.lean",
+          "first": 169,
+          "last": 210
+        }
+      ],
+      "title": "Cantor's Non-Equinumerosity Theorems, Inductively",
+      "categories": [
+        "math.LO"
+      ],
+      "paper_version": "v3"
+    },
+    "2504.17543": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "Algebra.Order.BigOperators.Group.Finset",
+        "Data.Fin.Basic"
+      ],
+      "namespace": "Papers.arxiv_2504_17543",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2504.17543/Papers/arxiv_2504_17543/InsufficientSubsets.lean",
+          "first": 102,
+          "last": 133
+        }
+      ],
+      "title": "Knapsack with compactness: a semidefinite approach",
+      "categories": [
+        "math.OC"
+      ],
+      "paper_version": "v2"
+    },
+    "2511.17281": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "MeasureTheory.Function.L2Space",
+        "Analysis.SpecialFunctions.Pow.Continuity"
+      ],
+      "namespace": "Papers.arxiv_2511_17281",
+      "preamble": "open Filter MeasureTheory\nopen scoped ENNReal NNReal",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2511.17281/Papers/arxiv_2511_17281/RemainderBounds.lean",
+          "first": 68,
+          "last": 109
+        }
+      ],
+      "title": "Kac-Stroock type approximations for the Brownian motion",
+      "categories": [
+        "math.PR"
+      ],
+      "paper_version": "v1"
+    },
+    "2510.24080": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "Analysis.Calculus.Deriv.Add",
+        "Analysis.Calculus.Deriv.Mul",
+        "Analysis.SpecialFunctions.Trigonometric.Deriv"
+      ],
+      "namespace": "Papers.arxiv_2510_24080",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2510.24080/Papers/arxiv_2510_24080/PoincareCurve.lean",
+          "first": 111,
+          "last": 118
+        },
+        {
+          "path": "arxiv/2510.24080/Papers/arxiv_2510_24080/PoincareCurve.lean",
+          "first": 161,
+          "last": 201
+        }
+      ],
+      "title": "Integrable nonlinear oscillators with polynomial invariants: construction, Poincare geometry, and an analytic stability boundary",
+      "categories": [
+        "math.DS"
+      ],
+      "paper_version": "v1"
+    },
+    "2505.11657": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-1",
+      "imports": [
+        "Analysis.Calculus.Deriv.MeanValue",
+        "Analysis.SpecialFunctions.ExpDeriv"
+      ],
+      "namespace": "Papers.arxiv_2505_11657",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2505.11657/Papers/arxiv_2505_11657/NicholsonBounds.lean",
+          "first": 136,
+          "last": 148
+        }
+      ],
+      "title": "Heteroclinic Connection in a Nicholson's delayed model with Harvesting term",
+      "categories": [
+        "math.DS"
+      ],
+      "paper_version": "v1"
+    },
+    "2502.04610": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-2",
+      "imports": [
+        "Analysis.Normed.Group.Bounded",
+        "Algebra.Order.BigOperators.Ring.Finset"
+      ],
+      "namespace": "Papers.arxiv_2502_04610",
+      "preamble": "open Filter\nopen scoped Topology",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2502.04610/Papers/arxiv_2502_04610/HarmonicAverages.lean",
+          "first": 412,
+          "last": 434
+        }
+      ],
+      "title": "A note on logarithmic mean equicontinuity",
+      "categories": [
+        "math.DS"
+      ],
+      "paper_version": "v2"
+    },
+    "2506.10724": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-2",
+      "imports": [
+        "Analysis.SpecialFunctions.ExpDeriv",
+        "Analysis.Calculus.Deriv.Add",
+        "Analysis.Calculus.Deriv.Mul"
+      ],
+      "namespace": "Papers.arxiv_2506_10724",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2506.10724/Papers/arxiv_2506_10724/DeterministicDynamics.lean",
+          "first": 257,
+          "last": 267
+        },
+        {
+          "path": "arxiv/2506.10724/Papers/arxiv_2506_10724/DeterministicDynamics.lean",
+          "first": 304,
+          "last": 313
+        }
+      ],
+      "title": "Detecting transitions from steady states to chaos with gamma distribution",
+      "categories": [
+        "math.PR",
+        "nlin.CD"
+      ],
+      "paper_version": "v1"
+    },
+    "2511.00672": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-2",
+      "imports": [
+        "Analysis.Calculus.FDeriv.Basic",
+        "Data.Matrix.Basic",
+        "Algebra.BigOperators.Ring.Finset"
+      ],
+      "namespace": "Papers.arxiv_2511_00672",
+      "preamble": "noncomputable section",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "arxiv/2511.00672/Papers/arxiv_2511_00672/SpectralStructure.lean",
+          "first": 293,
+          "last": 295
+        },
+        {
+          "path": "arxiv/2511.00672/Papers/arxiv_2511_00672/ShockFrameExpansion.lean",
+          "first": 113,
+          "last": 147
+        }
+      ],
+      "title": "Similarity Solutions of Shock Formation for First-order Strictly Hyperbolic Systems",
+      "categories": [
+        "math.AP",
+        "math-ph",
+        "math.MP"
+      ],
+      "paper_version": "v2"
+    },
+    "2511.00393": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-2",
+      "imports": [
+        "Data.Int.Interval",
+        "Algebra.BigOperators.Ring.Finset"
+      ],
+      "namespace": "Papers.arxiv_2511_00393",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2511.00393/Papers/arxiv_2511_00393/DirectionalVariation.lean",
+          "first": 109,
+          "last": 144
+        },
+        {
+          "path": "arxiv/2511.00393/Papers/arxiv_2511_00393/DirectionalVariation.lean",
+          "first": 160,
+          "last": 165
+        }
+      ],
+      "title": "Sharp Gagliardo-Nirenberg inequality and logarithmic Sobolev inequality on integer lattices",
+      "categories": [
+        "math.AP",
+        "math.CO"
+      ],
+      "paper_version": "v1"
+    },
+    "2505.01593": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-2",
+      "imports": [
+        "Data.Set.Countable"
+      ],
+      "namespace": "Papers.arxiv_2505_01593",
+      "preamble": "universe u",
+      "postamble": "end Syntax\nend Formula",
+      "parts": [
+        {
+          "path": "arxiv/2505.01593/Papers/arxiv_2505_01593/Syntax.lean",
+          "first": 124,
+          "last": 145
+        },
+        {
+          "path": "arxiv/2505.01593/Papers/arxiv_2505_01593/Syntax.lean",
+          "first": 207,
+          "last": 240
+        },
+        {
+          "path": "arxiv/2505.01593/Papers/arxiv_2505_01593/Syntax.lean",
+          "first": 247,
+          "last": 251
+        }
+      ],
+      "title": "Bilateral base-extension semantics",
+      "categories": [
+        "math.LO",
+        "cs.LO"
+      ],
+      "paper_version": "v1"
+    },
+    "2507.23498": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-2",
+      "imports": [
+        "Logic.Function.Iterate",
+        "Basic.Complex.Basic",
+        "Data.Set.Function"
+      ],
+      "namespace": "Papers.arxiv_2507_23498",
+      "preamble": "open Function Set",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "arxiv/2507.23498/Papers/arxiv_2507_23498/Basic.lean",
+          "first": 113,
+          "last": 132
+        }
+      ],
+      "title": "On the lattice property of the Koopman operator spectrum",
+      "categories": [
+        "math.DS",
+        "math.FA",
+        "nlin.CD"
+      ],
+      "paper_version": "v1"
+    },
+    "2505.17289": {
+      "repo": "google-deepmind/formal-papers-2025",
+      "commit": "c35046c6f54f42487dcdc813a46d326f771723eb",
+      "group": "analysis-2",
+      "imports": [
+        "Combinatorics.SimpleGraph.Dart"
+      ],
+      "namespace": "Papers.arxiv_2505_17289",
+      "preamble": "open Finset",
+      "postamble": "end EdgeOrientation",
+      "parts": [
+        {
+          "path": "arxiv/2505.17289/Papers/arxiv_2505_17289/Calculus.lean",
+          "first": 71,
+          "last": 122
+        }
+      ],
+      "title": "The Poisson's Problems on graphs",
+      "categories": [
+        "math.AP"
+      ],
+      "paper_version": "v1"
+    }
+  },
+  "targets": {
+    "ProjectionPythagoras": {
+      "paper": "2505.09061",
+      "target": "Papers.arxiv_2505_09061.FedKaczmarz.norm_sq_orthHyperplaneProj",
+      "levels": ""
+    },
+    "ProjectionContraction": {
+      "paper": "2505.09061",
+      "target": "Papers.arxiv_2505_09061.FedKaczmarz.norm_orthHyperplaneProj_le",
+      "levels": ""
+    },
+    "CompactonNonnegative": {
+      "paper": "2508.18994",
+      "target": "Papers.arxiv_2508_18994.compactonK22_nonneg",
+      "levels": ""
+    },
+    "CompactonSupport": {
+      "paper": "2508.18994",
+      "target": "Papers.arxiv_2508_18994.compactonK22_eq_zero_of_lt_abs",
+      "levels": ""
+    },
+    "RealDiagonalHermitian": {
+      "paper": "2505.00791",
+      "target": "Papers.arxiv_2505_00791.realDiag_isHermitian",
+      "levels": "u"
+    },
+    "RealDiagonalInverse": {
+      "paper": "2505.00791",
+      "target": "Papers.arxiv_2505_00791.realDiag_inv",
+      "levels": "u"
+    },
+    "BinaryValueBound": {
+      "paper": "2508.03987",
+      "target": "Papers.arxiv_2508_03987.natOfBits_lt",
+      "levels": ""
+    },
+    "BinaryComplement": {
+      "paper": "2508.03987",
+      "target": "Papers.arxiv_2508_03987.natOfBits_not",
+      "levels": ""
+    },
+    "SymmetricInverseDomain": {
+      "paper": "2507.15537",
+      "target": "Papers.arxiv_2507_15537.mem_invDomain_iff_abs",
+      "levels": ""
+    },
+    "InverseDomainCompact": {
+      "paper": "2507.15537",
+      "target": "Papers.arxiv_2507_15537.isCompact_invDomain",
+      "levels": ""
+    },
+    "ChebyshevRatioPositive": {
+      "paper": "2510.11786",
+      "target": "Papers.arxiv_2510_11786.chebRatio_pos",
+      "levels": ""
+    },
+    "ChebyshevRatioUpper": {
+      "paper": "2510.11786",
+      "target": "Papers.arxiv_2510_11786.chebRatio_lt_one",
+      "levels": ""
+    },
+    "EntropyIntegrandContinuous": {
+      "paper": "2503.14047",
+      "target": "Papers.arxiv_2503_14047.continuous_slogsFun",
+      "levels": ""
+    },
+    "TemporalDuality": {
+      "paper": "2509.10146",
+      "target": "Papers.arxiv_2509_10146.Formula.boxPlus_equiv_neg_diamondPlus_neg",
+      "levels": "u"
+    },
+    "SubwordSplit": {
+      "paper": "2504.21429",
+      "target": "Papers.arxiv_2504_21429.Subword.sublistForall₂_append_right_iff",
+      "levels": "u"
+    },
+    "ThueMorseLength": {
+      "paper": "2507.23659",
+      "target": "Papers.arxiv_2507_23659.thueMorse_length",
+      "levels": ""
+    },
+    "MorphismLength": {
+      "paper": "2507.23659",
+      "target": "Papers.arxiv_2507_23659.tau_length",
+      "levels": ""
+    },
+    "TriangleOrientation": {
+      "paper": "2510.09417",
+      "target": "Papers.arxiv_2510_09417.orient_add_orient",
+      "levels": ""
+    },
+    "TriangleBarycentric": {
+      "paper": "2510.09417",
+      "target": "Papers.arxiv_2510_09417.orient_barycentric_smul",
+      "levels": ""
+    },
+    "CycleDistanceZero": {
+      "paper": "2512.00506",
+      "target": "Papers.arxiv_2512_00506.cycleDist_eq_zero_iff",
+      "levels": ""
+    },
+    "CycleDiameterBound": {
+      "paper": "2512.00506",
+      "target": "Papers.arxiv_2512_00506.cycleDist_le_half",
+      "levels": ""
+    },
+    "RieszEnergyNonnegative": {
+      "paper": "2502.01163",
+      "target": "Papers.arxiv_2502_01163.rieszEnergy_nonneg",
+      "levels": "u"
+    },
+    "RieszEnergyComparison": {
+      "paper": "2502.01163",
+      "target": "Papers.arxiv_2502_01163.rieszEnergy_le_rieszEnergy",
+      "levels": "u,v"
+    },
+    "DepthMaximum": {
+      "paper": "2511.19375",
+      "target": "Papers.arxiv_2511_19375.mahalanobisDepth1D_eq_one_iff",
+      "levels": ""
+    },
+    "DepthPositive": {
+      "paper": "2511.19375",
+      "target": "Papers.arxiv_2511_19375.mahalanobisDepth1D_pos",
+      "levels": ""
+    },
+    "ActiveMaskMembership": {
+      "paper": "2508.01418",
+      "target": "Papers.arxiv_2508_01418.mem_activeParamSet_iff",
+      "levels": "v,w"
+    },
+    "ShrinkageInterval": {
+      "paper": "2505.10715",
+      "target": "Papers.arxiv_2505_10715.daspScalarShrinkage_mem_Ioc",
+      "levels": ""
+    },
+    "ShrinkageContraction": {
+      "paper": "2505.10715",
+      "target": "Papers.arxiv_2505_10715.abs_one_sub_daspScalarShrinkage_mul_le",
+      "levels": ""
+    },
+    "NoiseFactorMaximum": {
+      "paper": "2506.14722",
+      "target": "Papers.arxiv_2506_14722.staircaseStepExcessNoiseFactor_le_nine_eighths",
+      "levels": ""
+    },
+    "NoiseFactorEquality": {
+      "paper": "2506.14722",
+      "target": "Papers.arxiv_2506_14722.staircaseStepExcessNoiseFactor_eq_nine_eighths_iff",
+      "levels": ""
+    },
+    "FilterNormPositive": {
+      "paper": "2501.10166",
+      "target": "Papers.arxiv_2501_10166.filterNorm_pos",
+      "levels": ""
+    },
+    "RealFilterNorm": {
+      "paper": "2501.10166",
+      "target": "Papers.arxiv_2501_10166.filterNorm_ofReal",
+      "levels": ""
+    },
+    "PositiveDefiniteSymmetry": {
+      "paper": "2509.04220",
+      "target": "Papers.arxiv_2509_04220.isSymm_of_posDef",
+      "levels": "u"
+    },
+    "NoiseCorrelationSymmetric": {
+      "paper": "2507.12313",
+      "target": "Papers.arxiv_2507_12313.dichotomousAutocorr_symm",
+      "levels": ""
+    },
+    "NoiseCorrelationDiagonal": {
+      "paper": "2507.12313",
+      "target": "Papers.arxiv_2507_12313.dichotomousAutocorr_self",
+      "levels": ""
+    },
+    "AffineIteration": {
+      "paper": "2508.18305",
+      "target": "Papers.arxiv_2508_18305.Nat.iterate_affineLinearMap",
+      "levels": ""
+    },
+    "TwoAdicGreatest": {
+      "paper": "2510.22805",
+      "target": "Papers.arxiv_2510_22805.isGreatest_pow_two_dvd",
+      "levels": ""
+    },
+    "CosetGraphIntersection": {
+      "paper": "2511.22750",
+      "target": "Papers.arxiv_2511_22750.cosetIntersectionGraph_adj_inl_inr_coset",
+      "levels": "u"
+    },
+    "ConjugateStabilizer": {
+      "paper": "2503.14511",
+      "target": "Papers.arxiv_2503_14511.stabilizer_smul_eq",
+      "levels": "u,v"
+    },
+    "CayleyConnectivity": {
+      "paper": "2502.19372",
+      "target": "Papers.arxiv_2502_19372.connected_cayleyGraph_of_closure_eq_top",
+      "levels": "u"
+    },
+    "CountableFreeAlgebra": {
+      "paper": "2510.25455",
+      "target": "Papers.arxiv_2510_25455.countable_freeAlgebra_bot_subfield",
+      "levels": "u,v"
+    },
+    "OpenSetInfimum": {
+      "paper": "2510.00987",
+      "target": "Papers.arxiv_2510_00987.iInf_opens_eq_interior_iInter",
+      "levels": "u,v"
+    },
+    "UniformMetric": {
+      "paper": "2508.05566",
+      "target": "Papers.arxiv_2508_05566.dist_continuousMap_Icc_eq_sSup",
+      "levels": ""
+    },
+    "GraphPathReversal": {
+      "paper": "2512.15975",
+      "target": "Papers.arxiv_2512_15975.IsKappaPath.symm",
+      "levels": "u"
+    },
+    "RectangularLatticeCoordinates": {
+      "paper": "2512.07839",
+      "target": "Papers.arxiv_2512_07839.mem_rectLattice_iff",
+      "levels": ""
+    },
+    "HalfspaceReflection": {
+      "paper": "2511.22393",
+      "target": "Papers.arxiv_2511_22393.halfspaceVolume_neg",
+      "levels": ""
+    },
+    "GramDistanceFactor": {
+      "paper": "2502.18908",
+      "target": "Papers.arxiv_2502_18908.det_gram_eq_mul_infDist_sq",
+      "levels": "u"
+    },
+    "RidgeAtomContinuity": {
+      "paper": "2508.17410",
+      "target": "Papers.arxiv_2508_17410.continuous_ridgeAtom_prod",
+      "levels": ""
+    },
+    "SparsePolynomialMultiplicity": {
+      "paper": "2505.01189",
+      "target": "Papers.arxiv_2505_01189.rootMultiplicity_lt_support_card",
+      "levels": "u"
+    },
+    "PrincipalLogSquare": {
+      "paper": "2506.12112",
+      "target": "Papers.arxiv_2506_12112.log_sq_eq_two_mul_log_of_re_pos",
+      "levels": ""
+    },
+    "ComplexLogExponential": {
+      "paper": "2506.12112",
+      "target": "Papers.arxiv_2506_12112.exp_sub_half_log_sq_eq_exp_div_of_re_pos",
+      "levels": ""
+    },
+    "StrictBernoulli": {
+      "paper": "2508.07158",
+      "target": "Papers.arxiv_2508_07158.rpow_sub_one_lt_mul",
+      "levels": ""
+    },
+    "BackwardDifferenceTwo": {
+      "paper": "2501.15680",
+      "target": "Papers.arxiv_2501_15680.backDiff_two",
+      "levels": "u"
+    },
+    "DiscountedSignPath": {
+      "paper": "2503.12775",
+      "target": "Papers.arxiv_2503_12775.ProbabilityTheory.arwPathSum_abs_le_geom",
+      "levels": ""
+    },
+    "CantorDiagonal": {
+      "paper": "2510.15321",
+      "target": "Papers.arxiv_2510_15321.cantorBinaryDiag_notMem_range",
+      "levels": ""
+    },
+    "InsufficientSubset": {
+      "paper": "2504.17543",
+      "target": "Papers.arxiv_2504_17543.IsInsufficientSubset.subset",
+      "levels": ""
+    },
+    "FiniteMomentSquareIntegrable": {
+      "paper": "2511.17281",
+      "target": "Papers.arxiv_2511_17281.rpow_integrable_imp_memLp_two",
+      "levels": "u"
+    },
+    "ThirdDerivativeEnvelope": {
+      "paper": "2510.24080",
+      "target": "Papers.arxiv_2510_24080.hasDerivAt_deriv_deriv_quadEnvelope",
+      "levels": ""
+    },
+    "NicholsonIncreasing": {
+      "paper": "2505.11657",
+      "target": "Papers.arxiv_2505_11657.monotoneOn_mul_exp_neg_Icc",
+      "levels": ""
+    },
+    "RickerDerivative": {
+      "paper": "2506.10724",
+      "target": "Papers.arxiv_2506_10724.hasDerivAt_rickerMap",
+      "levels": ""
+    },
+    "QuadraticFluxAdditivity": {
+      "paper": "2511.00672",
+      "target": "Papers.arxiv_2511_00672.quadraticFluxVector_add_left",
+      "levels": ""
+    },
+    "TwoSidedTelescoping": {
+      "paper": "2511.00393",
+      "target": "Papers.arxiv_2511_00393.two_mul_eq_sum_Ico_sub_add_sum_Ico_sub",
+      "levels": ""
+    },
+    "FormulaDualInvolution": {
+      "paper": "2505.01593",
+      "target": "Papers.arxiv_2505_01593.Formula.dual_dual",
+      "levels": "u"
+    },
+    "KoopmanConservation": {
+      "paper": "2507.23498",
+      "target": "Papers.arxiv_2507_23498.discreteKoopman_conserved_of_eigen_one",
+      "levels": "u"
+    },
+    "OrientedEdgeEndpoints": {
+      "paper": "2505.17289",
+      "target": "Papers.arxiv_2505_17289.EdgeOrientation.mem_edgeSet_iff",
+      "levels": "u"
+    },
+    "CesaroBoundedRange": {
+      "paper": "2502.04610",
+      "target": "Papers.arxiv_2502_04610.isBounded_range_cesaro_of_isBounded",
+      "levels": ""
+    }
+  },
+  "controls": {
+    "ProjectionContraction": [
+      "≤ norm(y)",
+      "< norm(y)"
+    ],
+    "CompactonNonnegative": [
+      "Conclude 0 ≤ compacton",
+      "Conclude 0 < compacton"
+    ],
+    "BinaryValueBound": [
+      "< 2 ^ n",
+      "≤ 2 ^ n"
+    ],
+    "TemporalDuality": [
+      "mtlEventuallyFuture(I,mtlNegation(A))",
+      "mtlAlwaysFuture(I,mtlNegation(A))"
+    ],
+    "RealDiagonalInverse": [
+      "realDiagonal(map(i,reciprocal(a(i))))",
+      "realDiagonal(a)"
+    ],
+    "TwoAdicGreatest": [
+      "Assume 1 ≤ n",
+      "Assume 0 ≤ n"
+    ],
+    "StrictBernoulli": [
+      "< m × (a − 1)",
+      "≤ m × (a − 1)"
+    ],
+    "KoopmanConservation": [
+      "Assume every(x,f(T(x)) = f(x))",
+      "Assume every(x,f(T(x)) = 0)"
+    ]
+  }
+}

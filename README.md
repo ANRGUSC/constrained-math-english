@@ -4,7 +4,13 @@
 
 Here, **one-to-one** means that each accepted statement has exactly one formal reading under a fixed language version and its definitions. Lean checks that reading. Different phrasings can still express the same proposition. A mathematician reviewing a translation from a paper must still decide whether it captures the author's intent.
 
-## Twenty more papers
+## Fifty further papers across research mathematics
+
+[Explore 66 new standalone readings from 50 papers](books/RESEARCH50.md) spanning 26 primary arXiv categories, including abstract algebra, topology, probability, optimization, temporal logic, quantum mathematics, and differential equations. Both compilers agree and Lean accepts all 66 exact proposition comparisons to selected pinned declarations. Together the development corpora cover **79 papers, 183 controlled sections/readings and 184 exact comparisons** (including compound comparisons and one open conjecture). These are selected formalization-backed examples, not whole-paper coverage or blind manuscript fidelity.
+
+[Read the two independent simulated mathematician reviews](books/READABILITY.md). The new English binder spellings, labeled conclusions, mathematical glossaries and deterministic [reading aid](books/reader.py) respond to both reviewers' feedback. Actual human comprehension has not yet been measured.
+
+## Earlier twenty-paper expansion
 
 [Explore 42 additional standalone readings from twenty papers](books/FRONTIER.md), including graph algorithms, finite-set optimization, coding theory, certified numerical analysis and abstract algebra. The two compilers agree on all 42 and Lean checks each against the pinned theorem type. One proof replay uses a documented proof-only Mathlib compatibility patch.
 

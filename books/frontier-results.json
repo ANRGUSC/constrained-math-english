@@ -3,10 +3,10 @@
   "inputs": {
     "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
     "lake-manifest.json": "cf92ec6a582405640cb227e9795194426e9eed60270f3339e992595d7370214f",
-    "RosettaMath/Book.lean": "75367c5cbc7dec09e3291afb0fe1ba44bb13f4328ddc1277f65f3970254b668c",
+    "RosettaMath/Book.lean": "5126f60df446015e283196e182e6a8aa6e859e500f681ac223e788b8197661ec",
     "books/Main.lean": "9b559dff6e0c64fb522bb5fde4fe9e9ec3b739df50f191080fec7be0d4a2a52e",
-    "books/reference.py": "a8b62349c1f357cc0197c83f5f22d0c195094426d49d788bc06ee6682bf21d58",
-    "books/check.py": "c3ce64961cb2651d7a174207d071c461afdaef502a2aef287e1877782f4e949a",
+    "books/reference.py": "c04bb83d736b5c19ca9effccd9d2b55f03e2156420a35b877a40a5473240d32f",
+    "books/check.py": "57a31a55f6cda24b718f0dc0aa97b758ec0fbebc631a49fb32e5716aef79cbbb",
     "books/common.lex": "4cd984ce74072851683fc1cf1e139aff4f9761f49fa7ba845a661d73d46f8fc8",
     "books/engineering.lex": "b036c577baa48b3a51e71d0a70d4018f81ab661d2b559a30616d692fc07d3996",
     "books/frontier.lex": "8ad740dc6ca3887d7d07cf12be96200f5146cf51de3c7411b9c6c299bd2f5838",

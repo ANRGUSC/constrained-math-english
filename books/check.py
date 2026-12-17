@@ -24,7 +24,7 @@ def docs(which,path=None):
 
 def dictionary(which):
     result={}
-    for name in (('common','engineering',which) if which=='frontier' else ('common',which)):
+    for name in (('common','engineering','frontier',which) if which=='research50' else ('common','engineering',which) if which=='frontier' else ('common',which)):
         for line in (HERE/(name+'.lex')).read_text().splitlines():
             key,value=line.split('\t' if line.startswith('@') else ' ',1)
             if key in result or 'Statement' in value or 'PaperPoint' in value:
@@ -108,7 +108,7 @@ def main():
     parser.add_argument('--check',choices=['tina','markov','both'])
     parser.add_argument('--export',type=Path)
     parser.add_argument('--document',type=Path,help='Compile a separate book, without replay')
-    parser.add_argument('--profile',choices=['tina','markov','engineering','frontier'])
+    parser.add_argument('--profile',choices=['tina','markov','engineering','frontier','research50'])
     opts=parser.parse_args()
     if bool(opts.document)!=bool(opts.profile) or (opts.document and (opts.check or opts.export)):
         parser.error('Use --document and --profile together, without --check or --export')

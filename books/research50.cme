@@ -1,0 +1,379 @@
+# ProjectionPythagoras
+For every natural number n
+For every u y as euclidean(n)
+Conclude norm(hyperplaneProjection(u,y)) ^ 2 = norm(y) ^ 2 − realInner(u,y) ^ 2 / norm(u) ^ 2
+
+# ProjectionContraction
+For every natural number n
+For every u y as euclidean(n)
+Conclude norm(hyperplaneProjection(u,y)) ≤ norm(y)
+
+# CompactonNonnegative
+For every real number c
+Assume 0 ≤ c
+For every real number x
+Conclude 0 ≤ compacton(c,x)
+
+# CompactonSupport
+For every real number c x
+Assume 2 × pi < abs(x)
+Conclude compacton(c,x) = 0
+
+# RealDiagonalHermitian
+For every N as type with decidable equality
+For every function a from N to real
+Conclude hermitian(realDiagonal(a))
+
+# RealDiagonalInverse
+For every N as decidable finite type
+For every function a from N to real
+Assume every(i,a(i) ≠ 0)
+Conclude reciprocal(realDiagonal(a)) = realDiagonal(map(i,reciprocal(a(i))))
+
+# BinaryValueBound
+For every natural number n
+For every function x from indices(n) to boolean
+Conclude binaryValue(x) < 2 ^ n
+
+# BinaryComplement
+For every natural number n
+For every function x from indices(n) to boolean
+Conclude binaryValue(map(j,booleanNot(x(j)))) + binaryValue(x) = 2 ^ n − 1
+
+# SymmetricInverseDomain
+For every real number a x
+Assume 0 ≤ a
+Conclude x in union(closedInterval(−1,−a),closedInterval(a,1)) iff (a ≤ abs(x) and abs(x) ≤ 1)
+
+# InverseDomainCompact
+For every real number a
+Conclude compact(union(closedInterval(−1,−a),closedInterval(a,1)))
+
+# ChebyshevRatioPositive
+For every real number a b
+Assume 0 < a
+Assume a < b
+Conclude 0 < (sqrt(b / a) − 1) / (sqrt(b / a) + 1)
+
+# ChebyshevRatioUpper
+For every real number a b
+Conclude (sqrt(b / a) − 1) / (sqrt(b / a) + 1) < 1
+
+# EntropyIntegrandContinuous
+Conclude continuous(realMap(s,−s × ln(s)))
+
+# TemporalDuality
+For every P as type
+For every I as nonemptyRationalIntervals
+For every A as mtlFormula(P)
+Conclude mtlEquivalent(mtlAlwaysFuture(I,A),mtlNegation(mtlEventuallyFuture(I,mtlNegation(A))))
+
+# SubwordSplit
+For every A as preordered type
+For every w u v as lists(A)
+Conclude orderedSubword(w,append(u,v)) iff someOf(a,lists(A),someOf(b,lists(A),w = append(a,b) and orderedSubword(a,u) and orderedSubword(b,v)))
+
+# ThueMorseLength
+For every natural number k
+Conclude wordLength(thueMorse(k)) = 2 ^ k
+
+# MorphismLength
+For every w as lists(boolean)
+Conclude wordLength(thueMorseMorphism(w)) = 2 × wordLength(w)
+
+# TriangleOrientation
+For every p r q u as euclidean(2)
+Conclude orientation(p,u,r) + orientation(r,u,q) = orientation(p,u,q) − orientation(p,r,q)
+
+# TriangleBarycentric
+For every p r q u as euclidean(2)
+Conclude scale(orientation(q,u,r),p) + scale(orientation(p,u,q),r) + scale(orientation(r,u,p),q) = scale(orientation(p,r,q),u)
+
+# CycleDistanceZero
+For every natural number n
+For every u v as indices(n)
+Conclude cycleDistance(u,v) = 0 iff u = v
+
+# CycleDiameterBound
+For every natural number n
+For every u v as indices(n)
+Conclude cycleDistance(u,v) ≤ n / 2
+
+# RieszEnergyNonnegative
+For every X as pseudometric type
+For every natural number n
+For every function P from indices(n) to X
+For every real number s
+For every finite subset S of indices(n)
+Conclude 0 ≤ rieszEnergy(P,s,S)
+
+# RieszEnergyComparison
+For every X as pseudometric type
+For every natural number n
+For every Y as second pseudometric type
+For every function P from indices(n) to X
+For every function Q from indices(n) to Y
+For every real number s
+For every finite subset S of indices(n)
+Assume forMembers(p,S,forMembers(q,S,p < q implies 1 / distance(P(p),P(q)) ^ s ≤ 1 / distance(Q(p),Q(q)) ^ s))
+Conclude rieszEnergy(P,s,S) ≤ rieszEnergy(Q,s,S)
+
+# DepthMaximum
+For every real number m s
+Assume 0 < s
+For every real number x
+Conclude mahalanobisDepth(m,s,x) = 1 iff x = m
+
+# DepthPositive
+For every real number m s
+Assume 0 < s
+For every real number x
+Conclude 0 < mahalanobisDepth(m,s,x)
+
+# ActiveMaskMembership
+For every I J as second and third finite types
+For every m as matrixOfType(I,J,real)
+For every p as pairs(I,J)
+Conclude p in activeMask(m) iff m(first(p),second(p)) = 1
+
+# ShrinkageInterval
+For every real number l
+Conclude reciprocal(1 + l ^ 2) in rightClosed(0,1)
+Also: Strict case
+  Assume l ≠ 0
+  Conclude reciprocal(1 + l ^ 2) < 1
+
+# ShrinkageContraction
+For every real number l y
+Conclude abs((1 − reciprocal(1 + l ^ 2)) × y) ≤ abs(y)
+
+# NoiseFactorMaximum
+For every real number p
+Assume 0 ≤ p
+Assume p ≤ 1
+Conclude (1 + 3 × p) / (1 + p) ^ 2 ≤ 9 / 8
+
+# NoiseFactorEquality
+For every real number p
+Assume 0 ≤ p
+Assume p ≤ 1
+Conclude (1 + 3 × p) / (1 + p) ^ 2 = 9 / 8 iff p = 1 / 3
+
+# FilterNormPositive
+For every function p from natural to complex
+For every natural number d
+Assume someOf(i,natural,i < d and p(i) ≠ 0)
+Conclude 0 < firNorm(p,d)
+
+# RealFilterNorm
+For every function p from natural to real
+For every natural number d
+Conclude firNorm(map(i,asComplex(p(i))),d) = sqrt(sumBefore(i,d,p(i) ^ 2))
+
+# PositiveDefiniteSymmetry
+For every I as type
+For every M as matrixOfType(I,I,real)
+Assume positiveDefinite(M)
+Conclude symmetricMatrix(M)
+
+# NoiseCorrelationSymmetric
+For every real number v G t s
+Conclude noiseCorrelation(v,G,s,t) = noiseCorrelation(v,G,t,s)
+
+# NoiseCorrelationDiagonal
+For every real number v G t
+Conclude noiseCorrelation(v,G,t,t) = v ^ 2
+
+# AffineIteration
+For every a b z n as natural
+Show iterate(map(x,a × x + b),n,z) = a ^ n × z + sumBefore(j,n,a ^ j × b)
+
+# TwoAdicGreatest
+For every n as natural
+Assume 1 ≤ n
+Show greatestElement(setOf(k,natural,divides(2 ^ k,n)),multiplicity(2,n))
+
+# CosetGraphIntersection
+For every G as group
+For every H K as subgroups(G)
+For every y as leftCosets(G,H)
+For every z as leftCosets(G,K)
+Show adjacent(cosetIntersectionGraph(H,K),leftSummand(y),rightSummand(z)) iff nonemptySet(intersection(cosetSet(G,H,y),cosetSet(G,K,z)))
+
+# ConjugateStabilizer
+For every G X as group and action space
+For every g as G
+For every x as X
+Show stabilizer(G,scale(g,x)) = conjugateSubgroup(g,stabilizer(G,x))
+
+# CayleyConnectivity
+For every G as group
+For every S as subsets(G)
+Assume subgroupGeneratedBy(S) = wholeSubgroup(G)
+Show connectedGraph(cayleyGraph(S))
+
+# CountableFreeAlgebra
+For every K as second field
+For every I as countable type
+Show countable(freeAlgebra(primeSubfield(K),I))
+
+# OpenSetInfimum
+For every topological space X
+For every I as second index sort
+For every W as functions(I,openSubsets(X))
+Show infimumOf(i,W(i)) = openInterior(indexedIntersection(i,underlyingSet(W(i),X)))
+
+# UniformMetric
+For every e f as continuousFunctions(unitInterval,real)
+Show distance(e,f) = supremum(image(map(x,abs(e(x) − f(x))),universalSet))
+
+# GraphPathReversal
+For every X as type
+For every G as graph(X)
+For every x y as X
+For every m as natural
+For every P as functions(indices(m + 1),X)
+Assume finiteGraphPath(G,x,y,m,P)
+Show finiteGraphPath(G,y,x,m,compose(P,reversedIndex))
+
+# RectangularLatticeCoordinates
+For every m as integer
+For every v as euclidean(2)
+Show v in rectangularLattice(m) iff someOf(p,integer,someOf(q,integer,v(0) = asReal(p) and v(1) = asReal(q) × sqrt(asReal(m))))
+
+# HalfspaceReflection
+For every n as natural
+For every K as subsets(euclidean(n))
+For every t as real
+For every x as euclidean(n)
+Show halfspaceVolume(negatedSet(K),t,− x) = halfspaceVolume(K,t,x)
+
+# GramDistanceFactor
+For every H as real inner product space
+For every k as natural
+For every v as functions(indices(k + 1),H)
+Show determinant(gramMatrix(real,v)) = determinant(gramMatrix(real,initialTuple(v))) × distanceToSet(v(lastIndex(k)),underlyingSet(linearSpan(real,range(initialTuple(v))),H)) ^ 2
+
+# RidgeAtomContinuity
+For every d as natural
+For every K as functions(real,functions(real,real))
+Assume continuous(uncurry(K))
+Show continuous(typedMap(p,pairs(ridgeParameters(d),euclidean(d)),ridgeAtom(K,first(p),second(p))))
+
+# SparsePolynomialMultiplicity
+For every D as integral domain
+For every p as polynomials(D)
+Assume p ≠ 0
+For every a as D
+Assume a ≠ 0
+Assume characteristic(D) = 0 or degree(p) < characteristic(D)
+Show rootMultiplicity(p,a) < cardinality(polynomialSupport(p))
+
+# PrincipalLogSquare
+For every w as complex
+Assume 0 < realPart(w)
+Show complexLog(w ^ 2) = 2 × complexLog(w)
+
+# ComplexLogExponential
+For every w as complex
+Assume 0 < realPart(w)
+Show complexExponential(w ^ 2 − (1 / 2) × complexLog(w ^ 2)) = complexExponential(w ^ 2) / w
+
+# StrictBernoulli
+For every a m as real
+Assume 0 < a
+Assume a ≠ 1
+Assume 0 < m and m < 1
+Show a ^ m − 1 < m × (a − 1)
+
+# BackwardDifferenceTwo
+For every E as real module
+For every h as real
+For every f as functions(real,E)
+For every t as real
+Show backwardDifference(2,h,f,t) = f(t) − scale(asReal(2),f(t − h)) + f(t − 2 × h)
+
+# DiscountedSignPath
+For every a as real
+Assume 0 ≤ a
+Assume a < 1
+For every t as natural
+For every e as sequence
+Assume forMembers(s,naturalFinInterval(1,t),e(s) = − 1 or e(s) = 1)
+Show abs(discountedPathSum(a,t,e)) ≤ (1 − a ^ t) / (1 − a)
+
+# CantorDiagonal
+For every s as functions(natural,functions(natural,indices(2)))
+Show not (diagonalBinarySequence(s) in functionRange(s))
+
+# InsufficientSubset
+For every n as natural
+For every w as functions(indices(n),real)
+Assume every(i,0 ≤ w(i))
+For every q as real
+For every S T as finiteSubsets(indices(n))
+Assume subset(S,T)
+Assume sumIn(i,T,w(i)) < q
+Show sumIn(i,S,w(i)) < q
+
+# FiniteMomentSquareIntegrable
+For every measurable probability space W with law P
+For every X as functions(W,real)
+Assume measurableAlmostEverywhere(X,P)
+For every p as real
+Assume 2 < p
+Assume integrable(map(x,abs(X(x)) ^ p),P)
+Show squareIntegrable(X,P)
+
+# ThirdDerivativeEnvelope
+For every w A B C t as real
+Show hasDerivative(derivative(derivative(trigonometricEnvelope(w,A,B,C))),− 4 × w ^ 2 × derivative(trigonometricEnvelope(w,A,B,C),t),t)
+
+# NicholsonIncreasing
+Show nondecreasingOn(realMap(y,y × exp(− y)),unitInterval)
+
+# CesaroBoundedRange
+For every x as sequence
+Assume boundedSet(functionRange(x))
+Show boundedSet(functionRange(sequenceOf(n,reciprocal(asReal(n)) × sumBefore(k,n,x(k)))))
+
+# RickerDerivative
+For every r x as real
+Show hasDerivative(realMap(t,t × exp(r × (1 − t))),(1 − r × x) × exp(r × (1 − x)),x)
+
+# QuadraticFluxAdditivity
+For every N as natural
+For every M as functions(functions(indices(N),real),matrix(N,N))
+For every f a b c as functions(indices(N),real)
+Show quadraticFlux(M,f,a + b,c) = quadraticFlux(M,f,a,c) + quadraticFlux(M,f,b,c)
+
+# TwoSidedTelescoping
+For every g as functions(integer,real)
+For every a b k as integer
+Assume a ≤ k
+Assume k ≤ b
+Assume g(a) = 0
+Assume g(b) = 0
+Show 2 × g(k) = sumIn(j,finiteHalfOpen(k,b),g(j) − g(j + 1)) + sumIn(j,finiteHalfOpen(a,k),g(j + 1) − g(j))
+
+# FormulaDualInvolution
+For every A as type
+For every f as bilateralFormulas(A)
+Show formulaDual(formulaDual(f)) = f
+
+# KoopmanConservation
+For every M as type
+For every T as functions(M,M)
+For every f as functions(M,complex)
+Assume every(x,f(T(x)) = f(x))
+For every n as natural
+For every x as M
+Show f(iterateMap(T,n,x)) = f(x)
+
+# OrientedEdgeEndpoints
+For every V as type
+For every G as graph(V)
+For every o as orientations(G)
+For every e as graphEdges(G)
+For every x as V
+Show x in unorderedEdge(e) iff sourceVertex(o,e) = x or destinationVertex(o,e) = x

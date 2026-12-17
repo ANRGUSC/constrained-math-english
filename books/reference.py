@@ -51,6 +51,32 @@ def expression(source,lex):
     assert pos==len(toks)
     return result
 
+def canonical_binder(raw, ex):
+    """Equivalent binder spellings; keep expressions and binder order intact."""
+    s=raw[2:] if ex and raw.startswith('a ') else raw
+    simple=[('natural number ','natural'),('real number ','real'),
+            ('rational number ','rational'),('complex number ','complex'),
+            ('natural ','natural'),('real ','real'),('integer ','integer'),
+            ('rational ','rational'),('complex ','complex'),('Boolean ','boolean'),
+            ('finite index set ','finite type'),('finite small index set ','finite small type')]
+    for prefix,sort in simple:
+        if s.startswith(prefix):
+            names=s[len(prefix):]
+            if all(map(var,names.split(' '))):
+                return names+' as '+sort
+    if s.startswith('function '):
+        parts=s[9:].split(' from ')
+        if len(parts)==2 and var(parts[0]):
+            domain_range=parts[1].split(' to ')
+            if len(domain_range)==2 and all(domain_range):
+                return parts[0]+' as functions('+','.join(domain_range)+')'
+    for word,constructor in [('finite subset ','finiteSubsets'),('subset ','subsets')]:
+        if s.startswith(word):
+            parts=s[len(word):].split(' of ')
+            if len(parts)==2 and var(parts[0]) and parts[1]:
+                return parts[0]+' as '+constructor+'('+parts[1]+')'
+    return raw
+
 def translate(source,lex):
     rows=source.splitlines()
     index=0
@@ -72,7 +98,8 @@ def translate(source,lex):
         if s.startswith(('For every ','There exists ')):
             ex=s.startswith('There')
             q='∃ ' if ex else '∀ '
-            b=s[13 if ex else 10:]
+            raw=s[13 if ex else 10:]
+            b=raw if '@'+raw in lex else canonical_binder(raw,ex)
             if '@'+b in lex:
                 assert not ex
                 raw=lex['@'+b]
@@ -99,10 +126,10 @@ def translate(source,lex):
                 assert '$' not in code
                 return q+code+', '+more(names)
             return ''.join(q+'v'+x+' : '+expr(sort)+', ' for x in names)+more(names)
-        if s=='Also': a=scope(level+2,active)
+        if s=='Also' or re.fullmatch(r'Also: [A-Za-z0-9 -]+',s): a=scope(level+2,active)
         else:
-            assert s.startswith('Show ')
-            a=expr(s[5:])
+            assert s.startswith(('Show ','Conclude '))
+            a=expr(s[5 if s.startswith('Show ') else 9:])
         if index<len(rows) and len(rows[index])-len(rows[index].lstrip())==level:
             return '('+a+') ∧ '+more()
         return a

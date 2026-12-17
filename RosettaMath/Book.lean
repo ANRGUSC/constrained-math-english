@@ -75,7 +75,39 @@ def scan (d : Dictionary) : List String → List Frame → List String → Optio
 
 def expr (d : Dictionary) (s : String) := scan d (tokens s) [] []
 
-def binder (d : Dictionary) (s : String) (ex : Bool) : Option String := do
+/-- A finite set of unambiguous English aliases. Normalize only binder heads,
+    never mathematical expressions or quoted vocabulary. -/
+def canonicalBinder (raw : String) (ex : Bool) : String := Id.run do
+  let s := if ex && raw.startsWith "a " then (raw.drop 2).toString else raw
+  let simple := [("natural number ", "natural"), ("real number ", "real"),
+    ("rational number ", "rational"), ("complex number ", "complex"),
+    ("natural ", "natural"), ("real ", "real"), ("integer ", "integer"),
+    ("rational ", "rational"), ("complex ", "complex"),
+    ("Boolean ", "boolean"), ("finite index set ", "finite type"),
+    ("finite small index set ", "finite small type")]
+  for (word,sort) in simple do
+    if s.startsWith word then
+      let names := (s.drop word.length).toString
+      if (names.splitOn " ").all variableName then return names ++ " as " ++ sort
+  if s.startsWith "function " then
+    if let [name,domainRange] := (s.drop 9).toString.splitOn " from " then
+      if let [dom,ran] := domainRange.splitOn " to " then
+        if variableName name && !dom.isEmpty && !ran.isEmpty then
+          return name ++ " as functions(" ++ dom ++ "," ++ ran ++ ")"
+  for (word,constructor) in [("finite subset ", "finiteSubsets"), ("subset ", "subsets")] do
+    if s.startsWith word then
+      if let [name,dom] := (s.drop word.length).toString.splitOn " of " then
+        if variableName name && !dom.isEmpty then
+          return name ++ " as " ++ constructor ++ "(" ++ dom ++ ")"
+  return raw
+
+def branchLabel (s : String) : Bool :=
+  s.startsWith "Also: " && !(s.drop 6).isEmpty &&
+    (s.drop 6).toString.toList.all (fun c => (c.toNat < 128 && c.isAlphanum) || c == ' ' || c == '-')
+
+def binder (d : Dictionary) (raw : String) (ex : Bool) : Option String := do
+  -- Explicit legacy dictionary phrases retain priority over spelling aliases.
+  let s := if (d.lookup ("@" ++ raw)).isSome then raw else canonicalBinder raw ex
   if let some code := d.lookup ("@" ++ s) then
     guard (!ex)
     return "∀ " ++ code ++ ", "
@@ -108,7 +140,7 @@ inductive Instruction where
   deriving Repr
 
 def line (d : Dictionary) (s : String) : Option Instruction := do
-  if s == "Also" then return .group
+  if s == "Also" || branchLabel s then return .group
   if s.startsWith "For every " then return .prefixOp (← binder d (s.drop 10).toString false)
   if s.startsWith "There exists " then return .prefixOp (← binder d (s.drop 13).toString true)
   if s.startsWith "Assume " then return .prefixOp ("(" ++ (← expr d (s.drop 7).toString) ++ ") → ")
@@ -117,6 +149,7 @@ def line (d : Dictionary) (s : String) : Option Instruction := do
     guard (variableName x)
     return .prefixOp ("let v" ++ x ++ " := " ++ (← expr d (String.intercalate " = " parts)) ++ "; ")
   if s.startsWith "Show " then return .assertion (← expr d (s.drop 5).toString)
+  if s.startsWith "Conclude " then return .assertion (← expr d (s.drop 9).toString)
   none
 
 abbrev Stack := List (Nat × String)

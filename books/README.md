@@ -8,6 +8,8 @@ This profile adds multiline reasoning about mathematical statements. It supports
 
 [Twenty-paper expansion](FRONTIER.md) provides variable-independent typed binder templates, dependent domains, finite subsets and products, modular congruence, almost-everywhere conditions and derivative-composition bounds.
 
+[Fifty-paper research expansion](RESEARCH50.md) extends the domain vocabulary from 50 pinned research projects, with [two independent simulated readability reviews](READABILITY.md) and a [mathematical glossary](RESEARCH50-GLOSSARY.md). In the research50 profile, for instance, `For every real number x` is equivalent to `For every x as real`, and `For every function f from A to B` to `For every f as functions(A,B)`. Use `Conclude` or `Show` and label an indented conjunction branch with `Also: Label`. Labels must contain only ASCII letters, digits, spaces and hyphens. The compiler treats labels as ordinary Also and legacy explicit binder entries take precedence over aliases. Use `python books/reader.py --profile research50 --id ProjectionPythagoras` for a mathematical reading aid alongside the canonical source. The reading aid is not certified; submit the exact canonical source with its pinned glossary for review.
+
 ## Development results
 
 | Paper | Manuscript claims with complete text | Compiled sections | Existing Lean declarations matched by reflexivity | Open conjectures without a prior target |
@@ -64,7 +66,7 @@ python books/test.py
 python books/check.py
 ```
 
-These checks do not require Mathlib. To compile a new document, put a heading such as `# Example` above the example body in a text file. Run `python books/check.py --document example.cme --profile tina` or use the markov profile. The two compilers must agree. This step produces a candidate Lean expression. Its types and names must still be checked in the appropriate model namespace. No raw user text is executed as Lean. For a kernel replay, follow [the pinned checkout instructions](../papers/README.md#replay) with the original repositories alongside this checkout. Then run
+These checks do not require Mathlib. Further offline corpus checks are `python books/test_engineering.py`, `python books/test_frontier.py`, and `python books/test_research50.py`. For Mathlib-backed replay see the corresponding corpus guides. To compile a new document, put a heading such as `# Example` above the example body in a text file. Run `python books/check.py --document example.cme --profile tina` or use the markov profile. The two compilers must agree. This step produces a candidate Lean expression. Its types and names must still be checked in the appropriate model namespace. No raw user text is executed as Lean. For a kernel replay, follow [the pinned checkout instructions](../papers/README.md#replay) with the original repositories alongside this checkout. Then run
 
 ```bash
 lake env lean books/Dispersion.lean
