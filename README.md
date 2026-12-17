@@ -4,6 +4,10 @@
 
 Here, **one-to-one** means that each accepted statement has exactly one formal reading under a fixed language version and its definitions. Lean checks that reading. Different phrasings can still express the same proposition. A mathematician reviewing a translation from a paper must still decide whether it captures the author's intent.
 
+## Twenty more papers
+
+[Explore 42 additional standalone readings from twenty papers](books/FRONTIER.md), including graph algorithms, finite-set optimization, coding theory, certified numerical analysis and abstract algebra. The two compilers agree on all 42 and Lean checks each against the pinned theorem type. One proof replay uses a documented proof-only Mathlib compatibility patch.
+
 ## Engineering examples
 
 [Explore 49 statements from seven additional papers](books/ENGINEERING.md), including gradient stability, system identification, EV charging and online learning. The examples pair controlled texts with exact Lean proof revisions. They were written with the formalizations visible.

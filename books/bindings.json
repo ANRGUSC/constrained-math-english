@@ -5,12 +5,12 @@
     "markov": "43e9c0b1556e4fee4560b6154cd3cd470ec18f9f"
   },
   "files": {
-    "RosettaMath/Book.lean": "a4c878129d4e67219b2c43101fdd146859a2d5973ca79c42778db1f4583a8306",
+    "RosettaMath/Book.lean": "75367c5cbc7dec09e3291afb0fe1ba44bb13f4328ddc1277f65f3970254b668c",
     "papers/manifest.json": "62b3e9841e4d6a974111db1e2a71507e3bd3fc6016f78ad5dd1b0f39ecd05cab",
     "books/Main.lean": "9b559dff6e0c64fb522bb5fde4fe9e9ec3b739df50f191080fec7be0d4a2a52e",
-    "books/reference.py": "32165cec9a48c599957b50a158e0e555916c4c325431ac7e2163c8342fde689d",
+    "books/reference.py": "a8b62349c1f357cc0197c83f5f22d0c195094426d49d788bc06ee6682bf21d58",
     "books/READ.md": "2af14dc31b1ca930a41e4ab318609f5b8396fc74e1ac8442ccda4b3c52b46160",
-    "books/check.py": "897ddc73ea47d7236320c6efba150da2a392bde1848cde0195cb20e94b800eca",
+    "books/check.py": "c3ce64961cb2651d7a174207d071c461afdaef502a2aef287e1877782f4e949a",
     "books/Dispersion.lean": "d484c41a5ceae7a05e6f771233d49cd0666e6b7f2f83cf08e49ed60e7a8ca964",
     "books/common.lex": "4cd984ce74072851683fc1cf1e139aff4f9761f49fa7ba845a661d73d46f8fc8",
     "books/tina.lex": "3cfbc0844912fe452895eb0ee6a7858e22822af3ee926a86cb2b20108c51be14",

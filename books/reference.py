@@ -80,7 +80,7 @@ def translate(source,lex):
                 declared=[name[1:] for group in re.findall(r"[({\[]([a-zA-Z0-9 ]+) :",raw)
                           for name in group.split() if name.startswith("v")]
                 return q+raw+', '+more(declared)
-            for word,op in [(' in ',' ∈ '),(' from ',' ≥ '),(' above ',' > '),
+            for word,op in [(' not in ',' ∉ '),(' distinct from ',' ≠ '),(' in ',' ∈ '),(' from ',' ≥ '),(' above ',' > '),
                             (' below ',' < '),(' through ',' ≤ ')]:
                 if word in b and ' as ' not in b:
                     x,v=b.split(word)
@@ -89,6 +89,15 @@ def translate(source,lex):
             names,sort=b.split(' as ')
             names=names.split()
             assert len(set(names))==len(names) and all(map(var,names))
+            if '@as '+sort in lex:
+                assert not ex and '$1' in lex['@as '+sort]
+                code=lex['@as '+sort]
+                for i,name in enumerate(names,1):
+                    mark='$'+str(i)
+                    assert mark in code
+                    code=code.replace(mark,'v'+name)
+                assert '$' not in code
+                return q+code+', '+more(names)
             return ''.join(q+'v'+x+' : '+expr(sort)+', ' for x in names)+more(names)
         if s=='Also': a=scope(level+2,active)
         else:

@@ -1,0 +1,616 @@
+{
+  "papers": {
+    "2611.01761": {
+      "repo": "gadiluna/ADDN_lean",
+      "commit": "e5485ef60d60dbf18455294d8d42823064428160",
+      "group": "finite",
+      "imports": [
+        "Algebra.BigOperators.Ring.Finset",
+        "Data.Finset.Card",
+        "Data.Finset.Union"
+      ],
+      "namespace": "Counting.SupportBound",
+      "preamble": "open scoped BigOperators",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "lean/Counting/SupportBound.lean",
+          "first": 18,
+          "last": 45
+        }
+      ]
+    },
+    "2611.02057": {
+      "repo": "wwawrzy/paying-for-fractional-error-lean",
+      "commit": "79218794d8ea0b8a4e01c3f9647e6b71cd05eb56",
+      "group": "finite",
+      "imports": [
+        "Combinatorics.SimpleGraph.Basic"
+      ],
+      "namespace": "Paper.Covey",
+      "preamble": " ",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "Paper/Preliminaries/Covey.lean",
+          "first": 6,
+          "last": 21
+        }
+      ]
+    },
+    "2611.04561": {
+      "repo": "BioDisCo/distributed_synthesis_lean",
+      "commit": "ae272a001d369ff8a8bdd1fed6cd7d8c141fda9e",
+      "group": "finite",
+      "imports": [],
+      "namespace": "Characterisation",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "DistributedSynthesis/Library/Combinatorics/FiniteRows.lean",
+          "first": 11,
+          "last": 33
+        }
+      ]
+    },
+    "2611.02256": {
+      "repo": "ssenge/ExactShortestPathsAndFlowsOnPlanarGraphs",
+      "commit": "1f9e89b9cf5cdc6f9b20a5bfc7ce3242cf4a69a4",
+      "group": "real",
+      "imports": [
+        "Analysis.SpecialFunctions.Exp"
+      ],
+      "namespace": "SsspFlow.Tools",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "lean/SsspFlow/Tools.lean",
+          "first": 205,
+          "last": 230
+        }
+      ]
+    },
+    "2611.04575": {
+      "repo": "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes",
+      "commit": "a58378c4370a0defec6a239f0998adae4a7b1114",
+      "group": "real",
+      "imports": [],
+      "namespace": "PSPrimes",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "PSPrimes/PhaseBounds.lean",
+          "first": 61,
+          "last": 67
+        }
+      ]
+    },
+    "2611.04934": {
+      "repo": "philippwarode/contract-design-polymatroids-lean",
+      "commit": "f942e0029c2d8233dad4d8927bec41f2d13b35cb",
+      "group": "finite",
+      "imports": [
+        "Algebra.BigOperators.Ring.Finset",
+        "Data.Finset.Card",
+        "Data.Finset.Union"
+      ],
+      "namespace": "Stoc",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "ContractDesignPolymatroids/Preliminaries/Polymatroid.lean",
+          "first": 31,
+          "last": 171
+        }
+      ]
+    },
+    "2611.06896": {
+      "repo": "farhadi94/online-edge-weighted-matching",
+      "commit": "818fe45c2832d273e9fb1acd95879cfbff8b2c78",
+      "group": "finite",
+      "imports": [
+        "Algebra.BigOperators.Ring.Finset"
+      ],
+      "namespace": "WeightedMatching",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "WeightedMatchingLean/WeightedMatching/FiniteProbability.lean",
+          "first": 7,
+          "last": 75
+        }
+      ]
+    },
+    "2611.07494": {
+      "repo": "wuzhuangtai00/transparency-lean",
+      "commit": "d654acb3b8df00b198ee6765a00ec6a2e10c62d8",
+      "group": "finite",
+      "imports": [
+        "Algebra.BigOperators.Ring.Finset"
+      ],
+      "namespace": "TransparencyLean",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "TransparencyLean/Model/FiniteProbability.lean",
+          "first": 14,
+          "last": 77
+        },
+        {
+          "path": "TransparencyLean/Information/AllOrNothing.lean",
+          "first": 16,
+          "last": 74
+        }
+      ]
+    },
+    "2611.15751": {
+      "repo": "peterbanda/d-dim-shift-symmetry-in-ca",
+      "commit": "59d849249735cb48caf5e3e86d01f88201b1dabb",
+      "group": "finite",
+      "imports": [
+        "Data.Nat.Choose.Basic"
+      ],
+      "namespace": "ShiftSym",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "research/formal/shiftsym/Shiftsym/Lemmas/Ineq.lean",
+          "first": 17,
+          "last": 45
+        },
+        {
+          "path": "research/formal/shiftsym/Shiftsym/Lemmas/Ineq.lean",
+          "first": 131,
+          "last": 140
+        }
+      ]
+    },
+    "2611.12862": {
+      "repo": "DavetheSlayer/OVNS-Lean",
+      "commit": "131b5a22ade9eca59103cacf88e8020337f17136",
+      "group": "real",
+      "imports": [
+        "Analysis.SpecialFunctions.Pow.Real"
+      ],
+      "namespace": "OVNS.Quant",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "OddViscousNS/Quant/Regimes/Algebra.lean",
+          "first": 132,
+          "last": 152
+        },
+        {
+          "path": "OddViscousNS/Quant/Regimes/Algebra.lean",
+          "first": 177,
+          "last": 185
+        }
+      ]
+    },
+    "2611.15711": {
+      "repo": "relyt871/BWCA-Online-Lean",
+      "commit": "c506cfcb825b959000e4875646663156e9a848f7",
+      "group": "real",
+      "imports": [
+        "Analysis.SpecialFunctions.Exp",
+        "Data.Nat.Factorial.Basic",
+        "Tactic.GCongr"
+      ],
+      "namespace": "SkiRental.Scalar",
+      "preamble": "open scoped BigOperators\nnoncomputable section",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "lean/SkiRental/Scalar.lean",
+          "first": 70,
+          "last": 72
+        },
+        {
+          "path": "lean/SkiRental/Scalar.lean",
+          "first": 170,
+          "last": 242
+        }
+      ]
+    },
+    "2611.24920": {
+      "repo": "GO-EPFL/subadditive-online-combinatorial-auctions",
+      "commit": "2b7412913b3d23b7f8f6fed526129d8d3b8e578b",
+      "group": "real",
+      "imports": [
+        "Analysis.Convex.SpecificFunctions.Basic",
+        "Analysis.SpecialFunctions.Exp"
+      ],
+      "namespace": "SubadditiveProphet.Budgets",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "SubadditiveProphet/Budgets/AffineBounds.lean",
+          "first": 8,
+          "last": 28
+        }
+      ]
+    },
+    "2611.19243": {
+      "repo": "Ryan-Hao-Jan/Veech-dichotomy-for-cover",
+      "commit": "b2c047a637e779131bca22c8ec6e04e902eeae8b",
+      "group": "real",
+      "imports": [
+        "Analysis.Complex.Basic"
+      ],
+      "namespace": "VeechDichotomy.SL2FrobeniusBounds",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "VeechDichotomy/SL2FrobeniusBounds.lean",
+          "first": 24,
+          "last": 30
+        }
+      ]
+    },
+    "2605.09552": {
+      "repo": "mlexpos/phases-of-muon",
+      "commit": "dc0ec6f83089f32d512c21b67fa00c082adfb7b5",
+      "group": "matrix",
+      "imports": [
+        "LinearAlgebra.Matrix.PosDef"
+      ],
+      "namespace": "Muon.Setup",
+      "preamble": "open Matrix",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "lean/Muon/Setup/Basic.lean",
+          "first": 110,
+          "last": 128
+        }
+      ]
+    },
+    "2611.23762": {
+      "repo": "guanyuzhu2014/Uniform-product-expansion---theory-and-Lean-certification",
+      "commit": "5e07f3a004d5c941971f20bc708098304819a7fb",
+      "group": "finite",
+      "imports": [
+        "Data.Nat.ChineseRemainder"
+      ],
+      "namespace": "CoprimeFrobenius",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "CoprimeFrobenius.lean",
+          "first": 249,
+          "last": 257
+        }
+      ]
+    },
+    "2611.05221": {
+      "repo": "AbheekG/colonel-blotto-lean",
+      "commit": "8a7e3f139e1cbbe5c95cb70abc6294b550af1375",
+      "group": "measure",
+      "imports": [
+        "MeasureTheory.Measure.ProbabilityMeasure",
+        "MeasureTheory.Measure.MeasureSpaceDef"
+      ],
+      "namespace": "Blotto",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "Blotto/FiniteMixture.lean",
+          "first": 8,
+          "last": 35
+        }
+      ]
+    },
+    "2611.08172": {
+      "repo": "dcass-121/d3-lean-verification",
+      "commit": "2cc3b793ad56d2668ed6e85f875f3e9fb95c75dd",
+      "group": "field",
+      "imports": [
+        "FieldTheory.Minpoly.Field",
+        "Tactic.SplitIfs"
+      ],
+      "namespace": "FiniteGeometry.PolynomialAvoidance",
+      "preamble": "open scoped BigOperators\nnoncomputable section",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "project/packages/FiniteGeometry/FiniteGeometry/PolynomialAvoidance.lean",
+          "first": 11,
+          "last": 50
+        }
+      ]
+    },
+    "2611.14475": {
+      "repo": "ckuemmerle/ExplicitRIPTwoThirds",
+      "commit": "a49a82c65eabc82e81408a9a9bb3174fd97bc426",
+      "group": "field",
+      "imports": [
+        "RingTheory.AdjoinRoot"
+      ],
+      "namespace": "ExplicitRIP.NormForm",
+      "preamble": "noncomputable section",
+      "postamble": "end",
+      "parts": [
+        {
+          "path": "ExplicitRIP/Algebra/NormForm.lean",
+          "first": 24,
+          "last": 55
+        }
+      ]
+    },
+    "2611.07395": {
+      "repo": "michalshavitNYU/Rigorously-certified-water-waves",
+      "commit": "e7753774cdebd3858dbc2349e21bda9e0bed003b",
+      "group": "analysis",
+      "imports": [
+        "Analysis.Calculus.IteratedDeriv.FaaDiBruno"
+      ],
+      "namespace": "WaveCAP",
+      "preamble": "",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "Lean/WaveCAP/FaaDiBrunoBound.lean",
+          "first": 30,
+          "last": 83
+        }
+      ],
+      "compatibility": [
+        {
+          "before": "exact Finset.prod_le_prod hF_nonneg hf_each",
+          "after": "exact Finset.prod_le_prod\u2080 hF_nonneg hf_each",
+          "reason": "Mathlib 4.36 renamed the nonnegative-factor product bound; proof tactic only."
+        }
+      ]
+    },
+    "2611.17277": {
+      "repo": "ckkogler/lpselfsimilar-lean",
+      "commit": "a3d6b1010c4d7057bc4c3f64243b4009fdcb1a36",
+      "group": "analysis",
+      "imports": [
+        "Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+        "Analysis.SpecialFunctions.Log.Deriv",
+        "Analysis.Calculus.Deriv.Pow",
+        "Analysis.Calculus.Deriv.MeanValue"
+      ],
+      "namespace": "LpSelfSimilar.Analysis",
+      "preamble": "open Set Real",
+      "postamble": "",
+      "parts": [
+        {
+          "path": "LpSelfSimilar/Analysis/HyperbolicGap.lean",
+          "first": 23,
+          "last": 42
+        },
+        {
+          "path": "LpSelfSimilar/Analysis/LogCoshBound.lean",
+          "first": 22,
+          "last": 50
+        }
+      ]
+    }
+  },
+  "targets": {
+    "PredecessorCount": {
+      "paper": "2611.01761",
+      "target": "Counting.SupportBound.predecessor_card_le_inDegree",
+      "levels": ""
+    },
+    "BackwardGrowth": {
+      "paper": "2611.01761",
+      "target": "Counting.SupportBound.backward_card_le",
+      "levels": ""
+    },
+    "ContactSymmetry": {
+      "paper": "2611.02057",
+      "target": "Paper.Covey.contacts_symm",
+      "levels": "u"
+    },
+    "ContactMonotonicity": {
+      "paper": "2611.02057",
+      "target": "Paper.Covey.contacts_mono",
+      "levels": "u"
+    },
+    "LiveInterval": {
+      "paper": "2611.04561",
+      "target": "Characterisation.live_interval_bound",
+      "levels": ""
+    },
+    "LevelError": {
+      "paper": "2611.02256",
+      "target": "SsspFlow.Tools.level_step",
+      "levels": ""
+    },
+    "ErrorParameters": {
+      "paper": "2611.02256",
+      "target": "SsspFlow.Tools.params",
+      "levels": ""
+    },
+    "PolynomialSaving": {
+      "paper": "2611.04575",
+      "target": "PSPrimes.comparison_exponents",
+      "levels": ""
+    },
+    "Submodularity": {
+      "paper": "2611.04934",
+      "target": "Stoc.submodular_iff_diminishingReturns",
+      "levels": "u"
+    },
+    "DownwardPolyhedron": {
+      "paper": "2611.04934",
+      "target": "Stoc.mem_indepPoly_of_le",
+      "levels": "u"
+    },
+    "TightSets": {
+      "paper": "2611.04934",
+      "target": "Stoc.tight_union_inter",
+      "levels": "u"
+    },
+    "ExpectedOrder": {
+      "paper": "2611.06896",
+      "target": "WeightedMatching.expectation_mono",
+      "levels": "u"
+    },
+    "Coverage": {
+      "paper": "2611.06896",
+      "target": "WeightedMatching.coverage_expectation",
+      "levels": "u"
+    },
+    "MeanAdd": {
+      "paper": "2611.07494",
+      "target": "TransparencyLean.FiniteDist.expect_add",
+      "levels": "u"
+    },
+    "MeanFiniteSum": {
+      "paper": "2611.07494",
+      "target": "TransparencyLean.FiniteDist.expect_finset_sum",
+      "levels": "u,v"
+    },
+    "MassAtPoint": {
+      "paper": "2611.07494",
+      "target": "TransparencyLean.FiniteDist.expect_pointMass",
+      "levels": "u"
+    },
+    "ChoosePairs": {
+      "paper": "2611.15751",
+      "target": "ShiftSym.two_mul_choose_two",
+      "levels": ""
+    },
+    "SplitPairs": {
+      "paper": "2611.15751",
+      "target": "ShiftSym.choose_two_split",
+      "levels": ""
+    },
+    "SquarePower": {
+      "paper": "2611.15751",
+      "target": "ShiftSym.sq_le_two_pow",
+      "levels": ""
+    },
+    "ViscousSlack": {
+      "paper": "2611.12862",
+      "target": "OVNS.Quant.div_one_sub_le",
+      "levels": ""
+    },
+    "ScalingSlack": {
+      "paper": "2611.12862",
+      "target": "OVNS.Quant.scaling_exponent_le",
+      "levels": ""
+    },
+    "ThresholdPower": {
+      "paper": "2611.12862",
+      "target": "OVNS.Quant.rpow_le_one_add_rpow",
+      "levels": ""
+    },
+    "PartialStart": {
+      "paper": "2611.15711",
+      "target": "SkiRental.Scalar.UPartial_one",
+      "levels": ""
+    },
+    "SeriesNonnegative": {
+      "paper": "2611.15711",
+      "target": "SkiRental.Scalar.lemma20VMag_nonneg",
+      "levels": ""
+    },
+    "SeriesTail": {
+      "paper": "2611.15711",
+      "target": "SkiRental.Scalar.lemma20VMag_shifted_antitone",
+      "levels": ""
+    },
+    "ExponentialTangent": {
+      "paper": "2611.24920",
+      "target": "SubadditiveProphet.Budgets.exp_tangent",
+      "levels": ""
+    },
+    "ExponentialChord": {
+      "paper": "2611.24920",
+      "target": "SubadditiveProphet.Budgets.exp_chord",
+      "levels": ""
+    },
+    "ComplexCombination": {
+      "paper": "2611.19243",
+      "target": "VeechDichotomy.SL2FrobeniusBounds.normSq_combo",
+      "levels": ""
+    },
+    "MatrixColumn": {
+      "paper": "2605.09552",
+      "target": "Muon.Setup.sum_col_sq_eq_one",
+      "levels": ""
+    },
+    "MatrixParseval": {
+      "paper": "2605.09552",
+      "target": "Muon.Setup.sum_proj_mul_eq_dot",
+      "levels": ""
+    },
+    "CoprimeSelector": {
+      "paper": "2611.23762",
+      "target": "CoprimeFrobenius.exists_selector",
+      "levels": "u"
+    },
+    "MixtureTotal": {
+      "paper": "2611.05221",
+      "target": "Blotto.mixtureMeasure_mass",
+      "levels": "u"
+    },
+    "MixtureAlmostEverywhere": {
+      "paper": "2611.05221",
+      "target": "Blotto.mixtureMeasure_ae",
+      "levels": "u"
+    },
+    "PolynomialAvoidance": {
+      "paper": "2611.08172",
+      "target": "FiniteGeometry.PolynomialAvoidance.exists_monic_nonvanishing",
+      "levels": "u,v,w"
+    },
+    "CoordinateZero": {
+      "paper": "2611.14475",
+      "target": "ExplicitRIP.NormForm.coordinatePolynomial_eq_zero_iff",
+      "levels": "u"
+    },
+    "DerivativeComposition": {
+      "paper": "2611.07395",
+      "target": "WaveCAP.abs_iteratedDeriv_comp_le",
+      "levels": ""
+    },
+    "TanhBound": {
+      "paper": "2611.17277",
+      "target": "LpSelfSimilar.Analysis.tanh_le_self_of_nonneg",
+      "levels": ""
+    },
+    "LogCosh": {
+      "paper": "2611.17277",
+      "target": "LpSelfSimilar.Analysis.log_cosh_le_half_sq",
+      "levels": ""
+    },
+    "CoshEnvelope": {
+      "paper": "2611.17277",
+      "target": "LpSelfSimilar.Analysis.exp_neg_half_sq_le_inv_cosh",
+      "levels": ""
+    },
+    "MatchingRewardBound": {
+      "paper": "2611.06896",
+      "target": "WeightedMatching.avoidance_proxy_lower_bound",
+      "levels": "u,v,w"
+    },
+    "IteratedExpectation": {
+      "paper": "2611.07494",
+      "target": "TransparencyLean.PosteriorScheme.expect_expect",
+      "levels": "u,v"
+    },
+    "DisclosureBound": {
+      "paper": "2611.07494",
+      "target": "TransparencyLean.PosteriorScheme.all_or_nothing",
+      "levels": "u,v"
+    }
+  }
+}

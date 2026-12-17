@@ -6,6 +6,8 @@ This profile adds multiline reasoning about mathematical statements. It supports
 
 [Engineering examples and replay](ENGINEERING.md) extend the vocabulary to seven more projects. The bounds in **For every k from n** and **There exists k through n** include n. **Above** and **below** are strict. These four forms work with both quantifiers. The bound and body determine the variable type, so use asReal(0) for real thresholds. Sums group their entire final argument.
 
+[Twenty-paper expansion](FRONTIER.md) provides variable-independent typed binder templates, dependent domains, finite subsets and products, modular congruence, almost-everywhere conditions and derivative-composition bounds.
+
 ## Development results
 
 | Paper | Manuscript claims with complete text | Compiled sections | Existing Lean declarations matched by reflexivity | Open conjectures without a prior target |

@@ -1,0 +1,521 @@
+{
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "inputs": {
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lake-manifest.json": "cf92ec6a582405640cb227e9795194426e9eed60270f3339e992595d7370214f",
+    "RosettaMath/Book.lean": "75367c5cbc7dec09e3291afb0fe1ba44bb13f4328ddc1277f65f3970254b668c",
+    "books/Main.lean": "9b559dff6e0c64fb522bb5fde4fe9e9ec3b739df50f191080fec7be0d4a2a52e",
+    "books/reference.py": "a8b62349c1f357cc0197c83f5f22d0c195094426d49d788bc06ee6682bf21d58",
+    "books/check.py": "c3ce64961cb2651d7a174207d071c461afdaef502a2aef287e1877782f4e949a",
+    "books/common.lex": "4cd984ce74072851683fc1cf1e139aff4f9761f49fa7ba845a661d73d46f8fc8",
+    "books/engineering.lex": "b036c577baa48b3a51e71d0a70d4018f81ab661d2b559a30616d692fc07d3996",
+    "books/frontier.lex": "8ad740dc6ca3887d7d07cf12be96200f5146cf51de3c7411b9c6c299bd2f5838",
+    "books/frontier.cme": "997692e46e92d2554f5b6ba63c64e7af1c54ebf50d5ad73d3540e6cb3ae40a8d",
+    "books/frontier.json": "5150833b92b284078019a8b687b1bdefaf73252c8688ad01108566ab0b800ff6",
+    "books/frontier.py": "3fbf23110e4170aff37454950dc5189f847abf6c30578f9697f166fa3da12fc3"
+  },
+  "groups": {
+    "finite": {
+      "papers": [
+        "2611.01761",
+        "2611.02057",
+        "2611.04561",
+        "2611.04934",
+        "2611.06896",
+        "2611.07494",
+        "2611.15751",
+        "2611.23762"
+      ],
+      "matches": 20,
+      "replay_sha256": "87aa137e7ff824b05e84077f5cade7bb2d1fe6fcc960fef593cdb9d9932d4b92",
+      "axioms": {
+        "Characterisation.live_interval_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "CoprimeFrobenius.exists_selector": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Counting.SupportBound.backward_card_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Counting.SupportBound.predecessor_card_le_inDegree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper.Covey.contacts_mono": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper.Covey.contacts_symm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ShiftSym.choose_two_split": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ShiftSym.sq_le_two_pow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ShiftSym.two_mul_choose_two": [
+          "propext"
+        ],
+        "Stoc.mem_indepPoly_of_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Stoc.submodular_iff_diminishingReturns": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Stoc.tight_union_inter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TransparencyLean.FiniteDist.expect_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TransparencyLean.FiniteDist.expect_finset_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TransparencyLean.FiniteDist.expect_pointMass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TransparencyLean.PosteriorScheme.all_or_nothing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TransparencyLean.PosteriorScheme.expect_expect": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeightedMatching.avoidance_proxy_lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeightedMatching.coverage_expectation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WeightedMatching.expectation_mono": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchBackwardGrowth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchChoosePairs": [
+          "propext"
+        ],
+        "matchContactMonotonicity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchContactSymmetry": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchCoprimeSelector": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchCoverage": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchDisclosureBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchDownwardPolyhedron": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchExpectedOrder": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchIteratedExpectation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchLiveInterval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMassAtPoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMatchingRewardBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMeanAdd": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMeanFiniteSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchPredecessorCount": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchSplitPairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchSquarePower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchSubmodularity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchTightSets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "nondefinitional_controls": [
+        "LiveInterval"
+      ]
+    },
+    "real": {
+      "papers": [
+        "2611.02256",
+        "2611.04575",
+        "2611.12862",
+        "2611.15711",
+        "2611.24920",
+        "2611.19243"
+      ],
+      "matches": 12,
+      "replay_sha256": "f59143bcadc9324631ea75e97eec0698682b561164ced438028bb01ecebfc379",
+      "axioms": {
+        "OVNS.Quant.div_one_sub_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OVNS.Quant.rpow_le_one_add_rpow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "OVNS.Quant.scaling_exponent_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PSPrimes.comparison_exponents": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SkiRental.Scalar.UPartial_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SkiRental.Scalar.lemma20VMag_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SkiRental.Scalar.lemma20VMag_shifted_antitone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SsspFlow.Tools.level_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SsspFlow.Tools.params": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SubadditiveProphet.Budgets.exp_chord": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SubadditiveProphet.Budgets.exp_tangent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "VeechDichotomy.SL2FrobeniusBounds.normSq_combo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchComplexCombination": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchErrorParameters": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchExponentialChord": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchExponentialTangent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchLevelError": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchPartialStart": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchPolynomialSaving": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchScalingSlack": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchSeriesNonnegative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchSeriesTail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchThresholdPower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchViscousSlack": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "nondefinitional_controls": [
+        "ErrorParameters"
+      ]
+    },
+    "matrix": {
+      "papers": [
+        "2605.09552"
+      ],
+      "matches": 2,
+      "replay_sha256": "7c98fa638472c967be93b8089618c566b5e545883d582613e13dcd21267f5e7b",
+      "axioms": {
+        "Muon.Setup.sum_col_sq_eq_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Muon.Setup.sum_proj_mul_eq_dot": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMatrixColumn": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMatrixParseval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "nondefinitional_controls": [
+        "MatrixColumn"
+      ]
+    },
+    "measure": {
+      "papers": [
+        "2611.05221"
+      ],
+      "matches": 2,
+      "replay_sha256": "6371afaea841886db19b4cb95a7b872d18ff216c0c42e0080638e4c696ae8b85",
+      "axioms": {
+        "Blotto.mixtureMeasure_ae": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Blotto.mixtureMeasure_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMixtureAlmostEverywhere": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchMixtureTotal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "nondefinitional_controls": [
+        "MixtureTotal"
+      ]
+    },
+    "field": {
+      "papers": [
+        "2611.08172",
+        "2611.14475"
+      ],
+      "matches": 2,
+      "replay_sha256": "7f95f3e1a10dd526e2e539b8b0a965f79318d6e363eeee89cbf77db50e901701",
+      "axioms": {
+        "ExplicitRIP.NormForm.coordinatePolynomial_eq_zero_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "FiniteGeometry.PolynomialAvoidance.exists_monic_nonvanishing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchCoordinateZero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchPolynomialAvoidance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "nondefinitional_controls": [
+        "PolynomialAvoidance"
+      ]
+    },
+    "analysis": {
+      "papers": [
+        "2611.07395",
+        "2611.17277"
+      ],
+      "matches": 4,
+      "replay_sha256": "bba290828f73c74240f0679593275498b9acb6680330323571922b4e7e297b36",
+      "axioms": {
+        "LpSelfSimilar.Analysis.exp_neg_half_sq_le_inv_cosh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LpSelfSimilar.Analysis.log_cosh_le_half_sq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LpSelfSimilar.Analysis.tanh_le_self_of_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WaveCAP.abs_iteratedDeriv_comp_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchCoshEnvelope": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchDerivativeComposition": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchLogCosh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "matchTanhBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "nondefinitional_controls": [
+        "DerivativeComposition"
+      ]
+    }
+  }
+}

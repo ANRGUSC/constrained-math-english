@@ -80,7 +80,7 @@ def binder (d : Dictionary) (s : String) (ex : Bool) : Option String := do
     guard (!ex)
     return "∀ " ++ code ++ ", "
   let [xs,sort] := s.splitOn " as " | do
-    let bounds := [(" in ", " ∈ "), (" from ", " ≥ "), (" above ", " > "),
+    let bounds := [(" not in ", " ∉ "), (" distinct from ", " ≠ "), (" in ", " ∈ "), (" from ", " ≥ "), (" above ", " > "),
                    (" below ", " < "), (" through ", " ≤ ")]
     for (word,op) in bounds do
       if let [x,region] := s.splitOn word then
@@ -89,6 +89,15 @@ def binder (d : Dictionary) (s : String) (ex : Bool) : Option String := do
     none
   let names := xs.splitOn " "
   guard (names.all variableName)
+  if let some template := d.lookup ("@as " ++ sort) then
+    guard (!ex && template.contains "$")
+    let mut code := template
+    for i in [:names.length] do
+      let mark := "$" ++ toString (i + 1)
+      guard (code.contains mark)
+      code := code.replace mark ("v" ++ (← names[i]?))
+    guard (!code.contains "$")
+    return "∀ " ++ code ++ ", "
   let ty ← if sort == "inferred" then some "" else do pure (" : " ++ (← expr d sort))
   return String.join (names.map fun x => (if ex then "∃ " else "∀ ") ++ "v" ++ x ++ ty ++ ", ")
 
