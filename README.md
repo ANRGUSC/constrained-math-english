@@ -49,6 +49,35 @@ Use a new output file on each run. The verifier accepts data only. It emits a Le
 
 The structural proof uses Lean's standard axioms as reported by `#print axioms` (propositional extensionality, classical choice and quotient soundness). No generated proof uses native decision or a postulated parser law. Each profile is versioned separately by its source revision. Keep the profile, source, imports, toolchain and definitions fixed. Many distinct sentences can express the same proposition. Lean equality of propositions alone admits propositional extensionality. Use the unique syntax tree, clause review and definitional checks when statement identity matters. Neither profile proves what an author meant in free prose, that all readers agree, or that the theorem is true. Neither is a language for writing proofs.
 
+## Research profile and paper benchmark
+
+[Read the 21 TINA and Markov examples](papers/READINGS.md) or [reproduce the experiment](papers/README.md). A standalone sentence, a conclusion with a separate typed model, a partial formula and an outline generated from existing Lean carry different evidence. The original papers stay intact.
+
+The optional [research interpreter](RosettaMath/Research.lean) extends the real vocabulary. For example
+
+> For every real x (Let f be (Map y to (square of y)) ((derivative of f at x) equals (2 times x)))
+
+```bash
+lake exe cache get $(awk '/^import Mathlib/{print $2}' RosettaMath/Research.lean)
+lake build RosettaMath.Receipt
+python research.py 'For every real x (Let f be (Map y to (square of y)) ((derivative of f at x) equals (2 times x)))' --save Derivative.lean
+```
+
+The command checks meaning only. Its Python tokenizer proposes a tree and canonical wording. Inspect that wording. Lean checks the exact canonical spelling, scope and denotation. The compact input is certified directly only when also checking the Lean normalization as in `Research.compact_exact`. The tree route avoids expensive repeated character processing. The separate open-formula route requires the same explicit context on both sides of the uniqueness theorem.
+
+| Added forms | Meaning |
+| --- | --- |
+| `Let name be A (P)`, `Map x to A` | Nonrecursive definition, real function abstraction. A name is alphabetic and a bound variable is one letter. No shadowing. |
+| `X divided by Y`, `X differs from Y` | Real division and inequality |
+| `exponential of X`, `log of X`, `cosh of X`, `root of X`, `magnitude of X`, `negative of X`, `square of X`, `fourthPower of X` | Real exponential, natural logarithm, hyperbolic cosine, square root, absolute value, negation and powers |
+| `lesserOf X and Y`, `greaterOf X and Y` | Minimum and maximum |
+| `closed interval X to Y`, `open interval X to Y`, `nonnegatives` | Real intervals, nonnegative half-line |
+| `derivative of F at X`, `derivative of F within S at X`, `F is C1 on S` | Ordinary or restricted derivative, continuous differentiability on a set |
+| `X uniquely maximizes F on S` | X is feasible and strictly better than every distinct feasible point |
+| `U is nonincreasing`, `U tends to X`, `U has liminf at least X` | Antitone sequence, filter limit, eventual strict lower bound for each real strictly below X |
+
+These operations follow Mathlib conventions. Real division by zero, square root on negatives and the derivative where it does not exist have totalized values. Real.log uses the absolute value away from zero. Check the intended domain explicitly. Coverage of the mathematical language is independent of human readability.
+
 ## Real profile specification
 
 Canonical syntax is one parenthesized phrase with exactly one ASCII space between every token, including parentheses. For example `( For every real x ( x equals x ) )`. Compact syntax drops the outermost pair, allows adjacent parentheses and treats them as separate tokens. The CLI restricts input to ASCII letters, digits, spaces and parentheses. No final period. Case matters. Each argument is one bound name, an unsigned decimal numeral interpreted in ℝ, or a parenthesized compound. Every nested compound has explicit grouping. There is no precedence convention or implicit coercion between sorts. The following schemas exhaust the forms. Uppercase metavariables stand for arguments, not literal names.
@@ -67,7 +96,7 @@ Canonical syntax is one parenthesized phrase with exactly one ASCII space betwee
 | `X minimizes F on S`, `X maximizes F on S` | Membership and weak global order against every feasible competitor. Ties allowed. |
 | `probability of S under D`, `expectation of F under D` | D is a finite list of real outcomes and nonnegative real masses summing to one. Duplicate outcomes add. Every real predicate is an event. |
 
-Definitions are given directly in Lean. No bridge to every equivalent Mathlib API is assumed. General measures, higher-dimensional optimization, derivatives and arbitrary named theories are outside this version.
+Definitions are given directly in Lean. No bridge to every equivalent Mathlib API is assumed. General measures, higher-dimensional optimization and arbitrary named theories remain outside the closed language. Derivatives require the research profile.
 
 ## Arithmetic profile specification
 

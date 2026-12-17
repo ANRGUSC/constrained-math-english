@@ -1,0 +1,355 @@
+{
+  "thm:spatiotemporal_composition": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 379,
+    "sha256": "7ba3d55cafae6969db00c65b976ce800c50facdca922732810b62949f31c26a2",
+    "contexts": [
+      "C07",
+      "C07b"
+    ],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C07.lean",
+        "name": "TinaV2.C07.Statement",
+        "sha256": "0d8893b173c8ad3044621c82edc4f50463996609f3f93d8b70ff3d2201e6321e"
+      },
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C07b.lean",
+        "name": "TinaV2.C07b.Statement",
+        "sha256": "19e6c82d7e31835caa5eaed86bcc2a411c6cabe49105e739008addb7f96fa107"
+      }
+    ]
+  },
+  "thm:OU_stale_regret": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 453,
+    "sha256": "eb2d0b521bae72e5ec3568588dfa3fd1cc77e512fad4f3c84b9c33a644b19999",
+    "contexts": [
+      "C08"
+    ],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C08.lean",
+        "name": "TinaV2.C08.Statement",
+        "sha256": "79a07b4b13f9bfd1dbbe9c308ef75e9284fbe601eb293e8991db712b4a1aa197"
+      }
+    ]
+  },
+  "thm:local_global_crossover": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 497,
+    "sha256": "69b38795baeb427b5cb61203f7c3d18068352d3a6161cfb277cfa967cca18323",
+    "contexts": [
+      "C10"
+    ],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C10.lean",
+        "name": "TinaV2.C10.Statement",
+        "sha256": "6f6048db4ab7a22c856a8aa94307dbdcd14dde7cbfa589746e36485a10af37d6"
+      }
+    ]
+  },
+  "prop:aggregate_local": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 577,
+    "sha256": "3320e393bf3d3909490759294cfd1380035c39554ea84c3144095fb3103a4d65",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C12.lean",
+        "name": "TinaV2.C12.Statement",
+        "sha256": "494b519e32d9c9e7cf326e32ba8843bb7a244c5c12d53ab7872d483a492d5ac5"
+      }
+    ]
+  },
+  "thm:marginal_balance": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 733,
+    "sha256": "f13256e7225ff3cfe56bae7bf13a67dc4c6e0f9b7dc539dd56f6c8bf44d389e1",
+    "contexts": [
+      "C15"
+    ],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C15.lean",
+        "name": "TinaV2.C15.Statement",
+        "sha256": "eaeac0cc3004319ee786e831ca8234b8e94b7c09e715b513467adc782b0eaa48"
+      }
+    ],
+    "section": {
+      "first": 698,
+      "last": 708,
+      "sha256": "907ef3ca3acf2bc2708e43931d375e67915881c563a6216e6261947bb34d5699"
+    }
+  },
+  "prop:generic_exponential_radius": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 773,
+    "sha256": "bf10c870432b271e62a45e14f18b09a4ff5a52bb401dfe438ac6fd2539cacd95",
+    "contexts": [
+      "C16"
+    ],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C16.lean",
+        "name": "TinaV2.C16.Statement",
+        "sha256": "4a934b2383f898d9c5cf7da7f25007be7e9602585189f9c8ec749c76adf8ac3a"
+      }
+    ],
+    "section": {
+      "first": 698,
+      "last": 708,
+      "sha256": "907ef3ca3acf2bc2708e43931d375e67915881c563a6216e6261947bb34d5699"
+    }
+  },
+  "prop:canonical_eta_S": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 872,
+    "sha256": "7e7be1074c448acb0b5b4f7274775132cd9269a36948fb67fca2952b72099857",
+    "contexts": [
+      "C18"
+    ],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C18.lean",
+        "name": "TinaV2.C18.Statement",
+        "sha256": "336878eda9db680feaca67289ed0b80cff1ca69a90ee986b0e1fb8f537c81664"
+      }
+    ]
+  },
+  "thm:canonical_optimal_radius": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/main-v3.tex",
+    "line": 899,
+    "sha256": "5de8c7323c95731c8e0b28cf0d32a45cdf58f9388bb9f8d36efc05e24cc8f259",
+    "contexts": [
+      "C19",
+      "C19b"
+    ],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C19.lean",
+        "name": "TinaV2.C19.Statement",
+        "sha256": "e4f521a51e6b50eadccdb33fd146361f886aea7972528c8c58f850c4ec8cbde4"
+      },
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C19b.lean",
+        "name": "TinaV2.C19b.Statement",
+        "sha256": "a97d2ef84a5caee688305131a5d0b38cf49985780bc7307ff069f2ceb89c375a"
+      }
+    ]
+  },
+  "lem:radner_projection": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/technical-appendices-v3.tex",
+    "line": 147,
+    "sha256": "092a47f0dec021d6b9e7c74b1913a43c8383d6c3165532fa174812a0b5cc4f95",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C01.lean",
+        "name": "TinaV2.C01.Statement",
+        "sha256": "f51b5609551fd94de0f10cad7c65385ee811fe4cd31d56624c0788878edc8f00"
+      }
+    ]
+  },
+  "cor:conditional_normal_equations": {
+    "paper": "TINA",
+    "source": "submissions/arxiv-v3/technical-appendices-v3.tex",
+    "line": 220,
+    "sha256": "aa4f3958f941370bd34c6fb5013d0c067a89af87b3ca7466eb9deebc8eb08308",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C02.lean",
+        "name": "TinaV2.C02.Statement",
+        "sha256": "6dfb4797c83114f7e7024edbd80d0f007d9c585dda1859885759d7e83dbdd177"
+      },
+      {
+        "file": "papers/arxiv-v3/lean/TinaV2/Statements/C03.lean",
+        "name": "TinaV2.C03.Statement",
+        "sha256": "85f338d0a91cfcf65f13af26c8936a2fd34006b80e7b3e06dfb71ad2a24dd36e"
+      }
+    ]
+  },
+  "prop:phase": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 209,
+    "sha256": "27694b7d52656ade48b0dd731f64edadba6e6ae33e7d646f9dd764b102425b3f",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/FirstChangeStatement.lean",
+        "name": "BlockHierarchy.FirstChangeStatement",
+        "sha256": "30fd21c5462d8325b3c8c851793743b5ed5431f94ecb7f3a1b360b97ab234e0d"
+      }
+    ]
+  },
+  "thm:two": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 232,
+    "sha256": "e85ba1f6713e3fc7ec207e6b094d03042274b21ad5eac5f6e9d65a8403b95fec",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/ReducedPair/PaperStatement.lean",
+        "name": "BlockHierarchy.PersistentPairStatement",
+        "sha256": "a7d11ea722e46bbfc5c55343500173ce14ddfcf744e3b314edb86d2f5bd5b080"
+      }
+    ]
+  },
+  "thm:three": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 287,
+    "sha256": "f2fa6ed825679e309dbb068731b210ceb43ee755d60d781693b1522006758e40",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/PairVariance/ThreeStatement.lean",
+        "name": "BlockHierarchy.PairVariance.ThreeFullStatement",
+        "sha256": "6ae99d148e2997c2e8364eb908d869a0380784b2e4381f5bda8d19227f7242d5"
+      },
+      {
+        "file": "lean/BlockHierarchy/Three/PaperStatement.lean",
+        "name": "BlockHierarchy.Three.ThreeSymbolStatement",
+        "sha256": "f21ba599ad384129d2be80229ef4f08e98bb3613e6310674e2eab4ff7421834d"
+      },
+      {
+        "file": "lean/BlockHierarchy/PairVariance/Statement.lean",
+        "name": "BlockHierarchy.PairVariance.ThreeDisplayStatement",
+        "sha256": "e32937db6ce5d14ecea296ffa40cf4f4d63584806c4784027b734bede3c7e831"
+      }
+    ]
+  },
+  "thm:four": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 345,
+    "sha256": "82e1db730e3e5aa7a8bd01502403ae2f305f417c0ebd4eadb13105872968295f",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/PairVariance/FourStatement.lean",
+        "name": "BlockHierarchy.PairVariance.FourFullStatement",
+        "sha256": "43e5c77215a49a80d5d7ecff80246c362339e5d03b2d1535bac57d89cbe607e2"
+      },
+      {
+        "file": "lean/BlockHierarchy/Four/PaperStatement.lean",
+        "name": "BlockHierarchy.Four.FourSymbolStatement",
+        "sha256": "2bc9aec9a270a472fb9c4a0d762e84324849ee8e7cc4acf4a4afecdfd5380330"
+      },
+      {
+        "file": "lean/BlockHierarchy/PairVariance/Statement.lean",
+        "name": "BlockHierarchy.PairVariance.FourDisplayStatement",
+        "sha256": "e32937db6ce5d14ecea296ffa40cf4f4d63584806c4784027b734bede3c7e831"
+      }
+    ]
+  },
+  "prop:rec": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 419,
+    "sha256": "dd26be1644cb5334b3d59c83831a2b84949c8254a105c11e34556e3757f47ba7",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/RecurrenceStatement.lean",
+        "name": "BlockHierarchy.Recurrence.RecurrenceStatement",
+        "sha256": "ccc321194537e289ada901b195179f71e9ceacff0079a4e87d72efd1fd426b53"
+      }
+    ]
+  },
+  "thm:varentropy": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 444,
+    "sha256": "bc9e6c543a87ada4e57610d5f0bb17ac3bef1a75cc1e1458cb53a862a85d00b7",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/Varentropy/Statement.lean",
+        "name": "BlockHierarchy.Varentropy.FiniteBlockVarentropyStatement",
+        "sha256": "fe310a6d067652205da78f4f22f498949b63932f5d35a7f70cf4a7b93407d404"
+      }
+    ]
+  },
+  "conj:hier": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 489,
+    "sha256": "6cb377b5d582c617de2b6ffdf829c63eaa04440b32b55542a011b2c74d9c34e5",
+    "contexts": [],
+    "targets": []
+  },
+  "lem:cut": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 518,
+    "sha256": "d96dd37c7f80613e6d13e4e40122fe0c1311210d32612e9845374ccfcf0dbe44",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/Cut/Statement.lean",
+        "name": "BlockHierarchy.Cut.OneCutStatement",
+        "sha256": "3a105a49f55ca94972d5b50ca5b11d289ee4e4ac2afc9799f7b640aa7b04a239"
+      }
+    ]
+  },
+  "thm:common": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 525,
+    "sha256": "74131aa852fa646a1b857309908621a4d1c4e1e1a8552d495025ffde99b48ce2",
+    "contexts": [],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/VarianceLimit/Statement.lean",
+        "name": "BlockHierarchy.VarianceLimit.VarianceLimitStatement",
+        "sha256": "6648783e43c067e773ea8bb169d437fbe9e7b9fb9157e6c0e75f70229d9b5a43"
+      }
+    ]
+  },
+  "cor:positive": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 550,
+    "sha256": "5b66241f8bfc8b537349c97fd10be3278d79cbc84c30cd219c5b7c56025cdc73",
+    "contexts": [
+      "Positive"
+    ],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/VarianceLimit/PositiveStatement.lean",
+        "name": "BlockHierarchy.VarianceLimit.QuantitativePositivityStatement",
+        "sha256": "985c24dc858d3d13b804f0bcedaa0af8fd3d9ac87023c110c25561fe7f44dbe0"
+      }
+    ]
+  },
+  "prop:converse": {
+    "paper": "markov-block-hierarchy-proof-atlas",
+    "source": "paper/Block_Hierarchy_General_K.tex",
+    "line": 590,
+    "sha256": "c0bfa9332236adc9496fbb7ce64ea13e7bf61f5a63eeab1e9142acc2e70febe9",
+    "contexts": [
+      "Lower"
+    ],
+    "targets": [
+      {
+        "file": "lean/BlockHierarchy/Converse/Statement.lean",
+        "name": "BlockHierarchy.Converse.LowDistortionConverseStatement",
+        "sha256": "fc080a8fbe7b4d5cd55607d5467ca2361223ff9f545fa82d6a61f4ed45e0e27e"
+      }
+    ]
+  }
+}
