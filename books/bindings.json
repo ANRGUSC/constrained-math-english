@@ -1,0 +1,346 @@
+{
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "editions": {
+    "tina": "fb39d6f615e823e8fa8d620932bdaad3f6a18ab7",
+    "markov": "43e9c0b1556e4fee4560b6154cd3cd470ec18f9f"
+  },
+  "files": {
+    "RosettaMath/Book.lean": "6c0d31f86aa017c790f4eefd884cc38ddbd401847eac44bcc21036a69aedbb1a",
+    "papers/manifest.json": "62b3e9841e4d6a974111db1e2a71507e3bd3fc6016f78ad5dd1b0f39ecd05cab",
+    "books/Main.lean": "9b559dff6e0c64fb522bb5fde4fe9e9ec3b739df50f191080fec7be0d4a2a52e",
+    "books/reference.py": "3eedf03be9690c560153232e48985f6bf9a9d3d6849c7239099c53afe2a9dec6",
+    "books/READ.md": "2af14dc31b1ca930a41e4ab318609f5b8396fc74e1ac8442ccda4b3c52b46160",
+    "books/check.py": "4212ce6665d4e11f2f6904cf9c46b139d26144982d525c860fccfdfc79f6b763",
+    "books/Dispersion.lean": "d484c41a5ceae7a05e6f771233d49cd0666e6b7f2f83cf08e49ed60e7a8ca964",
+    "books/common.lex": "d6ebb199146aa0f238c519edc27b906c493832d2e0e196970685bcb637433f4b",
+    "books/tina.lex": "3cfbc0844912fe452895eb0ee6a7858e22822af3ee926a86cb2b20108c51be14",
+    "books/markov.lex": "3695d426a2115e0c06f22fe4f4add20bb2849f87d1e3637a671127f4c318ddd9",
+    "books/tina.cme": "83cf8a31ae591fa9d8bb004023a4c6d3cd11eb57e0316fc7c05e441072fbf333",
+    "books/markov.cme": "88664787cf216c038e3ffa1e6239ef882b1d2f41d86fa4156dc5591557e22cfa"
+  },
+  "claims": {
+    "thm:spatiotemporal_composition": {
+      "profile": "tina",
+      "source_block": "7ba3d55cafae6969db00c65b976ce800c50facdca922732810b62949f31c26a2",
+      "sections": {
+        "C07": {
+          "text": "af720f900a98d96c88798ed63c6a38f6025c2a3773810b10685ebb8686ab7132",
+          "expression": "2012f1941eed5dc40537e915f9572d91d81516da7cc5ca81963e209c3fd72fdc"
+        },
+        "C07b": {
+          "text": "2658847cd8b76ae1653653daa9f2cdeeda6e3a7b5b78c208c203af8ba34988c5",
+          "expression": "06cb30ae804cf55faf29e41a2f6af35c99191b85fd19a868d7fc707ee5318945"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C07.Statement",
+        "TinaV2.C07b.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:OU_stale_regret": {
+      "profile": "tina",
+      "source_block": "eb2d0b521bae72e5ec3568588dfa3fd1cc77e512fad4f3c84b9c33a644b19999",
+      "sections": {
+        "C08": {
+          "text": "d4b845797573efc7db9a32b72ad7bafea88e52b0434ae40138ff8e846b5178c3",
+          "expression": "1765a567b257c602a06dc2e87a55b4b6859f9a59788e6259547ba8fc7a73462d"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C08.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:local_global_crossover": {
+      "profile": "tina",
+      "source_block": "69b38795baeb427b5cb61203f7c3d18068352d3a6161cfb277cfa967cca18323",
+      "sections": {
+        "C10": {
+          "text": "1363a96496fddeb55fad94eca4e1ae3619627a852205ed1796d103d89a3922f7",
+          "expression": "77dbd2ce6ed4e5df74c5bcd1be929367bf7e591842f827732cd06aa516031e05"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C10.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "prop:aggregate_local": {
+      "profile": "tina",
+      "source_block": "3320e393bf3d3909490759294cfd1380035c39554ea84c3144095fb3103a4d65",
+      "sections": {
+        "C12": {
+          "text": "074d6875711e92b281338a8f6c8d4c27333d372a466bd7e86ef0c52440df7941",
+          "expression": "8c66a992770cbd462e5f7c197c20cc6821d8a8fa8801185c5fa19e7106ab1ff4"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C12.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:marginal_balance": {
+      "profile": "tina",
+      "source_block": "f13256e7225ff3cfe56bae7bf13a67dc4c6e0f9b7dc539dd56f6c8bf44d389e1",
+      "sections": {
+        "C15": {
+          "text": "8504b33d168c07538d48b8527381ee7675450c0c9f805ad82cd13e3e9cdf0655",
+          "expression": "23d105c3de697c20baf310b68251ce63353046e9737f0dc8c5830b226247a053"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C15.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "prop:generic_exponential_radius": {
+      "profile": "tina",
+      "source_block": "bf10c870432b271e62a45e14f18b09a4ff5a52bb401dfe438ac6fd2539cacd95",
+      "sections": {
+        "C16": {
+          "text": "1d205e20e8408a87852b0c31c18a2c3b3a7f9d0a41fdc993b12e411eed7bf668",
+          "expression": "8458bf659c2293571682acc1edb21185cec14816f5f6b1ba30094c41a9cfcf1f"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C16.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "prop:canonical_eta_S": {
+      "profile": "tina",
+      "source_block": "7e7be1074c448acb0b5b4f7274775132cd9269a36948fb67fca2952b72099857",
+      "sections": {
+        "C18": {
+          "text": "f78779acdb4c2b5992689e0fb752a9722840cdf9243699c9d44ec9b8e4a21a6b",
+          "expression": "49b7fb256dd989afa33cd4e92f11d0d86ec770508134d3f1cea59d0306e97685"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C18.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:canonical_optimal_radius": {
+      "profile": "tina",
+      "source_block": "5de8c7323c95731c8e0b28cf0d32a45cdf58f9388bb9f8d36efc05e24cc8f259",
+      "sections": {
+        "C19": {
+          "text": "c24e19b5afebf9f42638ec30541181c51ae4f3c6e3a3b8c03c54fb20d4fb4b68",
+          "expression": "ece24cf9e25e3133633ff07ee631341786a6112b283882629a34978874ebd173"
+        },
+        "C19b": {
+          "text": "bf51cb16368f3273af466e2f0b6c0ea6b0ae44773ac3d0305e46fc795f939b50",
+          "expression": "5eaf818830ec425c7c814e80d246a279ea65c2acb5b0a436792354926d429716"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C19.Statement",
+        "TinaV2.C19b.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "lem:radner_projection": {
+      "profile": "tina",
+      "source_block": "092a47f0dec021d6b9e7c74b1913a43c8383d6c3165532fa174812a0b5cc4f95",
+      "sections": {
+        "C01": {
+          "text": "a4a1681863f3ac7b1a73d5624ecb172d954d7403d9cc1783b9230d3222ef07a9",
+          "expression": "6e954341b146db0a012452f20c3f925f53fefb3ffe199841e728ad97ad039605"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C01.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "cor:conditional_normal_equations": {
+      "profile": "tina",
+      "source_block": "aa4f3958f941370bd34c6fb5013d0c067a89af87b3ca7466eb9deebc8eb08308",
+      "sections": {
+        "C02": {
+          "text": "f6aa6f764d3717c949001a98eece193b9eb29224dd2eb685b73c2f325ec49c47",
+          "expression": "df441343e546f046505b091fc8ba7fba6bdb9b612fff36bc2ec1ae8b7658ebd0"
+        },
+        "C03": {
+          "text": "ea7fcbc40cc5f9f820739c48479008712a997cf6caf5fe8a6d46f6d0de610229",
+          "expression": "d50e5e3445d4c2215b96ec87b8a3450eb942a67c1cfc5a6b47be9f0d826b9816"
+        }
+      },
+      "comparison_targets": [
+        "TinaV2.C02.Statement",
+        "TinaV2.C03.Statement"
+      ],
+      "open_conjecture": false
+    },
+    "prop:phase": {
+      "profile": "markov",
+      "source_block": "27694b7d52656ade48b0dd731f64edadba6e6ae33e7d646f9dd764b102425b3f",
+      "sections": {
+        "FirstChange": {
+          "text": "ddc0a690e11d2665f05c072a1326f998bf8ca2500f5bc1c6ef053dd452ec0771",
+          "expression": "6e41f8f9878fbf8fc57a0c8996ccbac5f4f4a7b19eca55b2d2e901575d06e856"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.FirstChangeStatement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:two": {
+      "profile": "markov",
+      "source_block": "e85ba1f6713e3fc7ec207e6b094d03042274b21ad5eac5f6e9d65a8403b95fec",
+      "sections": {
+        "PersistentPair": {
+          "text": "0e155b97c96ac249997f325593007cf25ff72cbd0b7773bf8043a6a667e50352",
+          "expression": "e148da4add3a393cf7302ed84cd458fc1776a49cba5f73570b8409d206cf4d7e"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.PersistentPairStatement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:three": {
+      "profile": "markov",
+      "source_block": "f2fa6ed825679e309dbb068731b210ceb43ee755d60d781693b1522006758e40",
+      "sections": {
+        "ThreeSymbol": {
+          "text": "e7239d36228c28d73857e8a848949b63698de06497b29c2b7c6f51c739855de5",
+          "expression": "f1c843d27cf547fd357b368277cacd48f59427ee0e4e1bd9f2f58a8ae760dac9"
+        },
+        "ThreeDisplay": {
+          "text": "7df5880fdb7e777254cdb83935a3f04eb89be452a710daa33c68163843596326",
+          "expression": "0ed79ab4732813bb6e416214035ccec92d39f532f12240df1dd0d75e076952a1"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.PairVariance.ThreeFullStatement",
+        "BlockHierarchy.Three.ThreeSymbolStatement",
+        "BlockHierarchy.PairVariance.ThreeDisplayStatement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:four": {
+      "profile": "markov",
+      "source_block": "82e1db730e3e5aa7a8bd01502403ae2f305f417c0ebd4eadb13105872968295f",
+      "sections": {
+        "FourSymbol": {
+          "text": "4705dd0e20ab7e388e63e0ce52f036de71ef32603fee5bcaa5414d11f6a0c25c",
+          "expression": "3d642c5fe8a44e809b6e1bdb3a23ec66e40365ff16d00fd959c0b5521b71cf4c"
+        },
+        "FourDisplay": {
+          "text": "ab80d8b2f388eac40d997b342a8df09e0cc27d546a2d8ab560e983d3835ca217",
+          "expression": "70cfa0ccc2ca5d95aebf6356efa2a9b5dbadd7140000a9fc299c0b61a9dfd056"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.PairVariance.FourFullStatement",
+        "BlockHierarchy.Four.FourSymbolStatement",
+        "BlockHierarchy.PairVariance.FourDisplayStatement"
+      ],
+      "open_conjecture": false
+    },
+    "prop:rec": {
+      "profile": "markov",
+      "source_block": "dd26be1644cb5334b3d59c83831a2b84949c8254a105c11e34556e3757f47ba7",
+      "sections": {
+        "Recurrence": {
+          "text": "f60d4c2e7d57d5facaccedbcc0a08ee6ecb00ecae97c576d13ad96352036651d",
+          "expression": "24629c87032a64926ccb4e51285bdea01c861245e03ce97b5e194b2d5cfa7732"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.Recurrence.RecurrenceStatement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:varentropy": {
+      "profile": "markov",
+      "source_block": "bc9e6c543a87ada4e57610d5f0bb17ac3bef1a75cc1e1458cb53a862a85d00b7",
+      "sections": {
+        "FiniteBlockVarentropy": {
+          "text": "41a4296e7721ce92b42deaf806f15dcafe6fdc3b307b6a52144cc835b9b96448",
+          "expression": "d67a6fcf44698be09523de333302f939aa2bc9554ed4ad07419f46c488f8500a"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.Varentropy.FiniteBlockVarentropyStatement"
+      ],
+      "open_conjecture": false
+    },
+    "conj:hier": {
+      "profile": "markov",
+      "source_block": "6cb377b5d582c617de2b6ffdf829c63eaa04440b32b55542a011b2c74d9c34e5",
+      "sections": {
+        "DispersionConjecture": {
+          "text": "201141141fe2326a8ee0d5346cbd31c8a1def7e407694897f0fcf4529f1d6c4a",
+          "expression": "6ac80bd1c98d32d4649e60c87eea9a39d98d948175c41a0547b8825f16c52b02"
+        }
+      },
+      "comparison_targets": [],
+      "open_conjecture": true
+    },
+    "lem:cut": {
+      "profile": "markov",
+      "source_block": "d96dd37c7f80613e6d13e4e40122fe0c1311210d32612e9845374ccfcf0dbe44",
+      "sections": {
+        "OneCut": {
+          "text": "a1d284706689fee592dd2a8541278391967940b262490a7368c9034f54b83bb4",
+          "expression": "dd555a9220adbf976415bea6b36141731319f048c82e43db02bca5056f165cc7"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.Cut.OneCutStatement"
+      ],
+      "open_conjecture": false
+    },
+    "thm:common": {
+      "profile": "markov",
+      "source_block": "74131aa852fa646a1b857309908621a4d1c4e1e1a8552d495025ffde99b48ce2",
+      "sections": {
+        "VarianceLimit": {
+          "text": "ac23b4dcadbe09b03a7a832a7a314144cdf90cba14b1badffb68436c65984656",
+          "expression": "9b7b5258b730e8fbc9efb754d05d7f1ed26dd3ce94a1ebcccb3b92f343c800b7"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.VarianceLimit.VarianceLimitStatement"
+      ],
+      "open_conjecture": false
+    },
+    "cor:positive": {
+      "profile": "markov",
+      "source_block": "5b66241f8bfc8b537349c97fd10be3278d79cbc84c30cd219c5b7c56025cdc73",
+      "sections": {
+        "QuantitativePositivity": {
+          "text": "17ef8bcb246955ee98c6c002b6a98a191d0386f337cf714bb3b5fbb2e2e31ffe",
+          "expression": "647f91b9a98f182cadb2c5e0d35b3c7444fbc1409994c49af64cb84a04e112e4"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.VarianceLimit.QuantitativePositivityStatement"
+      ],
+      "open_conjecture": false
+    },
+    "prop:converse": {
+      "profile": "markov",
+      "source_block": "c0bfa9332236adc9496fbb7ce64ea13e7bf61f5a63eeab1e9142acc2e70febe9",
+      "sections": {
+        "LowDistortionConverse": {
+          "text": "e20db57c390e4b7d9a71ae05b8f818c5aa5acf71f4b7d4bd0cf80e83edcfa6ed",
+          "expression": "2ca937a6903191950c40d2378be11ac114c02dad6aea417e82eccbff09edce90"
+        }
+      },
+      "comparison_targets": [
+        "BlockHierarchy.Converse.LowDistortionConverseStatement"
+      ],
+      "open_conjecture": false
+    }
+  },
+  "suffixes": {
+    "tina": "4749a5d164be2ac557c6d7d7ddce3b3a8391f882f43652e3396cf30293b5c795",
+    "markov": "289c85b6bf118611e41141a6baba1588fbe97d38601633f0eafb818ee8510e03"
+  }
+}

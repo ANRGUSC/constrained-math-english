@@ -4,6 +4,12 @@
 
 Here, **one-to-one** means that each accepted statement has exactly one formal reading under a fixed language version and its definitions. Lean checks that reading. Different phrasings can still express the same proposition. A mathematician reviewing a translation from a paper must still decide whether it captures the author's intent.
 
+## Two research papers
+
+[Read all 21 claims in the document language](books/READ.md) · [Grammar, checks and limits](books/README.md) · [Simulated reader evaluation](books/REVIEW.md)
+
+This profile expresses complete statements with scoped quantifiers, assumptions, named mathematical objects and ordinary formulas. It uses a fixed subject vocabulary for each paper. No Lean snippets or external lists of variables are required in the reading. The formal definitions of the vocabulary come from the pinned mathematical libraries. These examples were developed using the papers and their existing formalizations. One statement is an open conjecture.
+
 ## An example
 
 > For every function f (For every set S (For every real x ((x minimizes f on S) implies (x is in S))))
@@ -51,7 +57,7 @@ The structural proof uses Lean's standard axioms as reported by `#print axioms` 
 
 ## Research profile and paper benchmark
 
-[Read the 21 TINA and Markov examples](papers/READINGS.md) or [reproduce the experiment](papers/README.md). A standalone sentence, a conclusion with a separate typed model, a partial formula and an outline generated from existing Lean carry different evidence. The original papers stay intact.
+[Read the original partial TINA and Markov exercises](papers/READINGS.md) or [reproduce the experiment](papers/README.md). A standalone sentence, a conclusion with a separate typed model, a partial formula and an outline generated from existing Lean carry different evidence. The original papers stay intact.
 
 The optional [research interpreter](RosettaMath/Research.lean) extends the real vocabulary. For example
 

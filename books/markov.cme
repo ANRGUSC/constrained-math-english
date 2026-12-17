@@ -1,0 +1,476 @@
+# FirstChange
+For every m as binaryChain
+Let A = mass00(m)
+Let B = mass11(m)
+Let C = crossMass(m)
+Let p = zeroMass(m)
+Let q = oneMass(m)
+Also
+  Assume 0 < persistence(m)
+  Let d = (1-sqrt(1-4*C))/2
+  Also
+    For every D as real
+    Assume 0 ≤ D
+    Assume D < d
+    Show uniqueSupport(m,D,map(w,always))
+  Show uniqueSupport(m,d,map(w,first(w) = second(w)))
+Also
+  Assume persistence(m) < 0
+  Let u = (C-sqrt(C^2-A*B))/max(A,B)
+  Let d = u/(1+u)
+  Also
+    For every D as real
+    Assume 0 ≤ D
+    Assume D < d
+    Show uniqueSupport(m,D,map(w,always))
+  Show uniqueSupport(m,d,map(w,first(w) ≠ second(w) or (w = zeroPair and q < p) or (w = onePair and p < q)))
+Also
+  Assume persistence(m) = 0
+  For every D as real
+  Assume 0 ≤ D
+  Assume D < min(p,q)
+  Show uniqueSupport(m,D,map(w,always))
+
+# PersistentPair
+For every m as binaryChain
+Assume 0 < persistence(m)
+Let A = mass00(m)
+Let B = mass11(m)
+Let C = crossMass(m)
+Let P = pairLaw(m)
+Let r = (1-sqrt(1-4*C))/2
+Let d = min(zeroMass(m),oneMass(m))
+Let S = A+B
+Show 0 < r
+Show r < d
+Also
+  For every D as real
+  Assume 0 ≤ D
+  Assume D ≤ r
+  Let u = D/(1-D)
+  Let Z = map(x,(1+u)^2*P(x))
+  Show pairRate(P,D,(-average(P,map(x,ln(P(x))))-2*entropyNats(D))/ln(2))
+  Show achievesGibbs(P,pairPrior(A,B,C,u),D,u,Z)
+  Show pairVariance(P,D,u,Z) = variance(P,map(x,-logTwo(P(x))))
+Also
+  For every D as real
+  Assume r ≤ D
+  Assume D < d
+  Let e = (D-C)/S
+  Let u = sqrt(e/(1-e))
+  Let q = reducedPrior(A,B,u)
+  Let Z = reducedNormal(A,B,u)
+  Show pairRate(P,D,S*(entropyNats(B/S)-entropyNats(e))/ln(2))
+  Show achievesGibbs(P,q,D,u,Z)
+  Show every(w,0 < q(w) iff first(w) = second(w))
+  Also
+    For every t as pairWeights
+    For every J as pairJoint
+    Assume minimizesInformation(P,t,J,D)
+    Show t = q
+  Show pairVariance(P,D,u,Z) = pairClassVariance(A,B,C,-logTwo(A*(1+u^2)/S),-logTwo(u),-logTwo(B*(1+u^2)/S))
+Also
+  For every D as real
+  Assume d ≤ D
+  Show pairRate(P,D,0)
+  Show achievesGibbs(P,pointMass(majorityPair(m)),D,1,map(x,1))
+  Show pairVariance(P,D,1,map(x,1)) = 0
+Also
+  Assume zeroMass(m) ≠ oneMass(m)
+  For every t as pairWeights
+  For every L as pairJoint
+  Assume every(x,every(y,0 ≤ L(x,y)))
+  Assume every(x,sum(y,L(x,y)) = P(x))
+  Assume every(y,sum(x,L(x,y)) = t(y))
+  Assume expectedDistance(L) ≤ 2*d
+  Assume information(P,t,L) = 0
+  Show t = pointMass(majorityPair(m))
+
+# Recurrence
+For every p as real
+Assume 0 < p
+Assume p < 1/2
+Let r = 1-2*p
+Also
+  For every D as real
+  Assume 0 < D
+  Assume D < 1/2
+  Let z = 1-2*D
+  There exists H as sequence
+  Show every(n,maximumMoment(p,z,n,H(n)))
+  Show H(0) = 0
+  Also
+    For every n as natural
+    Assume throughIndex(j,n,H(j) < z)
+    Show H(n+1) = r*((1-z*H(n))/(z-H(n)))
+  Show every(n,backwardFeasible(p,D,n+1) iff inverseNonnegative(p,z,n+1))
+  Show every(n,backwardFeasible(p,D,n+1) iff (belowIndex(j,n,H(j) < z) and H(n) ≤ z))
+Show grayThreshold(p) = (1-sqrt(1-(p/(1-p))^2))/2
+There exists d as sequence
+Show every(n,0 ≤ d(n) and d(n) ≤ 1/2)
+Show nonincreasing(d)
+Also
+  For every n as natural
+  For every D as real
+  Assume 0 < D
+  Assume D < 1/2
+  Show backwardFeasible(p,D,n+1) iff D ≤ d(n)
+Show tends(d,grayThreshold(p))
+
+# FiniteBlockVarentropy
+For every m as binaryChain
+Let r = persistence(m)
+Let g = edgeCovariance(m)
+Let k = initialCovariance(m)
+Let L = edgeVariance(m)+2*g/(1-r)
+Let c = initialVariance(m)-edgeVariance(m)+2*k/(1-r)-2*g*(1/(1-r)+1/(1-r)^2)
+Also
+  For every n as natural
+  For every w as paths(n+1)
+  Show -logTwo(pathLaw(m,n,w)) = initialSurprise(m,first(w))+edgeSum(m,first(w),n,second(w))
+Also
+  For every n as natural
+  Let N = asReal(n)
+  Show blockVariance(m,n) = initialVariance(m)+N*edgeVariance(m)+2*g*sumBefore(i,n-1,(N-asReal(i)-1)*r^i)+2*k*sumBefore(i,n,r^i)
+Also
+  For every n as natural
+  For every D as real
+  For every q as pathWeights(n+1)
+  Assume backwardPoint(m,n,D,q)
+  Show tiltedVariance(m,n,D,q) = blockVariance(m,n)
+Show tends(sequenceOf(n,blockVariance(m,n)/(asReal(n)+1)),L)
+Also
+  Assume 0 < abs(r)
+  Assume abs(r) < 1
+  Show boundedOrder(sequenceOf(n,blockVariance(m,n)/(asReal(n)+1)-L-c/(asReal(n)+1)),sequenceOf(n,abs(r)^n/(asReal(n)+1)))
+
+# OneCut
+For every p t as real
+Assume 0 < p
+Assume p < 1/2
+Assume 0 ≤ t
+For every i j as natural
+For every a as wordWeights(i)
+For every b as wordWeights(j)
+For every c as jointWeights(i,j)
+Assume optimalPrior(sourceLaw(p,i),t,distance(i),a)
+Assume optimalPrior(sourceLaw(p,j),t,distance(j),b)
+Assume optimalPrior(adjacentLaw(p,i,j),t,jointDistance(i,j),c)
+Let L = score(t,distance(i),a)
+Let R = score(t,distance(j),b)
+Let J = score(t,jointDistance(i,j),c)
+Show independentScores(p,L,R)
+Show average(adjacentLaw(p,i,j),map(w,(J(w)-L(first(w))-R(second(w)))^2)) ≤ 1-2*p
+
+# VarianceLimit
+For every p as real
+Assume 0 < p
+Assume p < 1/2
+There exists f as curve
+Show continuousOn(f,nonnegative)
+Show f(0) = 0
+Show every(t,0 < t implies 0 < f(t))
+Also
+  For every t as real
+  Assume 0 ≤ t
+  For every n as natural
+  For every q as wordWeights(n)
+  Assume optimalPrior(sourceLaw(p,n),t,distance(n),q)
+  Show abs(deviation(p,t,n,q)-f(t)) ≤ (1+sqrt(2))*sqrt((1-2*p)/(asReal(n)+1))
+Also
+  For every D as real
+  Assume 0 < D
+  Assume D < 1/2
+  Show tends(sequenceOf(n,blockRate(p,n,D)),rate(p,D))
+  For every a as real
+  Assume hasDerivative(rate(p),a,D)
+  Let t = -ln(2)*a
+  Show 0 < f(t)^2/ln(2)^2
+  Show every(n,someValue(b,bestSlope(p,D,n,b)))
+  For every T as sequence
+  For every q as family
+  Assume every(n,bestSlope(p,D,n,T(n)))
+  Assume every(n,optimalPrior(sourceLaw(p,n),T(n),distance(n),q(n)))
+  Show tends(sequenceOf(n,deviation(p,T(n),n,q(n))^2/ln(2)^2),f(t)^2/ln(2)^2)
+
+# QuantitativePositivity
+For every p t as real
+Assume 0 < p
+Assume p < 1/2
+Assume 0 < t
+There exists W as real
+Show 0 < W
+Show (1-2*p)*sqrt(p*(1-p))/2*(2*ln(cosh(t/2))/t)^4 ≤ W
+For every q as family
+Assume every(n,optimalPrior(sourceLaw(p,n),t,distance(n),q(n)))
+Show tends(sequenceOf(n,deviation(p,t,n,q(n))),W)
+
+# LowDistortionConverse
+For every p D e as real
+Assume 0 < p
+Assume p < 1/2
+Assume 0 < D
+Assume D ≤ grayThreshold(p)
+Assume 0 < e
+Assume e < 1
+Let V = p*(1-p)*(ln((1-p)/p)/ln(2))^2
+For every a as real
+Assume a < sqrt(V)*upperQuantile(e)
+Show eventually(n,a < sqrt(asReal(n)+1)*(operationalRate(p,D,e,n)-rate(p,D)))
+
+# DispersionConjecture
+For every p D as real
+Assume 0 < p
+Assume p < 1/2
+Assume 0 < D
+Assume D < 1/2
+For every a as real
+Assume hasDerivative(rate(p),a,D)
+There exists V as real
+Show 0 < V
+Also
+  For every T as sequence
+  For every q as family
+  Assume every(n,bestSlope(p,D,n,T(n)))
+  Assume every(n,optimalPrior(sourceLaw(p,n),T(n),distance(n),q(n)))
+  Show tends(sequenceOf(n,deviation(p,T(n),n,q(n))^2/ln(2)^2),V)
+For every e as real
+Assume 0 < e
+Assume e < 1
+Show tends(sequenceOf(n,sqrt(asReal(n)+1)*(operationalRate(p,D,e,n)-rate(p,D))),sqrt(V)*upperQuantile(e))
+
+# ThreeSymbol
+For every p as real
+Assume 0 < p
+Assume p < 1/2
+Let a0 = (1-p)^2
+Let a1 = 2*p*(1-p)
+Let S = a0+a1
+Let d = (1-sqrt(1-4*p^2))/2
+Let f = d/(1-d)
+Let g = 2*p/(1+sqrt(1-4*p^2))
+Let h = constantCost(p,g)/3
+Also
+  Show 0 < d
+  Show d < h
+  Show h < 1/2
+  Show 0 < f
+  Show f < g
+  Show g < 1
+Also
+  For every a b as real
+  Assume 0 ≤ a
+  Assume a < b
+  Show middleCost(p,a) < middleCost(p,b)
+  Show constantCost(p,a) < constantCost(p,b)
+Also
+  For every D u as real
+  Assume 0 ≤ u
+  Show 3*D = middleCost(p,u) iff (3*D-p^2)*(1+u)*(1+u+u^2) = u*(1+u+u^2)+(1-p^2)*u*(1+2*u)*(1+u)
+  Show 3*D = constantCost(p,u) iff 3*D*(1+u^3) = a0*3*u^3+(1-a0)*(1+2*u)*(1-u+u^2)
+Also
+  For every D as real
+  Assume 0 ≤ D
+  Assume D ≤ d
+  Let u = D/(1-D)
+  Let q = fullPrior(p,D)
+  Show every(y,0 < q(y) iff (changes(y) < 2 or D < d))
+  Show activeCount(q) = when(D < d,8,6)
+  Let Z = map(x,(1+u)^3*tripleLaw(p,x))
+  Let R = 1+2*binaryEntropy(p)-3*binaryEntropy(D)
+  Let V = 2*flipVariance(p)
+  Also
+    Let P = tripleLaw(p)
+    Let J = jointLaw(P,Z,q,tripleDistance,u)
+    Show every(x,tripleNormal(q,u,x) = Z(x))
+    Show channelCost(tripleDistance,J) = 3*D
+    Show optimalChannel(P,q,tripleDistance,J,3*D)
+    Also
+      For every t as tripleWeights
+      For every L as tripleJoint
+      Assume optimalChannel(P,t,tripleDistance,L,3*D)
+      Show t = q
+    Show information(P,q,J)/ln(2) = R
+    Show tripleTilt(p,3*D,u,Z) = V
+Also
+  For every D as real
+  Assume d < D
+  Assume D < h
+  There exists u in openInterval(f,g)
+  Show middleCost(p,u) = 3*D
+  Show forMembers(v,openInterval(f,g),middleCost(p,v) = 3*D implies v = u)
+  Let q = sixPrior(p,u)
+  Let H = (1+u)*(1+u+u^2)/2
+  Let a = a0*H/S
+  Let b = a1*H/(2*S)
+  Let c = (u+u^2)/2
+  Show every(y,0 < q(y) iff changes(y) < 2)
+  Show activeCount(q) = 6
+  Let Z = byChanges(a,b,c)
+  Let R = 3*D*logTwo(u)-tripleMean(p,logTwo(a),logTwo(b),logTwo(c))
+  Let V = tripleVariance(p,-logTwo(a),-logTwo(b),-logTwo(c))
+  Also
+    Let P = tripleLaw(p)
+    Let J = jointLaw(P,Z,q,tripleDistance,u)
+    Show every(x,tripleNormal(q,u,x) = Z(x))
+    Show channelCost(tripleDistance,J) = 3*D
+    Show optimalChannel(P,q,tripleDistance,J,3*D)
+    Also
+      For every t as tripleWeights
+      For every L as tripleJoint
+      Assume optimalChannel(P,t,tripleDistance,L,3*D)
+      Show t = q
+    Show information(P,q,J)/ln(2) = R
+    Show tripleTilt(p,3*D,u,Z) = V
+Also
+  For every D as real
+  Assume h ≤ D
+  Assume D < 1/2
+  There exists u in leftClosed(g,1)
+  Show constantCost(p,u) = 3*D
+  Show forMembers(v,leftClosed(g,1),constantCost(p,v) = 3*D implies v = u)
+  Let q = classPrior(1,0,0)
+  Let a = (1+u^3)/2
+  Let b = (u+u^2)/2
+  Show every(y,q(y) = when(changes(y) = 0,1/2,0))
+  Show activeCount(q) = 2
+  Let Z = byChanges(a,b,b)
+  Let R = 3*D*logTwo(u)-tripleMean(p,logTwo(a),logTwo(b),logTwo(b))
+  Let V = tripleVariance(p,-logTwo(a),-logTwo(b),-logTwo(b))
+  Also
+    Let P = tripleLaw(p)
+    Let J = jointLaw(P,Z,q,tripleDistance,u)
+    Show every(x,tripleNormal(q,u,x) = Z(x))
+    Show channelCost(tripleDistance,J) = 3*D
+    Show optimalChannel(P,q,tripleDistance,J,3*D)
+    Also
+      For every t as tripleWeights
+      For every L as tripleJoint
+      Assume optimalChannel(P,t,tripleDistance,L,3*D)
+      Show t = q
+    Show information(P,q,J)/ln(2) = R
+    Show tripleTilt(p,3*D,u,Z) = V
+  Show tripleTilt(p,3*D,u,Z) = a0*(1-a0)*logTwo(a/b)^2
+
+# ThreeDisplay
+For every p D u as real
+For every Z as threeValues
+Assume every(i,0 < Z(i))
+Show tiltThree(p,3*D,u,threeLevels(Z(0),Z(1),Z(2))) = pairwiseVariance(threeWeights(p),Z)
+
+# FourSymbol
+For every p as real
+Assume 0 < p
+Assume p < 1/2
+Show every(i,every(j,i ≤ j implies (j < 4 implies evenWeights(p,j) ≤ evenWeights(p,i))))
+Show every(i,every(j,i ≤ j implies (j < 2 implies oddWeights(p,j) ≤ oddWeights(p,i))))
+There exists w as allocations
+There exists e o as levels
+Also
+  For every u in unitInterior
+  For every t in unitInterval
+  Let k = (1+u^4)/2-u^2
+  Let B = realMap(x,u^2*x+(u+u^3)/2*(1-x))
+  Let a = B(t)/k
+  Let b = B(1-t)/(k/2)
+  Let W = w(u,t)
+  Also
+    Let S = evenWeights(p)
+    Let N = 4
+    Let m = t
+    Let c = a
+    Let r = e(u,t)
+    Let z = clipped(S,r,c)
+    Also
+      There exists h as natural
+      Show 1 ≤ h
+      Show h ≤ N
+      Show r = prefixRatio(S,m,c,h)
+      Show every(j,1 ≤ j implies (j ≤ N implies prefixRatio(S,m,c,j) ≤ r))
+      Show m = 0 implies h = 1
+    Show 0 < r
+    Show sumBefore(i,N,z(i)) = m
+    Show belowIndex(i,N,0 < z(i) iff i < positiveCount(N,z))
+    Also
+      Assume m = 0
+      Show r = S(0)/c
+      Show belowIndex(i,N,z(i) = 0)
+  Also
+    Let S = oddWeights(p)
+    Let N = 2
+    Let m = 1-t
+    Let c = b
+    Let r = o(u,t)
+    Let z = clipped(S,r,c)
+    Also
+      There exists h as natural
+      Show 1 ≤ h
+      Show h ≤ N
+      Show r = prefixRatio(S,m,c,h)
+      Show every(j,1 ≤ j implies (j ≤ N implies prefixRatio(S,m,c,j) ≤ r))
+      Show m = 0 implies h = 1
+    Show 0 < r
+    Show sumBefore(i,N,z(i)) = m
+    Show belowIndex(i,N,0 < z(i) iff i < positiveCount(N,z))
+    Also
+      Assume m = 0
+      Show r = S(0)/c
+      Show belowIndex(i,N,z(i) = 0)
+  Show W = joinGroups(clipped(evenWeights(p),e(u,t),a),clipped(oddWeights(p),o(u,t),b))
+  Show W in slice(t)
+  Show oddTotal(W) = 1-t
+  Show every(i,classNormal(u,W,i) = baseTerm(u,W,i)+factor(u,i)*W(i))
+  Show maximizes(objective(p,u),slice(t),W)
+Also
+  For every u in unitInterior
+  Let G = realMap(t,paritySlope(u,ratios(p,u,w(u,t)),e(u,t),o(u,t)))
+  Let F = realMap(t,objective(p,u,w(u,t)))
+  Show forMembers(t,unitInterval,derivativeWithin(F,G(t),unitInterval,t))
+  Show forMembers(t,unitInterval,forMembers(x,unitInterval,F(x) ≤ F(t)+G(t)*(x-t)))
+  Also
+    There exists t in unitInterval
+    Show (t = 0 and G(t) ≤ 0) or (t = 1 and 0 ≤ G(t)) or G(t) = 0
+  Also
+    For every t in unitInterval
+    Assume (t = 0 and G(t) ≤ 0) or (t = 1 and 0 ≤ G(t)) or G(t) = 0
+    Show maximizes(objective(p,u),simplex,w(u,t))
+    For every v in simplex
+    Assume maximizes(objective(p,u),simplex,v)
+    Show v = w(u,t)
+Also
+  For every D in openInterval(asReal(0),1/2)
+  There exists u in unitInterior
+  There exists t in unitInterval
+  Let W = w(u,t)
+  Let g = paritySlope(u,ratios(p,u,W),e(u,t),o(u,t))
+  Show (t = 0 and g ≤ 0) or (t = 1 and 0 ≤ g) or g = 0
+  Let Z = map(x,classNormal(u,W,classOf(x)))
+  Let P = fourLaw(p)
+  Let q = fourPrior(W)
+  Let J = jointLaw(P,Z,q,fourDistance,u)
+  Show every(x,sum(y,q(y)*u^fourDistance(x,y)) = Z(x))
+  Also
+    For every i as classes
+    Show hasDerivative(map(v,baseTerm(v,W,i)),baseDerivative(u,W,i),u)
+    Show hasDerivative(map(v,factor(v,i)),factorDerivative(u,i),u)
+  Show 4*D = u*sum(i,classMass(p,i)*((baseDerivative(u,W,i)+factorDerivative(u,i)*W(i))/classNormal(u,W,i)))
+  Show channelCost(fourDistance,J) = 4*D
+  Show optimalChannel(P,q,fourDistance,J,4*D)
+  Show information(P,q,J)/ln(2) = 4*D*logTwo(u)-sum(i,classMass(p,i)*logTwo(classNormal(u,W,i)))
+  Show variance(P,map(x,4*D*logTwo(u)-logTwo(Z(x)))) = fourVariance(p,u,W)
+Also
+  Let S = graphOfOptima(p)
+  For every i as classes
+  For every x in S
+  Assume approachedByInactive(x,S,i)
+  Assume approachedByActive(x,S,i)
+  Show weightAt(x,i) = 0
+  Show classNormal(first(x),ratios(p,first(x),second(x)),i) = 1
+
+# FourDisplay
+For every p D u as real
+For every w as fourWeights
+Assume 0 < u
+Assume every(i,0 ≤ w(i))
+Assume sum(i,w(i)) = 1
+Show variance(fourSource(p),map(x,4*D*logTwo(u)-logTwo(fourNormal(u,w,fourOrbit(x))))) = pairwiseVariance(fourMasses(p),fourNormal(u,w))

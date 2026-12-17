@@ -1,0 +1,262 @@
+# C07
+For every finite sets I of agents, K of state coordinates and A of actions and measurable space W
+For every M as team(I,K,A)
+For every probability law P on W
+For every X as process(W,K)
+For every T t d as real
+For every r as radius
+Assume stationaryPrediction(P,X,T,t,d)
+Let a = exp(-d/T)
+Show regret(M,P,r,X(t-d),X(t)) = (1-a^2)*baseline(M,P,X(t)) + a^2*regret(M,P,r,X(t),X(t))
+
+# C07b
+For every finite sets I of agents, K of state coordinates and A of actions and measurable space W
+For every M as team(I,K,A)
+For every probability law P on W
+For every X as process(W,K)
+For every T t d as real
+For every r as radius
+Assume stationaryPrediction(P,X,T,t,d)
+Let B = baseline(M,P,X(t))
+Assume 0 < B
+Show 1 - regret(M,P,r,X(t-d),X(t))/B = exp(-2*d/T)*(1-omission(M,P,r,X(t)))
+
+# C08
+For every finite sets I of agents, K of state coordinates and A of actions and measurable space W
+For every M as team(I,K,A)
+For every probability law P on W
+For every X as process(W,K)
+For every T t d as real
+Assume stationaryPrediction(P,X,T,t,d)
+Show globalLoss(M,P,X(t-d),X(t)) = (1-exp(-2*d/T))*baseline(M,P,X(t))
+
+# C10
+For every finite sets I of agents, K of state coordinates and A of actions and measurable space W
+For every M as team(I,K,A)
+For every probability law P on W
+For every X as process(W,K)
+For every T t d as real
+Assume stationaryPrediction(P,X,T,t,d)
+Assume 0 < baseline(M,P,X(t))
+Let e = omission(M,P,0,X(t))
+Let L = localLoss(M,P,X(t))
+Let G = globalLoss(M,P,X(t-d),X(t))
+Also
+  Assume e < 1
+  Let b = 1/2 * ln(1/(1-e))
+  Show L < G iff b < d/T
+  Show d/T = b iff L = G
+Also
+  Assume e = 1
+  Show not (L < G)
+
+# C12
+For every n as natural
+For every q g s as real
+Assume 2 ≤ n
+Assume 0 < q
+Assume 0 ≤ g
+Assume 0 < s
+For every M as team(indices(n),indices(n),indices(n))
+Assume aggregateTeam(M,q,g)
+For every probability space W with law P
+For every X as randomVector(W,indices(n))
+Assume independentStates(P,X,s)
+Let Z = observations(M,0,X)
+Let L = localLoss(M,P,X)
+Also
+  Also
+    There exists f as localRule(M)
+    Show admissible(P,Z,f)
+    Also
+      For every w as W
+      For every i as indices(n)
+      Show joint(f,Z,w,i) = X(w,i)/(q+g)
+    Show loss(P,weights(M),target(M,X),joint(f,Z)) = L
+  Also
+    For every f as localRule(M)
+    Assume admissible(P,Z,f)
+    Assume loss(P,weights(M),target(M,X),joint(f,Z)) ≤ L
+    Show almostEqual(P,joint(f,Z),map(w,map(i,X(w,i)/(q+g))))
+Let N = asReal(n)
+Show baseline(M,P,X) = N*s^2*(q+g*(N-1))/(2*q*(q+g*N))
+Show L = N*s^2*g^2*(N-1)/(2*q*(q+g)*(q+g*N))
+Show omission(M,P,0,X) = g^2*(N-1)/((q+g)*(q+g*(N-1)))
+
+# C15
+For every e f as curve
+For every T D as real
+Assume 0 < T
+Assume smoothPair(e,f,D)
+For every x in openInterval(0,D)
+Assume maximizes(gain(e,f,T),closedInterval(0,D),x)
+Show derivative(map(r,ln(1-e(r))),x) = 2*derivative(f,x)/T
+
+# C16
+For every a l v T as real
+Assume 0 < a
+Assume a < 1
+Assume 0 < l
+Assume 0 < v
+Assume 0 < T
+Let G = realMap(r,(1-a*exp(-2*r/l))*exp(-2*(r/v)/T))
+Let x = l/2*max(ln(a*(1+v*T/l)),0)
+Also
+  For every r as real
+  Assume 0 ≤ r
+  Assume r ≠ x
+  Show G(r) < G(x)
+Show 0 < x iff 1 < a*(1+v*T/l)
+Also
+  For every D as real
+  Assume 0 ≤ D
+  For every r in closedInterval(0,D)
+  Assume r ≠ min(D,x)
+  Show G(r) < G(min(D,x))
+
+# C18
+For every probability space W with law P
+For every X as field(W)
+For every s h T l q as real
+Assume canonicalGaussian(P,X,s,h,T)
+Assume s ≠ 0
+Assume 0 < l
+Assume 0 < q
+For every z t r as real
+Assume 0 ≤ r
+Show fieldOmission(P,q,X,l,r,z,t) = l/(l+2*h)*exp(-2*r/l)
+
+# C19
+For every probability space W with law P
+For every X as field(W)
+For every s h T l q v as real
+Assume canonicalGaussian(P,X,s,h,T)
+Assume s ≠ 0
+Assume 0 < l
+Assume 0 < q
+Assume 0 < v
+For every z t as real
+Let R = realMap(r,fieldLoss(P,q,X,l,r,r/v,z,t))
+Let x = l/2*max(ln((l+v*T)/(l+2*h)),0)
+Also
+  For every r as real
+  Assume 0 ≤ r
+  Assume r ≠ x
+  Show R(x) < R(r)
+Show 0 < x iff 2*h < v*T
+
+# C19b
+For every l h v T as real
+Assume 0 < l
+Assume 0 < h
+Assume 0 < v
+Assume 0 < T
+Assume 2*h < v*T
+Let x = optimalRadius(l,h,v,T)
+Also
+  For every a as real
+  Assume T < a
+  Show x < optimalRadius(l,h,v,a)
+Also
+  For every b as real
+  Assume v < b
+  Show x < optimalRadius(l,h,b,T)
+Also
+  For every c as real
+  Assume h < c
+  Assume 2*c < v*T
+  Show optimalRadius(l,c,v,T) < x
+Also
+  For every d as real
+  Assume l < d
+  Show x < optimalRadius(d,h,v,T)
+
+# C01
+Also
+  For every agent set I and finite action set A with decidable action equality, plus probability space W with law P
+  For every Q as matrix(A)
+  For every a as assignment(A,I)
+  For every F1 as information(I,W)
+  For every b as randomVector(W,A)
+  For every c as randomVariable(W)
+  Assume positiveDefinite(Q)
+  Assume every(i,subSigmaAlgebra(F1(i)))
+  Assume squareIntegrable(b,P)
+  Assume integrable(c,P)
+  Let x = idealAction(Q,b)
+  Let S = policies(P,a,F1)
+  Show closedLinearSpace(P,S)
+  Show someValue(p,projection(P,Q,S,x,p))
+  Also
+    For every p as randomVector(W,A)
+    Assume projection(P,Q,S,x,p)
+    Also
+      For every u in S
+      Show cost(P,Q,b,c,p) ≤ cost(P,Q,b,c,u)
+    Also
+      For every u in S
+      Assume cost(P,Q,b,c,u) ≤ cost(P,Q,b,c,p)
+      Show almostEqual(P,u,p)
+    Show informationRegret(P,Q,a,x,F1) = 1/2 * normSquared(P,Q,x-p)
+Also
+  For every agent set I and finite sets K of states and A of actions and measurable space W
+  For every M as team(I,K,A)
+  For every P as measure(W)
+  For every r as radius
+  For every Y X as randomVector(W,K)
+  Show regret(M,P,r,Y,X) = informationRegret(P,weights(M),actor(M),target(M,X),map(i,observedEvents(atAgent(observations(M,r,Y),i))))
+
+# C02
+For every agent set I and finite action set A with decidable equality on both, plus probability space W with law P
+For every Q as matrix(A)
+For every a as assignment(A,I)
+For every F1 as information(I,W)
+For every b as randomVector(W,A)
+For every c as randomVariable(W)
+Assume positiveDefinite(Q)
+Assume every(i,subSigmaAlgebra(F1(i)))
+Assume squareIntegrable(b,P)
+Assume integrable(c,P)
+Let x = idealAction(Q,b)
+Let S = policies(P,a,F1)
+Also
+  For every p as randomVector(W,A)
+  Assume projection(P,Q,S,x,p)
+  Show residualMeansZero(P,Q,a,F1,b,p)
+Also
+  For every u in S
+  Assume residualMeansZero(P,Q,a,F1,b,u)
+  Also
+    For every v in S
+    Show cost(P,Q,b,c,u) ≤ cost(P,Q,b,c,v)
+  Also
+    For every v in S
+    Assume cost(P,Q,b,c,v) ≤ cost(P,Q,b,c,u)
+    Show almostEqual(P,v,u)
+Also
+  For every u in S
+  Show residualMeansZero(P,Q,a,F1,b,u) iff blockEquations(P,Q,a,F1,b,u)
+
+# C03
+For every agent set I and finite action set A with decidable action equality, plus measurable spaces W and O
+For every probability law P on W
+For every Q as matrix(A)
+For every a as assignment(A,I)
+For every Z as assignment(W,O)
+For every b as randomVector(W,A)
+For every c as randomVariable(W)
+Assume positiveDefinite(Q)
+Assume measurable(Z)
+Assume squareIntegrable(b,P)
+Assume integrable(c,P)
+Let x = idealAction(Q,b)
+Let S = policies(P,a,map(i,observedEvents(Z)))
+Let m = conditionalMean(P,x,Z)
+Show m in S
+Also
+  For every u in S
+  Show cost(P,Q,b,c,m) ≤ cost(P,Q,b,c,u)
+Also
+  For every u in S
+  Assume cost(P,Q,b,c,u) ≤ cost(P,Q,b,c,m)
+  Show almostEqual(P,u,m)

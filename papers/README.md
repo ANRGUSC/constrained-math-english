@@ -1,5 +1,7 @@
 # Two-paper development benchmark
 
+This page preserves the original baseline. See [the document-language extension](../books/README.md) for the subsequent full readings.
+
 [Read the 21 translations and their limitations](READINGS.md). Every heading links to the original TeX. [The manifest](manifest.json) binds each block and target file by SHA-256. We use the ten explicitly labeled theorem, lemma, proposition and corollary blocks in the TINA v3 submission, including both technical appendix results, and eleven Markov blocks, including the open dispersion conjecture. TINA has other formal results outside this selection.
 
 These examples were available during development. The translation author saw both sources. This is a regression suite. It gives no out-of-sample estimate of semantic fidelity, no evidence of reader comprehension and no autonomous translation rate. Neither source repository is modified.
