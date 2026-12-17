@@ -1,0 +1,526 @@
+# UpperNonnegative
+For every real inner product space E
+For every P as operator(E)
+For every a b as real
+Assume stepBounds(P,a,b)
+Show 0 ≤ b
+
+# PositiveSemidefinite
+For every real inner product space E
+For every P as operator(E)
+For every a b as real
+Assume stepBounds(P,a,b)
+For every x as E
+Show 0 ≤ innerProduct(P(x),x)
+
+# OperatorSchwarz
+For every real inner product space E
+For every P as operator(E)
+For every a b as real
+Assume stepBounds(P,a,b)
+For every x y as E
+Show innerProduct(P(x),y) ^ 2 ≤ innerProduct(P(x),x) × innerProduct(P(y),y)
+
+# SquaredStep
+For every real inner product space E
+For every P as operator(E)
+For every a b as real
+Assume stepBounds(P,a,b)
+For every x as E
+Show norm(P(x)) ^ 2 ≤ b × innerProduct(P(x),x)
+
+# StepNorm
+For every real inner product space E
+For every P as operator(E)
+For every a b as real
+Assume stepBounds(P,a,b)
+For every x as E
+Show norm(P(x)) ≤ b × norm(x)
+
+# PositiveMinimumBound
+For every topological space X
+For every K as subsets(X)
+Assume compact(K)
+For every f as functions(X,real)
+Assume continuousOn(f,K)
+Assume forMembers(x,K,0 < f(x))
+There exists m above asReal(0)
+For every x in K
+Show m ≤ f(x)
+
+# Ascent
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every S as subsets(E)
+For every L a b as real
+For every P as operator(E)
+Assume stepBounds(P,a,b)
+Assume 0 ≤ L
+For every x as E
+For every T as real
+Assume forMembers(t,closedInterval(asReal(0),T),x + scale(t,P(g(x))) in S)
+Assume forMembers(z,S,gradientAt(f,g(z),z))
+Assume forMembers(u,S,forMembers(v,S,norm(g(u) − g(v)) ≤ L × norm(u − v)))
+For every s in closedInterval(asReal(0),T)
+Show f(x) + s × (1 − s / 2 × L × b) × innerProduct(P(g(x)),g(x)) ≤ f(x + scale(s,P(g(x))))
+
+# MonotoneStep
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every S as subsets(E)
+For every L a b as real
+For every P as operator(E)
+Assume stepBounds(P,a,b)
+Assume 0 ≤ L
+Assume L × b ≤ 2
+For every x as E
+Assume forMembers(t,unitInterval,x + scale(t,P(g(x))) in S)
+Assume forMembers(z,S,gradientAt(f,g(z),z))
+Assume forMembers(u,S,forMembers(v,S,norm(g(u) − g(v)) ≤ L × norm(u − v)))
+Show f(x) ≤ f(x + P(g(x)))
+
+# WeightedStep
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every S as subsets(E)
+For every L a b as real
+For every P as operator(E)
+Assume stepBounds(P,a,b)
+Assume 0 ≤ L
+Assume L × b ≤ 2
+For every x as E
+Assume forMembers(t,unitInterval,x + scale(t,P(g(x))) in S)
+Assume forMembers(z,S,gradientAt(f,g(z),z))
+Assume forMembers(u,S,forMembers(v,S,norm(g(u) − g(v)) ≤ L × norm(u − v)))
+Show f(x) + a × (2 − L × b) / 2 × norm(g(x)) ^ 2 ≤ f(x + P(g(x)))
+
+# StrictStep
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every S as subsets(E)
+For every L a b as real
+For every P as operator(E)
+Assume stepBounds(P,a,b)
+Assume 0 ≤ L
+For every e as real
+Assume L × b ≤ 2 − e
+Assume 0 ≤ e
+For every x as E
+Assume forMembers(t,unitInterval,x + scale(t,P(g(x))) in S)
+Assume forMembers(z,S,gradientAt(f,g(z),z))
+Assume forMembers(u,S,forMembers(v,S,norm(g(u) − g(v)) ≤ L × norm(u − v)))
+Show f(x) + e / 2 × a × norm(g(x)) ^ 2 ≤ f(x + P(g(x)))
+
+# ObjectiveContinuity
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every z as E
+For every r L as real
+Assume localGradient(f,g,z,r,L)
+Show continuousOn(f,closedBall(z,r))
+
+# GradientContinuity
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every z as E
+For every r L as real
+Assume localGradient(f,g,z,r,L)
+Show continuousOn(g,closedBall(z,r))
+
+# StationaryMaximum
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every z as E
+For every r L as real
+Assume localGradient(f,g,z,r,L)
+Assume isolatedMaximum(f,z)
+Show g(z) = 0
+
+# UniformStability
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every z as E
+For every r L B as real
+For every P as functions(natural,operator(E))
+For every a b as sequence
+For every finite dimensional structure on E
+Assume localGradient(f,g,z,r,L)
+Assume every(k,stepBounds(P(k),a(k),b(k)))
+Assume every(k,b(k) ≤ B)
+Assume L × B ≤ 2
+Assume isolatedMaximum(f,z)
+For every e above asReal(0)
+There exists d above asReal(0)
+For every n as natural
+For every x as functions(natural,E)
+Assume orbit(P,g,n,x)
+Assume distance(x(n),z) < d
+For every k from n
+Show distance(x(k),z) < e
+
+# WeightedConvergence
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every z as E
+For every r L B as real
+For every P as functions(natural,operator(E))
+For every a b as sequence
+For every finite dimensional structure on E
+Assume localGradient(f,g,z,r,L)
+Assume every(k,stepBounds(P(k),a(k),b(k)))
+Assume every(k,b(k) ≤ B)
+Assume L × B ≤ 2
+Assume isolatedMaximum(f,z)
+Assume isolatedCritical(g,z)
+Assume growsUnboundedly(sequenceOf(N,sumBefore(k,N,a(k) × (2 − L × b(k)))))
+Also
+  For every e above asReal(0)
+  There exists d above asReal(0)
+  For every n as natural
+  For every x as functions(natural,E)
+  Assume orbit(P,g,n,x)
+  Assume distance(x(n),z) < d
+  For every k from n
+  Show distance(x(k),z) < e
+Also
+  There exists d above asReal(0)
+  For every n as natural
+  For every x as functions(natural,E)
+  Assume orbit(P,g,n,x)
+  Assume distance(x(n),z) < d
+  Show tends(x,z)
+
+# AsymptoticStability
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every z as E
+For every r L B as real
+For every P as functions(natural,operator(E))
+For every a b as sequence
+For every finite dimensional structure on E
+Assume localGradient(f,g,z,r,L)
+Assume every(k,stepBounds(P(k),a(k),b(k)))
+Assume every(k,b(k) ≤ B)
+For every h as real
+Assume 0 < h
+Assume L × B ≤ 2 − h
+Assume isolatedMaximum(f,z)
+Assume isolatedCritical(g,z)
+Assume growsUnboundedly(sequenceOf(N,sumBefore(k,N,a(k))))
+Also
+  For every e above asReal(0)
+  There exists d above asReal(0)
+  For every n as natural
+  For every x as functions(natural,E)
+  Assume orbit(P,g,n,x)
+  Assume distance(x(n),z) < d
+  For every k from n
+  Show distance(x(k),z) < e
+Also
+  There exists d above asReal(0)
+  For every n as natural
+  For every x as functions(natural,E)
+  Assume orbit(P,g,n,x)
+  Assume distance(x(n),z) < d
+  Show tends(x,z)
+
+# Basin
+For every real inner product space E
+For every f as functions(E,real)
+For every g as functions(E,E)
+For every z as E
+For every L B c h as real
+For every P as functions(natural,operator(E))
+For every a b as sequence
+For every U as subsets(E)
+Assume openSet(U)
+Assume z in U
+Assume compact(closure(U))
+Assume forMembers(y,closure(U),gradientAt(f,g(y),y))
+Assume 0 ≤ L
+Assume forMembers(u,closure(U),forMembers(v,closure(U),norm(g(u) − g(v)) ≤ L × norm(u − v)))
+Assume forMembers(y,U,c < f(y))
+Assume forMembers(y,U,y ≠ z implies f(y) < f(z))
+Assume forMembers(y,boundary(U),f(y) = c)
+Assume forMembers(y,closure(U),y ≠ z implies g(y) ≠ 0)
+Assume every(k,stepBounds(P(k),a(k),b(k)))
+Assume every(k,b(k) ≤ B)
+Assume 0 < h
+Assume L × B ≤ 2 − h
+Assume growsUnboundedly(sequenceOf(N,sumBefore(k,N,a(k))))
+For every n as natural
+For every x as functions(natural,E)
+Assume orbit(P,g,n,x)
+Assume x(n) in U
+Also
+  For every k from n
+  Show x(k) in U
+Show tends(x,z)
+
+# InvariantInterval
+For every a r x as real
+Assume abs(a) ≤ 1
+Assume abs(x) ≤ r
+Show abs(a × x) ≤ r
+
+# TrajectoryBound
+For every a x r as real
+Assume abs(a) ≤ 1
+Assume abs(x) ≤ r
+For every k as natural
+Show abs(trajectory(a,x,k)) ≤ r
+
+# Identifiability
+For every p as real
+Show every(x,every(y,p × x = p × y implies x = y)) iff p ≠ 0
+
+# ExactEstimator
+For every t p y as real
+Assume y = p × t
+Assume p ≠ 0
+Show y / p = t
+
+# ArxIdentification
+For every n m as natural
+For every x y as parameters(n,m)
+Assume arx(n,m,x) = arx(n,m,y)
+Show x = y
+
+# TrueLossMinimum
+For every parameter set D
+For every M as predictors(D)
+For every N as natural
+For every u y as signal
+For every p as D
+Assume every(t,y(t) = M(p,u,y,t))
+For every q as D
+Show predictionLoss(M,N,u,y,p) ≤ predictionLoss(M,N,u,y,q)
+
+# ZeroInput
+For every n m as natural
+For every A as matrix(n,n)
+For every B as matrix(n,m)
+For every x as functions(indices(n),real)
+For every t as natural
+Show simulate(A,B,x,0,t) = multiplyVector(A ^ t,x)
+
+# WeightedVariance
+For every measurable space W with measure M and finite index set I
+For every X as functions(I,functions(W,real))
+For every w as functions(I,real)
+Assume every(i,squareIntegrable(X(i),M))
+Assume pairwiseIndependent(X,M)
+Show variance(map(z,sum(i,w(i) × X(i,z))),M) = sum(i,w(i) ^ 2 × variance(X(i),M))
+
+# RefreshedVariance
+For every measurable space W with measure M
+For every T P as natural
+Assume 0 < P
+For every X as functions(pairs(indices(T),indices(P)),functions(W,real))
+For every w as functions(indices(T),real)
+For every C as real
+Assume every(i,squareIntegrable(X(i),M))
+Assume pairwiseIndependent(X,M)
+Assume every(i,variance(X(i),M) ≤ C)
+Show variance(map(z,sumOver(i,pairs(indices(T),indices(P)),(w(first(i)) / P) × X(i,z))),M) ≤ C × sum(t,w(t) ^ 2) / P
+
+# Multiplier
+For every finite index set I
+For every R as functions(I,subsets(real))
+For every f as functions(I,curve)
+For every B l as real
+Assume 0 ≤ l
+For every x as functions(I,real)
+Assume every(i,forMembers(y,R(i),f(i,y) − l × y ≤ f(i,x(i)) − l × x(i)))
+Assume sum(i,x(i)) = B
+For every y as functions(I,real)
+Assume every(i,y(i) in R(i))
+Assume sum(i,y(i)) ≤ B
+Show sum(i,f(i,y(i))) ≤ sum(i,f(i,x(i)))
+
+# Allocation
+For every finite index set I
+For every a as real
+For every b as functions(I,real)
+For every f as functions(I,curve)
+For every B l as real
+Assume 0 ≤ l
+For every x as functions(I,real)
+Assume every(i,x(i) in admissible(a,b(i)))
+Assume every(i,forMembers(y,admissible(a,b(i)),f(i,y) − l × y ≤ f(i,x(i)) − l × x(i)))
+Assume sum(i,x(i)) = B
+Show every(i,x(i) in admissible(a,b(i))) and sum(i,x(i)) ≤ B
+Also
+  For every y as functions(I,real)
+  Assume every(i,y(i) in admissible(a,b(i)))
+  Assume sum(i,y(i)) ≤ B
+  Show sum(i,f(i,y(i))) ≤ sum(i,f(i,x(i)))
+
+# BudgetGap
+For every finite index set I
+For every R as functions(I,subsets(real))
+For every f as functions(I,curve)
+For every B l d as real
+Assume 0 ≤ l
+For every x as functions(I,real)
+Assume every(i,forMembers(y,R(i),f(i,y) − l × y ≤ f(i,x(i)) − l × x(i)))
+Assume B − d ≤ sum(i,x(i))
+For every y as functions(I,real)
+Assume every(i,y(i) in R(i))
+Assume sum(i,y(i)) ≤ B
+Show sum(i,f(i,y(i))) ≤ sum(i,f(i,x(i))) + l × d
+
+# PotentialDecrease
+For every m r z as real
+Assume 0 < r
+Let L = coinAverage(map(e,abs(z − postedPrice(m,r,e))))
+Let F = coinAverage(map(e,potential(newCenter(m,r,z,e),newScale(m,r,z,e),z)))
+Show L = max(abs(z − m),r / 2)
+Show potential(m,r,z) − F ≥ (asReal(1) / 6) × L
+Show F ≤ potential(m,r,z) − r / 12
+
+# ExponentZero
+For every i as natural
+Show exponent(i,0) = 1 / asReal(i)
+
+# ExponentHalf
+For every i as natural
+Assume i ≠ 0
+Show exponent(i,1 / 2) = 1
+
+# ExponentOne
+For every i as natural
+Assume i ≠ 0
+Show exponent(i,1) = asReal(i)
+
+# Separation
+For every i j as natural
+Assume i ≠ 0
+Assume j ≠ 0
+For every a as real
+Show exponent(i,a) − exponent(j,a) = (asReal(j) − asReal(i)) / (asReal(i) × asReal(j)) × collisionFactor(i,j,a)
+
+# Coincidence
+For every i j as natural
+Assume i ≠ 0
+Assume j ≠ 0
+Show exponent(i,1 / 2) − exponent(j,1 / 2) = 0
+
+# Collision
+For every i j as natural
+Show collisionFactor(i,j,1 / 2) = 0
+
+# SecondRoot
+For every i j as natural
+Assume asReal(i) × asReal(j) ≠ 1
+Show collisionFactor(i,j,− (1 / (asReal(i) × asReal(j) − 1))) = 0
+
+# EntropyError
+For every H s as real
+Assume s ≠ 0
+Show entropyCoefficient(H,s) = (exp(H) / 2) / s
+
+# EntropyPositive
+For every H s as real
+Assume 0 < s
+Show 0 < entropyCoefficient(H,s)
+
+# ScaleInvariant
+For every H s c as real
+Assume 0 < s
+Assume 0 < c
+Show entropyCoefficient(H + ln(c),c × s) = entropyCoefficient(H,s)
+
+# GaussianCoefficient
+For every s as real
+Assume 0 < s
+Show entropyCoefficient(gaussianEntropy(s),s) = sqrt(2 × pi × exp(1)) / 2
+
+# UniformCoefficient
+For every s as real
+Assume 0 < s
+Show entropyCoefficient(uniformEntropy(s),s / sqrt(12)) = sqrt(3)
+
+# LaplaceCoefficient
+For every s as real
+Assume 0 < s
+Show entropyCoefficient(laplaceEntropy(s),s × sqrt(2)) = exp(1) / sqrt(2)
+
+# Telescope
+For every f as sequence
+For every T as natural
+Show sumBefore(k,T,f(k + 1) − f(k)) = f(T) − f(0)
+
+# RegretBound
+For every nonempty comparator set C
+For every f as functions(C,sequence)
+For every T as natural
+For every B as real
+Assume every(c,sumBefore(k,T,f(c,k)) ≤ B)
+Show worstRegret(f,T) ≤ B
+
+# ComparatorSum
+For every comparator set C
+For every f as functions(C,sequence)
+For every H as sequence
+For every g as functions(C,sequence)
+For every h as real
+For every T as natural
+Assume every(c,belowIndex(k,T,h × f(c,k) = H(k + 1) − H(k) + g(c,k) − g(c,k + 1)))
+For every c as C
+Show h × sumBefore(k,T,f(c,k)) = H(T) − H(0) + g(c,0) − g(c,T)
+
+# EnergyDrift
+For every H M as sequence
+For every T as natural
+For every d e as real
+Assume abs(H(0) − M(0)) ≤ d
+Assume abs(H(T) − M(T)) ≤ d
+Assume belowIndex(k,T,abs(M(k + 1) − M(k)) ≤ e)
+Show H(T) − H(0) ≤ 2 × d + asReal(T) × e
+
+# EnergyRegret
+For every nonempty comparator set C
+For every f as functions(C,sequence)
+For every H M as sequence
+For every g as functions(C,sequence)
+For every T as natural
+For every h B d e as real
+Assume 0 < h
+Assume every(c,belowIndex(k,T,h × f(c,k) = H(k + 1) − H(k) + g(c,k) − g(c,k + 1)))
+Assume every(c,0 ≤ g(c,T))
+Assume every(c,g(c,0) ≤ B)
+Assume abs(H(0) − M(0)) ≤ d
+Assume abs(H(T) − M(T)) ≤ d
+Assume belowIndex(k,T,abs(M(k + 1) − M(k)) ≤ e)
+Show worstRegret(f,T) ≤ (B + 2 × d + asReal(T) × e) / h
+
+# ScheduledRegret
+For every nonempty comparator set C
+For every f as functions(C,sequence)
+For every H M as sequence
+For every g as functions(C,sequence)
+For every T as natural
+For every a B as real
+Assume 0 < a
+Assume 0 ≤ B
+Let h = stepSize(a,T)
+Let d = (asReal(64) / 3) × a ^ 2 × h
+Let e = 16 × exp(2) × a ^ 2 × h / asReal(4) ^ (binaryOrder(T) + 1)
+Assume every(c,belowIndex(k,T,h × f(c,k) = H(k + 1) − H(k) + g(c,k) − g(c,k + 1)))
+Assume every(c,0 ≤ g(c,T))
+Assume every(c,g(c,0) ≤ B)
+Assume abs(H(0) − M(0)) ≤ d
+Assume abs(H(T) − M(T)) ≤ d
+Assume belowIndex(k,T,abs(M(k + 1) − M(k)) ≤ e)
+Show worstRegret(f,T) ≤ 16 × a × B × (logTwo(asReal(T)) + 2) + (asReal(128) / 3 + 4 × exp(2)) × a ^ 2

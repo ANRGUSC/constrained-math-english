@@ -80,9 +80,12 @@ def binder (d : Dictionary) (s : String) (ex : Bool) : Option String := do
     guard (!ex)
     return "∀ " ++ code ++ ", "
   let [xs,sort] := s.splitOn " as " | do
-    if let [x,region] := s.splitOn " in " then
-      guard (variableName x)
-      return (if ex then "∃ " else "∀ ") ++ "v" ++ x ++ " ∈ " ++ (← expr d region) ++ ", "
+    let bounds := [(" in ", " ∈ "), (" from ", " ≥ "), (" above ", " > "),
+                   (" below ", " < "), (" through ", " ≤ ")]
+    for (word,op) in bounds do
+      if let [x,region] := s.splitOn word then
+        guard (variableName x)
+        return (if ex then "∃ " else "∀ ") ++ "v" ++ x ++ op ++ (← expr d region) ++ ", "
     none
   let names := xs.splitOn " "
   guard (names.all variableName)

@@ -108,7 +108,7 @@ def main():
     parser.add_argument('--check',choices=['tina','markov','both'])
     parser.add_argument('--export',type=Path)
     parser.add_argument('--document',type=Path,help='Compile a separate book, without replay')
-    parser.add_argument('--profile',choices=['tina','markov'])
+    parser.add_argument('--profile',choices=['tina','markov','engineering'])
     opts=parser.parse_args()
     if bool(opts.document)!=bool(opts.profile) or (opts.document and (opts.check or opts.export)):
         parser.error('Use --document and --profile together, without --check or --export')

@@ -76,11 +76,16 @@ def translate(source,lex):
             if '@'+b in lex:
                 assert not ex
                 raw=lex['@'+b]
-                return q+raw+', '+more(re.findall(r"\bv([A-Za-z][0-9]*)\b",raw)[:1] if b.startswith("probability law") else re.findall(r"\bv([A-Za-z][0-9]*)\b",raw))
-            if ' in ' in b:
-                x,v=b.split(' in ')
-                assert var(x)
-                return q+'v'+x+' ∈ '+expr(v)+', '+more([x])
+                # Only binder heads are newly introduced. A type may depend on earlier names.
+                declared=[name[1:] for group in re.findall(r"[({\[]([a-zA-Z0-9 ]+) :",raw)
+                          for name in group.split() if name.startswith("v")]
+                return q+raw+', '+more(declared)
+            for word,op in [(' in ',' ∈ '),(' from ',' ≥ '),(' above ',' > '),
+                            (' below ',' < '),(' through ',' ≤ ')]:
+                if word in b and ' as ' not in b:
+                    x,v=b.split(word)
+                    assert var(x)
+                    return q+'v'+x+op+expr(v)+', '+more([x])
             names,sort=b.split(' as ')
             names=names.split()
             assert len(set(names))==len(names) and all(map(var,names))

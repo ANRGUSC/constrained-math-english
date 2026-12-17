@@ -4,6 +4,10 @@
 
 Here, **one-to-one** means that each accepted statement has exactly one formal reading under a fixed language version and its definitions. Lean checks that reading. Different phrasings can still express the same proposition. A mathematician reviewing a translation from a paper must still decide whether it captures the author's intent.
 
+## Engineering examples
+
+[Explore 49 statements from seven additional papers](books/ENGINEERING.md), including gradient stability, system identification, EV charging and online learning. The examples pair controlled texts with exact Lean proof revisions. They were written with the formalizations visible.
+
 ## Two research papers
 
 [Read all 21 claims in the document language](books/READ.md) · [Grammar, checks and limits](books/README.md) · [Simulated reader evaluation](books/REVIEW.md)

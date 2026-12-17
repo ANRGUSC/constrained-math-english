@@ -5,14 +5,14 @@
     "markov": "43e9c0b1556e4fee4560b6154cd3cd470ec18f9f"
   },
   "files": {
-    "RosettaMath/Book.lean": "6c0d31f86aa017c790f4eefd884cc38ddbd401847eac44bcc21036a69aedbb1a",
+    "RosettaMath/Book.lean": "a4c878129d4e67219b2c43101fdd146859a2d5973ca79c42778db1f4583a8306",
     "papers/manifest.json": "62b3e9841e4d6a974111db1e2a71507e3bd3fc6016f78ad5dd1b0f39ecd05cab",
     "books/Main.lean": "9b559dff6e0c64fb522bb5fde4fe9e9ec3b739df50f191080fec7be0d4a2a52e",
-    "books/reference.py": "3eedf03be9690c560153232e48985f6bf9a9d3d6849c7239099c53afe2a9dec6",
+    "books/reference.py": "32165cec9a48c599957b50a158e0e555916c4c325431ac7e2163c8342fde689d",
     "books/READ.md": "2af14dc31b1ca930a41e4ab318609f5b8396fc74e1ac8442ccda4b3c52b46160",
-    "books/check.py": "4212ce6665d4e11f2f6904cf9c46b139d26144982d525c860fccfdfc79f6b763",
+    "books/check.py": "897ddc73ea47d7236320c6efba150da2a392bde1848cde0195cb20e94b800eca",
     "books/Dispersion.lean": "d484c41a5ceae7a05e6f771233d49cd0666e6b7f2f83cf08e49ed60e7a8ca964",
-    "books/common.lex": "d6ebb199146aa0f238c519edc27b906c493832d2e0e196970685bcb637433f4b",
+    "books/common.lex": "4cd984ce74072851683fc1cf1e139aff4f9761f49fa7ba845a661d73d46f8fc8",
     "books/tina.lex": "3cfbc0844912fe452895eb0ee6a7858e22822af3ee926a86cb2b20108c51be14",
     "books/markov.lex": "3695d426a2115e0c06f22fe4f4add20bb2849f87d1e3637a671127f4c318ddd9",
     "books/tina.cme": "83cf8a31ae591fa9d8bb004023a4c6d3cd11eb57e0316fc7c05e441072fbf333",
@@ -194,7 +194,7 @@
       "sections": {
         "PersistentPair": {
           "text": "0e155b97c96ac249997f325593007cf25ff72cbd0b7773bf8043a6a667e50352",
-          "expression": "e148da4add3a393cf7302ed84cd458fc1776a49cba5f73570b8409d206cf4d7e"
+          "expression": "f6a288c860db41ffd6b55ccfd90850f9547455d4bda5942f0b1ffd0f331d76ba"
         }
       },
       "comparison_targets": [
@@ -228,11 +228,11 @@
       "sections": {
         "FourSymbol": {
           "text": "4705dd0e20ab7e388e63e0ce52f036de71ef32603fee5bcaa5414d11f6a0c25c",
-          "expression": "3d642c5fe8a44e809b6e1bdb3a23ec66e40365ff16d00fd959c0b5521b71cf4c"
+          "expression": "ad46c9d9ac8616c97224ceefc3cedeefe0d41c1142b33b0004b77f7ef72ff255"
         },
         "FourDisplay": {
           "text": "ab80d8b2f388eac40d997b342a8df09e0cc27d546a2d8ab560e983d3835ca217",
-          "expression": "70cfa0ccc2ca5d95aebf6356efa2a9b5dbadd7140000a9fc299c0b61a9dfd056"
+          "expression": "87544eac8183c7c65ee623a78001d5ebe55eb02ddf335d5eba66c28171cb6299"
         }
       },
       "comparison_targets": [
@@ -262,7 +262,7 @@
       "sections": {
         "FiniteBlockVarentropy": {
           "text": "41a4296e7721ce92b42deaf806f15dcafe6fdc3b307b6a52144cc835b9b96448",
-          "expression": "d67a6fcf44698be09523de333302f939aa2bc9554ed4ad07419f46c488f8500a"
+          "expression": "2a89504c19e4d7055896a97186e39fd291a83bd7c4b8b9d06cfc87c25b7000fa"
         }
       },
       "comparison_targets": [
@@ -341,6 +341,6 @@
   },
   "suffixes": {
     "tina": "4749a5d164be2ac557c6d7d7ddce3b3a8391f882f43652e3396cf30293b5c795",
-    "markov": "289c85b6bf118611e41141a6baba1588fbe97d38601633f0eafb818ee8510e03"
+    "markov": "c91ee4f6d9028d062efb122946052864073fe34813ef5b19072094e980206e81"
   }
 }

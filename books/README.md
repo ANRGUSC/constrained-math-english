@@ -4,6 +4,8 @@
 
 This profile adds multiline reasoning about mathematical statements. It supports families of varying dimensions, probability spaces, conditional means, finite words, channel optimization, asymptotics, derivatives, finite sums, almost-sure equality and order of quantifiers. Symbols are standard mathematical notation within controlled English sentences. The vocabulary is deliberately technical. It assumes familiarity with the mathematics.
 
+[Engineering examples and replay](ENGINEERING.md) extend the vocabulary to seven more projects. The bounds in **For every k from n** and **There exists k through n** include n. **Above** and **below** are strict. These four forms work with both quantifiers. The bound and body determine the variable type, so use asReal(0) for real thresholds. Sums group their entire final argument.
+
 ## Development results
 
 | Paper | Manuscript claims with complete text | Compiled sections | Existing Lean declarations matched by reflexivity | Open conjectures without a prior target |

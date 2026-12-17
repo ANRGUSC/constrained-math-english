@@ -24,8 +24,8 @@ forMembers ∀ $1 ∈ $2, $3
 map fun $1 => $2
 realMap fun $1 : ℝ => $2
 sequenceOf fun $1 : ℕ => $2
-sum ∑ $1, $2
-sumBefore ∑ $1 ∈ Finset.range ($2), $3
+sum ∑ $1, ($2)
+sumBefore ∑ $1 ∈ Finset.range ($2), ($3)
 when if $1 then $2 else $3
 tends Filter.Tendsto ($1) Filter.atTop (nhds ($2))
 eventually ∀ᶠ $1 : ℕ in Filter.atTop, $2
