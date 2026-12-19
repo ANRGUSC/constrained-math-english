@@ -127,3 +127,7 @@ Atoms are declared variables, natural literals and the propositions True and Fal
 ## Evaluation
 
 See [the paired pilot](STUDY.md) for fixtures, measurements and human evaluation protocol. The executable test set checks 12 independent target expressions and their layouts plus 11 rejected inputs. These fixtures were hand authored together and are regression tests, not an independent sample of papers.
+
+## Contributing
+
+We welcome contributions, including AI-assisted work. See [CONTRIBUTING.md](CONTRIBUTING.md) for project-specific starting points and review guidelines.
